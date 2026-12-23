@@ -1,0 +1,1 @@
+-- Q10: see data/<domain>/business_questions.md

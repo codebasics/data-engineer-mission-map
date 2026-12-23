@@ -1,0 +1,19 @@
+# What the source team promises about every nightly file. Your pipeline checks this BEFORE loading.
+dataset: transactions
+owner: source-systems-team@atliq.example
+delivery: one CSV per day in data/<domain>/incoming/, by 01:00 IST
+columns:
+  txn_id:        {type: string,  required: true, unique: true, pattern: "^T[0-9]{6}$"}
+  txn_time:      {type: timestamp, required: true}
+  customer_id:   {type: string,  required: true}
+  customer_city: {type: string,  required: true}
+  item_id:       {type: string,  required: true}
+  category:      {type: string,  required: true}
+  quantity:      {type: integer, required: true, min: 1}
+  unit_price:    {type: decimal, required: true, min: 0.01}
+  amount:        {type: decimal, required: true, min: 0.01}
+  status:        {type: string,  required: true, accepted: [completed, cancelled, returned]}
+  channel:       {type: string,  required: true, accepted: [app, web, store]}
+volume:
+  min_rows: 150
+  max_rows: 600

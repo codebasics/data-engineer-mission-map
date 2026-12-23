@@ -1,0 +1,12 @@
+version: 2
+models:
+  - name: stg_transactions
+    description: One row per transaction from the nightly file, typed.
+    columns:
+      - name: txn_id
+        description: Unique id from the source system.
+        data_tests: [unique, not_null]
+      - name: status
+        data_tests:
+          - accepted_values: {values: [completed, cancelled, returned]}
+      # TODO: tests for amount > 0, quantity >= 1, channel accepted values, and a relationship to your item dimension

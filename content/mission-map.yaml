@@ -1,0 +1,2239 @@
+# ============================================================================
+# AI-ENABLED DATA ENGINEER MISSION MAP: CONTENT FILE
+# Sources: Codebasics Data Engineering Roadmap 2026, the Live AI Data Engineering Bootcamp plan
+# (Cohort 4), and Codebasics data engineering videos.
+# Edit this file on GitHub (pencil icon), then click "Commit changes".
+# Within about a minute the mission map updates for everyone who taps "Sync with GitHub".
+#
+# Rules of thumb
+#   - Keep the same shape: copy an existing block and change it.
+#   - Text with a colon (:) or starting with a quote should be wrapped in "double quotes".
+#   - phases: in order. A phase with "mission: M1" ends with that mission. "optional: true" is
+#       only added to the plan for experienced learners (others see it under Go deeper).
+#       "step: approach" marks the job-hunt phase. "skim: true" halves the hours for
+#       software engineers and data professionals.
+#   - blocks: phase is the phase id. hours: study hours at a beginner level (Customize shortens
+#       it for people who know the skill).
+#   - skill: one of python, dsa, cs, git, sql, modeling, spark, cloud, pipelines, streaming, genai, llm, comms (or leave empty).
+#   - Video chapters: at (h:mm:ss), title, skip_if (skip when the learner's level is at least this:
+#       1 basic, 2 intermediate, 3 expert; leave out to always watch), skill (defaults to the block's skill).
+#   - until: where to stop in a long video. note: one short line shown under the link.
+#   - step on a block (approach): shows it as an Approach task, wherever its phase is.
+#   - for_stages on a block: only these learners get it in their plan (student, fresher, tech, data, nontech, break).
+#       Everyone else sees it under Go deeper.
+#   - dsa_track: the weekly DSA practice added by Customize, by target company. hours is hours per week.
+#   - tutorial: the "How to use this mission map" video. Set video_id (the 11 characters after watch?v=)
+#       and add chapters like {at: "2:15", title: "Customize your map"}. Empty video_id shows "Video coming soon".
+#   - shorts: career guidance Shorts. Add or remove items by their YouTube id (the part after /shorts/).
+#   - If something is wrong, the check fails, you get an email, and learners keep the last good version.
+# ============================================================================
+
+map: data-engineer
+title: Your mission map to become a job-ready AI-enabled data engineer
+source: Built from the Codebasics Data Engineering Roadmap 2026, the Live AI Data Engineering Bootcamp plan and the Codebasics weekly job pulse.
+links:
+  bootcamp: https://codebasics.io/bootcamps/data-engineering-bootcamp-for-analysts
+  discord: https://discord.gg/r42Kbuk
+cohort:
+  title: Want all this in a structured way, with a guided tutor?
+  text: Join the Codebasics Live AI Data Engineering Bootcamp. Same path as this mission map, taught live by Harun and Kirandeep on Databricks, Fabric and Azure.
+  points:
+    - 20 live sessions, from SQL to AI pipelines
+    - A capstone with an AI layer, reviewed by mentors
+    - Self-paced Data Engineering Bootcamp included
+  note: Built for analysts, software engineers and support professionals who are comfortable with SQL. Cohort 4 starts Saturday 9 Jan 2027.
+  button: Join the bootcamp
+  url: https://codebasics.io/bootcamps/data-engineering-bootcamp-for-analysts
+steps:
+  learn:
+    line: Only what the job needs.
+    points:
+      - Ordered by what 1,000 new data engineer job posts require, updated every week.
+      - SQL, Python and modeling first. Spark and one cloud are core.
+      - Free resources, with the exact video parts to watch or skip.
+  do:
+    line: Build what companies build.
+    points:
+      - '4 industry projects: a batch pipeline, a lakehouse, a production pipeline, AI-ready data.'
+      - Starter code and data on GitHub, in the industry you pick.
+      - AI is your tutor. You write the code.
+  show:
+    line: The real game is showing.
+    points:
+      - Every project on GitHub, with an architecture diagram and a clear README.
+      - A 2-minute demo on LinkedIn for each one.
+      - One portfolio page that links them all.
+  approach:
+    line: Network early. Reach out with proof.
+    points:
+      - 'Week 1: LinkedIn checklist and a referral pool of 5 to 10 learners.'
+      - 5 new connections a week. Give before you ask.
+      - Cold emails and calls to hiring managers, with one project link.
+      - 10 matched applications a week, not 100 random ones.
+phases:
+  - id: 0
+    name: Before you start
+    short: Before you start
+  - id: 1
+    name: 'Phase 1: Foundations (Python, SQL, Git, Linux)'
+    short: Foundations
+    skim: true
+  - id: 2
+    name: 'Phase 2: Data modeling and your first pipeline'
+    short: First pipeline
+    mission: M1
+  - id: 3
+    name: 'Phase 3: Spark, Databricks and the lakehouse'
+    short: Lakehouse
+    mission: M2
+  - id: 4
+    name: 'Phase 4: Orchestrate, test and stream (Airflow, dbt, Kafka)'
+    short: Production
+    mission: M3
+  - id: 5
+    name: 'Phase 5: The AI layer (AI in pipelines, semantic layer, vector search)'
+    short: AI layer
+    mission: M4
+  - id: 6
+    name: Advanced data engineering
+    short: Advanced
+    optional: true
+    note: 'Optional for freshers, recommended for experienced engineers. A second platform and performance tuning: strong material for senior roles and system design interviews.'
+  - id: 7
+    name: 'Phase 6: Interviews and the job hunt'
+    short: Interviews and job hunt
+    step: approach
+skill_map:
+  SQL: sql
+  Python: python
+  Spark and PySpark: spark
+  Databricks: lakehouse
+  Cloud (AWS, Azure, GCP): cloud
+  Azure data stack (ADF, Synapse, Fabric): cloud
+  AWS data stack (Glue, Redshift, EMR): cloud
+  GCP data stack (BigQuery, Dataflow): cloud
+  Snowflake: platform2
+  Data modeling and warehousing: modeling
+  ETL/ELT pipelines: pipelines
+  Lakehouse (Delta, Iceberg): lakehouse
+  Airflow and orchestration: airflow
+  dbt: dbt
+  Kafka and streaming: streaming
+  Data quality and observability: quality
+  Governance, security, privacy: semantic
+  Git and CI/CD: quality
+  Docker and Kubernetes: docker
+  Linux and shell: gitlinux
+  Scala or Java: Optional specialization
+  NoSQL (MongoDB, Cassandra): Optional specialization
+  Hadoop and Hive: Optional specialization
+  BI tools (Power BI, Tableau): Optional specialization
+  AI, LLMs and GenAI: aipipe
+  Vector search and RAG: vector
+  Communication: linkedin
+  Stakeholder management: interview
+  Problem solving: interview
+  Collaboration: gitlinux
+  Ownership: M3
+  Product thinking: M4
+  Documentation and presenting: resume
+  Mentoring and leadership: mentoring
+  Learning agility: start
+  Networking: network
+audience:
+  intro: 'The core is the same for everyone: SQL, Python, data modeling, Spark and one cloud. The difference is where you start and how much production depth is expected.'
+  rows:
+    - who: Student or fresher (0 to 2 years)
+      deep: SQL, Python, data modeling, one cloud, Spark on Databricks, one production pipeline. DSA only if you target big product companies.
+      light: Kafka and streaming at scale, Kubernetes. Fewer junior posts ask for them, though one small streaming demo still sets you apart.
+    - who: Software engineer
+      deep: Data modeling, SQL for analytics, Spark and the lakehouse, data quality, the AI layer
+      light: 'Python, Git, Linux and Docker: skim them. You know most of Phase 1.'
+    - who: Data analyst or scientist
+      deep: Python for pipelines, Spark, orchestration, cloud, CI/CD and data quality
+      light: 'SQL basics and data modeling ideas: skim them. Spend the time on window functions and engineering habits instead.'
+  tip: Software engineers and data professionals skim Phase 1 automatically when they pick their role in Customize. Set your skill levels to skip even more.
+specializations:
+  - name: Snowflake
+    when: Your target companies run Snowflake as their warehouse
+    links:
+      - title: What is Snowflake? Learn it in 30 minutes
+        url: https://www.youtube.com/watch?v=h78-o40MnRM
+        type: video
+      - title: Snowflake free trial and quickstarts
+        url: https://quickstarts.snowflake.com/
+        type: tool
+  - name: Microsoft Fabric
+    when: Microsoft shops, especially in India and Europe
+    links:
+      - title: Fabric Data Engineer (DP-700) learning path
+        url: https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/
+        type: course
+  - name: Real-time at scale (Flink)
+    when: 'Fraud, ads, logistics: roles where seconds matter'
+    links:
+      - title: 'Apache Flink: first steps'
+        url: https://nightlies.apache.org/flink/flink-docs-stable/docs/try-flink/local_installation/
+        type: docs
+  - name: Open table formats (Iceberg)
+    when: Platform teams and multi-engine lakehouses
+    links:
+      - title: 'Apache Iceberg: getting started'
+        url: https://iceberg.apache.org/docs/latest/
+        type: docs
+  - name: Certifications
+    when: Service companies and client-facing roles often filter by them
+    links:
+      - title: Databricks Certified Data Engineer Associate
+        url: https://www.databricks.com/learn/certification/data-engineer-associate
+        type: course
+      - title: dbt Fundamentals (free)
+        url: https://learn.getdbt.com/courses/dbt-fundamentals
+        type: course
+  - name: Books
+    when: When you want the ideas behind every tool
+    links:
+      - title: Fundamentals of Data Engineering (Reis and Housley)
+        url: https://www.oreilly.com/library/view/fundamentals-of-data/9781098108298/
+        type: article
+      - title: Designing Data-Intensive Applications (Kleppmann)
+        url: https://dataintensive.net/
+        type: article
+dsa_track:
+  question: Which companies are you targeting?
+  why: For data engineers the SQL round matters more than DSA. Big product companies still add one coding round, so keep a little DSA if you target them.
+  default: both
+  options:
+    - id: product
+      label: Big product companies (Amazon, Uber, Flipkart)
+      hours: 2
+    - id: both
+      label: Keep both doors open
+      hours: 1
+    - id: startup
+      label: Service companies and startups
+      hours: 0
+  goal: About 75 pattern-based problems in total, solved and explained out loud. SQL problems count more than these.
+  patterns:
+    - Arrays and strings
+    - Hash maps and sets
+    - Two pointers and sliding window
+    - Stacks and queues
+    - Sorting and binary search
+    - Intervals and merging
+    - Trees basics
+    - 'Graphs: BFS and DFS'
+    - Heaps and top K
+    - Mixed practice, timed
+  links:
+    - title: Codebasics DSA playlist
+      url: https://bit.ly/3uiW2Lf
+      type: video
+    - title: LeetCode Top Interview 150
+      url: https://leetcode.com/studyplan/top-interview-150/
+      type: tool
+  prompt: Give me one {pattern} problem at a time, easy to medium, framed with data (logs, orders, events). Let me explain my approach out loud first, then hint, never the full solution.
+    Grade my approach like an interviewer.
+tutorial:
+  title: How to use this mission map
+  text: 'A short video walkthrough: customize your map, use the free resources, run the missions and track your progress in Excel.'
+  video_id: null
+  chapters: []
+shorts:
+  title: Career guidance in 60 seconds
+  text: Short answers to the questions learners ask us most. New ones are added as we publish them.
+  channel: https://www.youtube.com/@codebasics/shorts
+  items:
+    - id: mcS0smQHxww
+      title: '2027 Layoffs: Think Before You Take any Debt'
+    - id: SJeFX5ypW2g
+      title: Skills alone won't get you HIRED!
+    - id: OVuOPNQk4MQ
+      title: How can freshers break into Swiggy?
+    - id: QH30081LoOY
+      title: Do hiring managers care about your degree?
+    - id: -5dbsFxY6vg
+      title: Do Soft Skills Matter in the AI Era?
+    - id: b2xvgDIccSc
+      title: Service Company vs Product Company
+    - id: gaATwH58LCE
+      title: The one thing that decides your coding interview
+    - id: DmvXzQ2w7p8
+      title: Some freshers are moving faster than senior engineers right now
+    - id: FHj9smIRM58
+      title: LeetCode Is Dead For AI Hiring. Here's What Replaced It.
+    - id: g1qaqnA8PSI
+      title: What Top AI Companies Really Look For When Hiring
+blocks:
+  - id: start
+    phase: 0
+    hours: 3
+    skill: null
+    name: Is data engineering for you? Pick your weekly study slot
+    why: Check the role fits you before you invest months in it. Data engineers build the pipes that every dashboard and every AI feature drinks from. In the AI era the job is less typing
+      SQL and more designing, checking and owning the data.
+    topics:
+      - What a data engineer does all day, and how AI changed it
+      - Take the data engineering fit test
+      - A weekly study slot you protect
+      - The Codebasics Discord for questions and a study partner
+    skim: []
+    focus: []
+    links:
+      - title: Is AI replacing data engineers? A senior data engineer shows his workflow
+        url: https://www.youtube.com/watch?v=4xUdRSf5Vs0
+        type: video
+        length: 0:36:01
+        chapters:
+          - at: 0:00:00
+            title: Intro
+            skip_if: 1
+          - at: 0:00:53
+            title: 'Meet Harun: tools and daily work'
+          - at: 0:01:36
+            title: A data engineer digital twin
+            skip_if: 2
+          - at: 0:08:16
+            title: From meeting transcript to spec and SQL
+            skip_if: 2
+          - at: 0:12:54
+            title: Why AI still needs human context
+          - at: 0:17:36
+            title: Breaking a pipeline on purpose
+            skip_if: 2
+          - at: 0:25:10
+            title: Can business users replace data engineers?
+          - at: 0:26:38
+            title: Why you must verify AI output
+          - at: 0:33:08
+            title: Keeping your critical thinking sharp
+      - title: Data engineering fit test (Codebasics)
+        url: https://codebasics.io/survey/find-your-match-de
+        type: tool
+        note: 5 minutes. Be honest with yourself
+      - title: Codebasics Discord
+        url: https://discord.gg/r42Kbuk
+        type: tool
+        note: Ask questions and find a study partner
+      - title: 'Datakata: a free game where you build data pipelines'
+        url: https://resources.codebasics.io/Ahkp3O
+        type: tool
+        note: Optional. A fun way to feel the job before you start
+    prompt: I want to become a data engineer. Ask me 10 questions about my background, interests and constraints, then tell me honestly whether this role fits me and why.
+    task: Take the fit test, watch the senior data engineer video, fix your weekly study slot and join the Discord.
+  - id: linkedin
+    phase: 0
+    step: approach
+    hours: 2
+    skill: comms
+    name: LinkedIn profile checklist
+    why: LinkedIn is the busy street where recruiters walk. Set up the shop on day 1; your credibility builds week by week as you post what you build.
+    topics:
+      - Clear photo and a simple banner
+      - 'Headline: ''Aspiring Data Engineer | SQL, Python, Spark, Databricks'', not ''Student'''
+      - 'About: 3 lines on what you build and what you want next'
+      - Open to work turned on, with data engineer roles
+      - 'Skills: the top 5 from the job pulse'
+      - 'Featured: your GitHub, and each project as you ship it'
+      - Custom profile URL
+      - Follow 10 data engineers and companies you want to work for
+    skim:
+      - Photo and banner
+    focus:
+      - Headline
+      - Featured section
+    links:
+      - title: LinkedIn and ATS resume checklists (Codebasics)
+        url: https://codebasics.io/resources/data-engineering-resume-template
+        type: tool
+        note: Data engineering resume template and checklists
+      - title: How to build a professional network as a student or new grad
+        url: https://careerservices.fas.harvard.edu/blog/2025/12/01/building-a-professional-network-in-a-digital-world-a-guide-for-college-students-and-new-grads/
+        type: article
+    prompt: Review my LinkedIn headline, About section and Featured section for an aspiring data engineer. Make it specific and honest, no buzzwords. Score it against this checklist.
+    task: Tick every item on the checklist today. Then comment meaningfully on 3 data engineering posts every week.
+  - id: network
+    phase: 0
+    step: approach
+    hours: 2
+    skill: null
+    name: Build your network from week 1
+    why: Most jobs come through people, and you cannot build a network the week you need it. Start now, with peers on the same path, and you will refer each other later.
+    topics:
+      - 'Your referral pool: a study group of 5 to 10 learners who agree to refer each other when one of you gets in'
+      - 'Connect with 5 people every week: data engineers at target companies, alumni, Codebasics learners. Always with a short personal note'
+      - 'Give before you ask: comment on their posts, share their work, answer questions on Discord'
+      - Ask about their journey first, never for a referral in the first message
+      - 'Keep a simple network tracker: name, company, how you met, last contact, how you helped'
+      - 'Meet people in person: data meetups (Databricks, Snowflake, Microsoft Fabric user groups), hackathons, conferences'
+    skim: []
+    focus:
+      - A study group that refers each other
+      - 5 new connections every week
+    links:
+      - title: 'Codebasics Discord: find a study group partner'
+        url: https://discord.gg/r42Kbuk
+        type: tool
+        note: Use the partner and group finder channel
+      - title: Indian Data Club Discord
+        url: https://discord.com/invite/SQ3rU3ddFq
+        type: tool
+        note: A large community of data engineers
+      - title: 'Developer communities: long-term and short-term networking strategy (freeCodeCamp)'
+        url: https://www.freecodecamp.org/news/developer-community-guide/
+        type: article
+      - title: How to build a tech network when you know no one (Cisco)
+        url: https://talentbridge.cisco.com/blog/candidates/how-build-tech-network-when-you-know-no-one
+        type: article
+    prompt: Help me write a short, personal LinkedIn connection note to a data engineer at a company I admire. Ask one genuine question about their journey. No flattery, no request for
+      a job.
+    task: Join or start a study group of 5 on Discord this week, and send 5 personal connection notes. Repeat the 5 notes every week.
+  - id: python
+    phase: 1
+    hours: 10
+    skill: python
+    name: Python for data engineering
+    why: 'Python is the glue of every pipeline: pull from an API, clean a file, load a table, test it. You do not need to be a software engineer, but your code must run every night without
+      you.'
+    topics:
+      - Variables, lists, dicts, loops, functions
+      - Files, exceptions, logging
+      - Classes, pip and virtual environments
+      - 'Calling REST APIs with requests: paging, retries, timeouts'
+      - Dates and time zones
+      - 'Pandas: read, clean, merge, write Parquet'
+    skim:
+      - Installation
+      - Basic data types
+    focus:
+      - Exceptions and logging
+      - APIs with paging and retries
+      - Pandas merge and groupby
+    links:
+      - title: Python crash course
+        url: https://www.youtube.com/watch?v=6GuyMZ-cSzE
+        type: video
+        length: '2:02:53'
+        chapters:
+          - at: 0:00:00
+            title: Introduction
+            skip_if: 1
+          - at: 0:04:14
+            title: Installation
+            skip_if: 1
+          - at: 0:07:01
+            title: Data types, lists, for loop
+            skip_if: 2
+          - at: 0:21:29
+            title: Dicts and tuples
+            skip_if: 2
+          - at: 0:31:24
+            title: Functions
+            skip_if: 2
+          - at: 0:39:02
+            title: Classes
+            skip_if: 3
+          - at: 0:47:23
+            title: Call an LLM
+            skip_if: 2
+            skill: llm
+          - at: 0:59:09
+            title: Error handling
+            skip_if: 3
+          - at: '1:05:39'
+            title: Chatbot with memory
+            skip_if: 1
+            skill: llm
+          - at: '1:10:15'
+            title: Structured output
+            skip_if: 2
+            skill: llm
+          - at: '1:14:34'
+            title: File handling
+            skip_if: 2
+          - at: '1:19:42'
+            title: API calls with requests
+            skip_if: 3
+          - at: '1:26:26'
+            title: FastAPI
+            skip_if: 1
+          - at: '1:33:03'
+            title: Database interactions
+            skip_if: 3
+            skill: sql
+          - at: '1:39:36'
+            title: Project
+            skip_if: 2
+      - title: Codebasics Pandas playlist
+        url: https://www.youtube.com/playlist?list=PLeo1K3hjS3uuASpe-1LjfG5f14Bnozjwy
+        type: video
+        note: Read and write files, missing data, merge, group by
+      - title: Practice exercises
+        url: https://bit.ly/3k1mof5
+        type: tool
+    prompt: 'Teach me Python for data engineering with one small exercise at a time: reading a messy CSV, calling a paged API, logging errors. Do not write the solution. Give hints only
+      when I ask, and review my code like a senior engineer.'
+    task: Write a script that pulls 3 pages from a public API, cleans the result with Pandas, logs every step and writes Parquet. Push it to GitHub.
+  - id: sql
+    phase: 1
+    hours: 12
+    skill: sql
+    name: SQL for data engineering
+    why: 'SQL is the most required skill in data engineer job posts. Interviews start with a live SQL round, so go deep: joins, window functions, CTEs, and reading a query plan.'
+    topics:
+      - SELECT, WHERE, GROUP BY, HAVING, JOIN
+      - Subqueries and CTEs
+      - 'Window functions: ROW_NUMBER, RANK, LAG, running totals'
+      - CASE, dates, NULL handling
+      - 'DDL and DML: CREATE, INSERT, UPDATE, MERGE'
+      - Indexes and reading an execution plan
+    skim:
+      - Installing a database
+      - Basic SELECT
+    focus:
+      - Window functions
+      - CTEs
+      - MERGE and upserts
+    links:
+      - title: 'SQL for data engineering: full course'
+        url: https://www.youtube.com/watch?v=UjhFbq4uU2Y
+        type: video
+        length: '14:45:12'
+        note: 'External, by Luke Barousse. Long, so use the chapters: most people skip half of it'
+        chapters:
+          - at: 0:00:00
+            title: Course intro
+            skip_if: 1
+          - at: 0:06:11
+            title: What is SQL
+            skip_if: 1
+          - at: 0:12:15
+            title: Data and pipeline intro
+            skip_if: 2
+          - at: 0:18:39
+            title: SQL and dataset setup
+            skip_if: 1
+          - at: 0:32:39
+            title: Basic keywords
+            skip_if: 1
+          - at: 0:52:06
+            title: Comparison and logical operators
+            skip_if: 1
+          - at: '1:14:52'
+            title: Wildcards and aliases
+            skip_if: 1
+          - at: '1:26:10'
+            title: Arithmetic operators
+            skip_if: 1
+          - at: '1:38:10'
+            title: Aggregate functions
+            skip_if: 2
+          - at: '1:55:01'
+            title: Terminal intro
+            skip_if: 2
+            skill: git
+          - at: '2:28:32'
+            title: Local DuckDB intro
+            skip_if: 2
+          - at: '3:06:24'
+            title: VS Code intro
+            skip_if: 2
+          - at: '3:28:56'
+            title: Data modeling part 1
+            skip_if: 2
+            skill: modeling
+          - at: '3:49:10'
+            title: JOINs
+            skip_if: 2
+          - at: '4:11:34'
+            title: Order of execution
+            skip_if: 3
+          - at: '4:30:51'
+            title: Project 1
+            skip_if: 3
+          - at: '5:27:27'
+            title: Git and GitHub part 1
+            skip_if: 2
+            skill: git
+          - at: '6:10:27'
+            title: Data types
+            skip_if: 2
+          - at: '6:27:17'
+            title: DDL and DML
+            skip_if: 3
+          - at: '7:30:28'
+            title: Subqueries and CTEs
+            skip_if: 3
+          - at: '8:06:07'
+            title: DDL and DML part 3
+            skip_if: 3
+          - at: '8:44:55'
+            title: Data modeling part 2
+            skip_if: 3
+            skill: modeling
+          - at: '9:08:07'
+            title: CASE expressions
+            skip_if: 3
+          - at: '9:28:54'
+            title: Date functions
+            skip_if: 3
+          - at: '9:51:19'
+            title: Set operators
+            skip_if: 3
+          - at: '10:08:04'
+            title: Text and NULL functions
+            skip_if: 3
+          - at: '10:26:16'
+            title: Window functions
+            skip_if: 3
+          - at: '11:00:04'
+            title: Nested functions
+            skip_if: 3
+          - at: '11:50:17'
+            title: Git and GitHub part 2
+            skip_if: 3
+            skill: git
+          - at: '12:32:36'
+            title: 'Project 2: build a data warehouse'
+            skip_if: 3
+            skill: modeling
+      - title: SQLBolt (interactive)
+        url: https://sqlbolt.com/
+        type: tool
+      - title: DataLemur SQL interview questions
+        url: https://datalemur.com/questions
+        type: tool
+        note: Do 2 a day from week 2
+      - title: 'SQL interview practice: 3 best websites'
+        url: https://www.youtube.com/watch?v=T-rAYiNjvbk
+        type: video
+        length: 0:02:42
+    prompt: Give me SQL exercises on an orders database (customers, orders, products), easy to hard, ending with window functions and CTEs. Check my queries and explain the execution
+      plan, but do not write them for me.
+    task: Solve 30 SQL problems on DataLemur or SQLBolt, at least 10 with window functions. Keep your solutions on GitHub.
+  - id: defund
+    phase: 1
+    hours: 4
+    skill: modeling
+    name: 'Data engineering fundamentals: how data moves'
+    why: 'Before tools, the ideas: where data is created, where it is analysed, and how it gets from one to the other. Every tool you learn later is one answer to these questions.'
+    topics:
+      - OLTP vs OLAP
+      - ETL vs ELT, batch vs streaming
+      - Data lake vs warehouse vs lakehouse
+      - 'File formats: CSV, JSON, Parquet, Delta'
+      - 'The medallion idea: bronze, silver, gold'
+    skim:
+      - OLTP vs OLAP
+    focus:
+      - ETL vs ELT
+      - Why columnar formats are fast
+    links:
+      - title: Data engineering fundamentals
+        url: https://www.youtube.com/watch?v=V1HRrdi4nOs
+        type: video
+        length: '1:07:44'
+        until: 0:40:51
+        chapters:
+          - at: 0:00:00
+            title: Intro
+            skip_if: 1
+          - at: 0:00:32
+            title: OLAP vs OLTP vs ETL vs data warehouse
+            skip_if: 2
+          - at: 0:10:02
+            title: Data lake vs warehouse vs lakehouse
+            skip_if: 2
+          - at: 0:16:53
+            title: ETL vs ELT
+            skip_if: 2
+          - at: 0:22:51
+            title: Medallion architecture
+            skip_if: 3
+          - at: 0:28:53
+            title: 'Row-based formats: CSV, JSON'
+            skip_if: 2
+          - at: 0:37:09
+            title: 'Column-based formats: Parquet'
+            skip_if: 3
+          - at: 0:40:51
+            title: Normalisation and denormalisation
+            skip_if: 2
+            skill: modeling
+          - at: 0:46:46
+            title: Data modeling
+            skip_if: 2
+            skill: modeling
+          - at: 0:49:54
+            title: Star and snowflake schema
+            skip_if: 3
+            skill: modeling
+          - at: 0:58:43
+            title: Dimensional modeling
+            skip_if: 3
+            skill: modeling
+          - at: '1:01:27'
+            title: Slowly changing dimensions
+            skip_if: 3
+            skill: modeling
+          - at: '1:07:15'
+            title: Outro
+            skip_if: 1
+      - title: Data warehouse vs data lake vs lakehouse
+        url: https://www.youtube.com/watch?v=yRerKDM1h74
+        type: video
+        length: 0:16:18
+    prompt: Explain data warehouses, lakes and lakehouses to me using a food delivery company as the example. Then give me 5 scenarios and ask me which one fits each, and why.
+    task: Draw (on paper or Excalidraw) how an order on a food delivery app becomes a row on a sales dashboard. Label every system it passes through.
+  - id: gitlinux
+    phase: 1
+    hours: 4
+    skill: git
+    name: Git, GitHub and the Linux command line
+    why: Pipelines run on Linux servers and live in Git. You need enough of both to deploy, debug a failed job from a terminal, and review a teammate's change.
+    topics:
+      - add, commit, push; branches and pull requests
+      - A good README
+      - 'Linux: navigate, files, permissions, pipes, grep'
+      - Environment variables and cron
+      - SSH into a server
+    skim:
+      - add, commit, push
+    focus:
+      - Branches and pull requests
+      - Pipes, grep and cron
+    links:
+      - title: Codebasics Git and GitHub playlist
+        url: https://bit.ly/3SECQQ7
+        type: video
+      - title: 'The Missing Semester (MIT): the shell and command line'
+        url: https://missing.csail.mit.edu/2020/course-shell/
+        type: course
+      - title: Linux Journey (free, interactive)
+        url: https://linuxjourney.com/
+        type: course
+    prompt: 'Give me a 30-minute hands-on drill: create a repo, branch, make a merge conflict and resolve it. Then 10 Linux tasks on a log file (find, grep, count, sort). One step at
+      a time.'
+    task: Push your Python and SQL work to GitHub with a profile README. Then find the 5 most common errors in a log file using only the terminal.
+  - id: aicoding
+    phase: 1
+    hours: 3
+    skill: genai
+    name: 'Coding with AI agents: Claude Code and Cursor'
+    why: Data engineers now describe pipelines to coding agents and review what they write. Use them well, and never ship SQL or code you cannot explain.
+    topics:
+      - Plan first, then build in small steps
+      - Review every change and run the tests
+      - 'Project rules files: CLAUDE.md and Cursor rules'
+      - Ask the agent to explain a query plan or a failing job
+      - When to switch the agent off and write it yourself
+    skim: []
+    focus:
+      - Plan before code
+      - Review every diff
+    links:
+      - title: Claude Code crash course for beginners
+        url: https://www.youtube.com/watch?v=HpnISrNvo0U
+        type: video
+        length: 0:28:27
+        chapters:
+          - at: 0:00:00
+            title: Introduction
+            skip_if: 1
+          - at: 0:00:52
+            title: Install Claude Code
+            skip_if: 1
+          - at: 0:01:49
+            title: Build a finance app
+          - at: 0:09:53
+            title: Migrate the app
+          - at: 0:13:42
+            title: Modes in Claude Code
+          - at: 0:15:18
+            title: Fixing bugs
+          - at: 0:18:38
+            title: The claude.md file
+          - at: 0:20:57
+            title: Structured logging
+          - at: 0:22:35
+            title: Git commands via Claude
+          - at: 0:25:21
+            title: Skills in Claude Code
+      - title: 'Cursor crash course: AI coding on a large codebase'
+        url: https://www.youtube.com/watch?v=5tvsM6l7TiU
+        type: video
+        length: 0:45:04
+        note: Watch one of the two, whichever tool you use
+        chapters:
+          - at: 0:00:00
+            title: Introduction
+            skip_if: 1
+          - at: 0:00:52
+            title: Install Cursor
+            skip_if: 1
+          - at: 0:01:36
+            title: Plan and agent mode
+          - at: 0:02:50
+            title: Build a website
+            skip_if: 2
+          - at: 0:14:26
+            title: Fix a bug in a large codebase
+          - at: 0:22:36
+            title: Implement a feature
+          - at: 0:24:38
+            title: Git commits for context
+          - at: 0:28:14
+            title: Cursor commands
+          - at: 0:31:05
+            title: Cursor rules
+          - at: 0:34:17
+            title: Context7 MCP server
+          - at: 0:36:25
+            title: Humans as orchestrators
+    prompt: 'Here is a SQL query and a Python script my coding agent wrote. Act as a strict senior data engineer: find bugs, wrong joins, missing NULL handling, and anything I could
+      not explain in an interview.'
+    task: Use a coding agent to add retries and logging to your API script, then explain every changed line out loud.
+  - id: csfund
+    phase: 1
+    hours: 5
+    skill: cs
+    for_stages:
+      - student
+      - fresher
+      - nontech
+      - break
+    name: 'CS fundamentals: OOP, databases, operating systems and networking'
+    why: 'Engineers are now paid to debug, secure and scale AI-written code. That needs the basics: how databases store and index data, processes and memory, and how the network moves
+      bytes. Product-company interviews still ask them.'
+    topics:
+      - 'OOP: classes, inheritance, composition'
+      - 'Databases: indexes, transactions, normalisation'
+      - 'Operating systems: processes, threads, memory'
+      - 'Networking: HTTP, DNS, what happens when you call an API'
+    skim: []
+    focus:
+      - Indexes and transactions
+      - Processes vs threads
+      - HTTP and DNS
+    links:
+      - title: 'Codebasics Python playlist: OOP videos'
+        url: https://bit.ly/3X6CCC7
+        type: video
+        note: Classes, inheritance and the rest of OOP
+      - title: 'Operating Systems: Three Easy Pieces (free book)'
+        url: https://pages.cs.wisc.edu/~remzi/OSTEP/
+        type: article
+      - title: Harvard CS50 (free)
+        url: https://cs50.harvard.edu/x/
+        type: course
+    prompt: 'Quiz me on CS fundamentals the way a product-company interviewer would: OOP, database indexes and transactions, processes vs threads, and what happens when I call an API.
+      One question at a time, then grade me.'
+    task: Explain processes vs threads, a database index, and what happens when you call an API, in 3 lines each, out loud.
+  - id: modeling
+    phase: 2
+    hours: 6
+    skill: modeling
+    name: Data modeling and warehousing
+    why: A good model makes every downstream question easy; a bad one makes every dashboard wrong. Interviewers ask you to design one live, so learn to defend your choices.
+    topics:
+      - Facts and dimensions, grain
+      - Star vs snowflake schema
+      - Normalisation and when to denormalise
+      - 'Slowly changing dimensions: Type 1 and Type 2'
+      - Partitioning and clustering
+      - Names and descriptions that people and AI can read
+    skim:
+      - Normalisation theory
+    focus:
+      - Choosing the grain
+      - SCD Type 2
+    links:
+      - title: Data modeling, star schema and slowly changing dimensions
+        url: https://www.youtube.com/watch?v=V1HRrdi4nOs
+        type: video
+        length: '1:07:44'
+        chapters:
+          - at: 0:00:00
+            title: Intro
+            skip_if: 1
+          - at: 0:00:32
+            title: OLAP vs OLTP vs ETL vs data warehouse
+            skip_if: 2
+          - at: 0:10:02
+            title: Data lake vs warehouse vs lakehouse
+            skip_if: 2
+          - at: 0:16:53
+            title: ETL vs ELT
+            skip_if: 2
+          - at: 0:22:51
+            title: Medallion architecture
+            skip_if: 3
+          - at: 0:28:53
+            title: 'Row-based formats: CSV, JSON'
+            skip_if: 2
+          - at: 0:37:09
+            title: 'Column-based formats: Parquet'
+            skip_if: 3
+          - at: 0:40:51
+            title: Normalisation and denormalisation
+            skip_if: 2
+            skill: modeling
+          - at: 0:46:46
+            title: Data modeling
+            skip_if: 2
+            skill: modeling
+          - at: 0:49:54
+            title: Star and snowflake schema
+            skip_if: 3
+            skill: modeling
+          - at: 0:58:43
+            title: Dimensional modeling
+            skip_if: 3
+            skill: modeling
+          - at: '1:01:27'
+            title: Slowly changing dimensions
+            skip_if: 3
+            skill: modeling
+          - at: '1:07:15'
+            title: Outro
+            skip_if: 1
+      - title: Star vs snowflake schema, fact vs dimension tables
+        url: https://www.youtube.com/watch?v=hQvCOBv_-LE
+        type: video
+        length: 0:06:59
+      - title: 'SQL data warehouse from scratch: a full project'
+        url: https://www.youtube.com/watch?v=9GVqKuTVANE
+        type: video
+        length: '4:23:09'
+        note: 'External, by Data with Baraa. Build along: it is the best free warehouse project'
+        chapters:
+          - at: 0:00:00
+            title: Intro
+            skip_if: 1
+          - at: 0:02:50
+            title: What is a data warehouse
+            skip_if: 2
+          - at: 0:09:41
+            title: What is ETL
+            skip_if: 2
+          - at: 0:30:54
+            title: Analyzing requirements
+            skip_if: 2
+          - at: 0:34:10
+            title: Design the data architecture
+            skip_if: 2
+          - at: 0:56:56
+            title: Naming conventions
+            skip_if: 2
+          - at: '1:13:14'
+            title: Bronze layer
+            skip_if: 3
+          - at: '1:50:31'
+            title: Silver layer
+            skip_if: 3
+          - at: '3:28:09'
+            title: 'Gold layer: data modeling'
+            skip_if: 3
+          - at: '3:39:04'
+            title: Dimensions and the fact table
+            skip_if: 3
+          - at: '4:13:58'
+            title: Data catalog and data flow
+            skip_if: 2
+    prompt: 'Act as a senior data engineer. Give me a business (a food delivery app) and ask me to design a star schema for it: the grain, facts and dimensions. Challenge every choice
+      I make, like an interviewer.'
+    task: 'Design a star schema for your chosen industry: one fact table, 3 dimensions, one SCD Type 2. Draw it and write the CREATE TABLE statements.'
+  - id: pipelines
+    phase: 2
+    hours: 6
+    skill: python
+    name: Your first ETL pipeline in Python
+    why: 'Real pipelines fail: an API times out, a file arrives late, the same row comes twice. Build one that survives all three and can be run again safely.'
+    topics:
+      - Extract from files and paged APIs
+      - Validate and clean with Pandas
+      - Load into Postgres
+      - Incremental loads with a watermark
+      - 'Idempotent reruns: the same day twice gives the same result'
+      - Tests with pytest
+    skim: []
+    focus:
+      - Incremental loads
+      - Idempotency
+      - Tests on your data, not only your code
+    links:
+      - title: Data engineering course for beginners (freeCodeCamp)
+        url: https://www.youtube.com/watch?v=PHsC_t0j1dU
+        type: video
+        length: '3:03:43'
+        note: External. Watch up to dbt now; the rest comes in Phase 4
+        until: '1:31:03'
+        chapters:
+          - at: 0:00:00
+            title: Introduction
+            skip_if: 1
+          - at: 0:00:36
+            title: Why data engineering
+            skip_if: 1
+          - at: 0:03:14
+            title: Docker
+            skip_if: 2
+            skill: cloud
+          - at: 0:30:38
+            title: SQL
+            skip_if: 2
+            skill: sql
+          - at: '1:04:32'
+            title: Build a data pipeline from scratch
+          - at: '1:31:03'
+            title: dbt
+            skip_if: 3
+            skill: pipelines
+          - at: '2:04:11'
+            title: Cron job
+            skip_if: 3
+          - at: '2:07:54'
+            title: Airflow
+            skip_if: 3
+            skill: pipelines
+          - at: '2:41:14'
+            title: Airbyte
+            skip_if: 3
+          - at: '3:01:54'
+            title: Outro
+            skip_if: 1
+      - title: 'pytest: get started'
+        url: https://docs.pytest.org/en/stable/getting-started.html
+        type: docs
+    prompt: I am building a Python ETL pipeline from a paged API into Postgres. Review my design for incremental loads and safe reruns. Ask me what happens when the job fails halfway,
+      then grade my answer.
+    task: Make your API script load into Postgres incrementally. Run it twice for the same day and prove the row count does not change.
+  - id: docker
+    phase: 2
+    hours: 3
+    skill: cloud
+    name: Docker for data pipelines
+    why: If it only runs on your laptop it does not run. Docker makes your pipeline start the same way on any machine, including the one in production.
+    topics:
+      - Images vs containers, a Dockerfile
+      - 'docker compose: your pipeline plus Postgres'
+      - Volumes and environment variables
+      - Keeping secrets out of images
+    skim:
+      - Installation
+    focus:
+      - Dockerfile
+      - docker compose
+    links:
+      - title: Docker tutorial for beginners
+        url: https://www.youtube.com/watch?v=_YEUMen_khg
+        type: video
+        length: '2:18:38'
+        until: '2:13:49'
+        chapters:
+          - at: 0:00:00
+            title: Introduction
+            skip_if: 1
+          - at: 0:06:42
+            title: .venv vs container vs VM
+            skip_if: 2
+          - at: 0:12:54
+            title: Install Docker
+            skip_if: 1
+          - at: 0:14:42
+            title: Docker commands
+            skip_if: 2
+          - at: 0:28:58
+            title: Docker architecture
+            skip_if: 3
+          - at: 0:34:11
+            title: Your first container
+            skip_if: 2
+          - at: 0:49:15
+            title: Docker layers
+            skip_if: 3
+          - at: 0:57:01
+            title: Volumes
+            skip_if: 3
+          - at: '1:04:10'
+            title: Multi-stage builds
+            skip_if: 3
+          - at: '1:18:28'
+            title: Networking
+            skip_if: 3
+          - at: '1:40:20'
+            title: Docker Compose
+          - at: '2:13:49'
+            title: Dockerize an app
+            skip_if: 3
+          - at: '2:18:00'
+            title: The end
+            skip_if: 1
+    prompt: 'Help me containerise a Python ETL job that writes to Postgres. One step at a time: explain why each Dockerfile and compose line exists, and check my files before I build.'
+    task: Run your pipeline and Postgres together with one docker compose command.
+  - id: spark
+    phase: 3
+    hours: 10
+    skill: spark
+    name: Spark and Databricks
+    why: When data stops fitting on one machine, Spark spreads the work. Databricks is where most companies run it, and the free edition gives you the real thing.
+    topics:
+      - Why distributed computing
+      - DataFrames and Spark SQL
+      - Transformations, actions and lazy evaluation
+      - Narrow vs wide transformations and shuffles
+      - 'Partitions: repartition and coalesce'
+      - Reading a Spark plan with explain
+    skim:
+      - Signing up and the UI
+    focus:
+      - Shuffles
+      - Partitions
+      - Reading the Spark plan
+    links:
+      - title: What is Apache Spark?
+        url: https://www.youtube.com/watch?v=KAuIvccwbPY
+        type: video
+        length: 0:07:22
+      - title: What is Databricks?
+        url: https://www.youtube.com/watch?v=P5-A60xmAbw
+        type: video
+        length: 0:07:16
+      - title: 'Databricks tutorial: free edition, with an end-to-end data and AI project'
+        url: https://www.youtube.com/watch?v=761SQ9Hxbic
+        type: video
+        length: '3:35:31'
+        chapters:
+          - at: 0:00:00
+            title: Intro and project
+            skip_if: 1
+          - at: 0:05:19
+            title: Sign up for the free edition
+            skip_if: 1
+          - at: 0:06:03
+            title: Explore the Databricks UI
+            skip_if: 2
+          - at: 0:11:12
+            title: DataFrame basics
+            skip_if: 2
+          - at: 0:27:54
+            title: Distributed computing, Spark and Databricks
+            skip_if: 2
+          - at: 0:34:51
+            title: SQL and joins in Spark
+            skip_if: 2
+          - at: 0:49:48
+            title: Reading Spark plans with explain
+            skip_if: 3
+          - at: '1:02:37'
+            title: Spark architecture
+            skip_if: 3
+          - at: '1:07:43'
+            title: Transformations, actions, lazy evaluation
+            skip_if: 3
+          - at: '1:16:03'
+            title: Narrow vs wide transformations
+            skip_if: 3
+          - at: '1:19:55'
+            title: 'Partitions: repartition'
+            skip_if: 3
+          - at: '1:34:00'
+            title: 'Partitions: coalesce'
+            skip_if: 3
+          - at: '1:39:37'
+            title: Managed vs external tables
+            skip_if: 3
+          - at: '1:43:26'
+            title: Medallion architecture
+            skip_if: 3
+          - at: '1:49:18'
+            title: Unity Catalog
+            skip_if: 3
+          - at: '1:59:21'
+            title: ACID and time travel
+            skip_if: 3
+          - at: '2:09:05'
+            title: AWS account and Delta Lake
+            skip_if: 2
+          - at: '2:11:39'
+            title: Delta Lake and the Delta format
+            skip_if: 3
+          - at: '2:25:09'
+            title: 'Project: architecture and catalog'
+            skip_if: 3
+          - at: '2:36:20'
+            title: 'Project: dimension processing'
+            skip_if: 3
+          - at: '3:00:45'
+            title: 'Project: fact processing'
+            skip_if: 3
+          - at: '3:14:25'
+            title: Insights with Genie
+            skip_if: 3
+            skill: llm
+          - at: '3:18:02'
+            title: BI dashboard
+            skip_if: 3
+          - at: '3:28:15'
+            title: Orchestration
+            skip_if: 3
+            skill: pipelines
+          - at: '3:33:27'
+            title: Stakeholder review and next steps
+            skip_if: 2
+      - title: Databricks Free Edition
+        url: https://bit.ly/4nK0NTN
+        type: tool
+        note: Sign up free. No credit card
+    prompt: Give me a PySpark exercise on a 10 million row orders table, one step at a time. After each step, ask me how many shuffles it causes and why. Do not write the code for me.
+    task: Load a large public dataset into Databricks Free Edition, run 5 transformations, and explain the Spark plan of the slowest one.
+  - id: lakehouse
+    phase: 3
+    hours: 6
+    skill: spark
+    name: Delta Lake, medallion and Unity Catalog
+    why: 'The lakehouse is how most new platforms are built: cheap storage, warehouse reliability. Learn the layers, the table format and the governance that holds it together.'
+    topics:
+      - 'Bronze, silver, gold: why each layer exists'
+      - 'Delta Lake: ACID, time travel, MERGE'
+      - Schema enforcement and evolution
+      - Incremental loads and change data capture
+      - 'Unity Catalog: catalogs, schemas, permissions'
+      - Declarative pipelines (Lakeflow) with expectations
+    skim: []
+    focus:
+      - MERGE and incremental loads
+      - Schema evolution
+      - Permissions in Unity Catalog
+    links:
+      - title: 'Build a production pipeline live: raw files to a medallion lakehouse'
+        url: https://www.youtube.com/watch?v=s5gv46DcRSs
+        type: video
+        length: 0:52:00
+      - title: 'End-to-end data engineering project on Databricks: FMCG domain'
+        url: https://www.youtube.com/watch?v=U6ZUKWdfSLY
+        type: video
+        length: '2:56:49'
+        chapters:
+          - at: 0:00:00
+            title: Intro
+            skip_if: 1
+          - at: 0:00:57
+            title: Project and stakeholder discussion
+            skip_if: 2
+          - at: 0:04:40
+            title: Tech architecture
+            skip_if: 2
+          - at: 0:09:47
+            title: Data model
+            skip_if: 2
+            skill: modeling
+          - at: 0:16:42
+            title: Setup, catalog and data import
+            skip_if: 2
+          - at: 0:27:36
+            title: AWS account and S3
+            skip_if: 2
+            skill: cloud
+          - at: 0:34:34
+            title: Dimension processing
+            skip_if: 3
+          - at: '1:40:23'
+            title: 'Fact processing: historical load'
+            skip_if: 3
+          - at: '2:02:11'
+            title: 'Fact processing: incremental load'
+            skip_if: 3
+          - at: '2:25:51'
+            title: Orchestration
+            skip_if: 3
+            skill: pipelines
+          - at: '2:38:07'
+            title: Denormalized table and Genie
+            skip_if: 3
+            skill: llm
+          - at: '2:43:24'
+            title: Dashboarding
+            skip_if: 3
+          - at: '2:54:46'
+            title: Stakeholder review
+            skip_if: 2
+      - title: End-to-end project with Lakeflow Spark Declarative Pipelines
+        url: https://www.youtube.com/watch?v=bIIC44n2Dss
+        type: video
+        length: '1:35:02'
+        note: Optional second project. Watch after the FMCG one
+        chapters:
+          - at: 0:00:00
+            title: Intro and project
+            skip_if: 1
+          - at: 0:05:32
+            title: Architecture and data
+            skip_if: 2
+          - at: 0:09:10
+            title: Catalog, schemas and S3
+            skip_if: 2
+          - at: 0:16:41
+            title: Declarative vs imperative
+            skip_if: 2
+          - at: 0:18:19
+            title: Bronze and silver layers
+            skip_if: 3
+          - at: 0:35:53
+            title: Key concepts
+            skip_if: 3
+          - at: 0:51:03
+            title: Trips table
+            skip_if: 3
+          - at: '1:10:53'
+            title: Gold layer
+            skip_if: 3
+          - at: '1:19:46'
+            title: Incremental load
+            skip_if: 3
+          - at: '1:25:20'
+            title: Access management
+            skip_if: 3
+          - at: '1:32:42'
+            title: Stakeholder overview
+            skip_if: 2
+    prompt: 'Quiz me on the medallion architecture and Delta Lake, interview style: why each layer, what MERGE does, what happens when a new column arrives. One question at a time, then
+      grade me.'
+    task: 'Build the FMCG project along with the video, then add one change of your own: a new source column handled with schema evolution.'
+  - id: cloud
+    phase: 3
+    hours: 6
+    skill: cloud
+    name: 'One cloud, well: storage, ingestion, security, cost'
+    why: Every data engineer job names a cloud. Azure leads in India, AWS in the US. Learn one well; the ideas carry over to the others.
+    topics:
+      - 'Object storage: S3 or Azure Data Lake Storage'
+      - 'Ingestion: Azure Data Factory or AWS Glue'
+      - 'Identity and access: IAM roles, service principals, least privilege'
+      - 'Secrets: Key Vault or Secrets Manager'
+      - 'Cost: what you pay for, and how to stop a surprise bill'
+      - 'Microsoft Fabric: what it is and when companies pick it'
+    skim: []
+    focus:
+      - Storage and access
+      - Cost
+    links:
+      - title: 'Fundamentals of data engineering masterclass: cloud chapters'
+        url: https://www.youtube.com/watch?v=hf2go3E2m8g
+        type: video
+        length: '3:02:26'
+        note: External, by Darshil Parmar. Start at 1:52:01
+        chapters:
+          - at: 0:00:00
+            title: Introduction
+            skip_if: 3
+          - at: '1:52:01'
+            title: Data lake
+            skip_if: 3
+          - at: '2:01:41'
+            title: Big data landscape
+            skip_if: 2
+          - at: '2:03:16'
+            title: Cloud computing
+          - at: '2:09:00'
+            title: AWS data engineering services
+          - at: '2:17:33'
+            title: AWS case study
+          - at: '2:25:57'
+            title: GCP data engineering
+          - at: '2:27:07'
+            title: Azure data engineering
+          - at: '2:32:32'
+            title: Modern data architecture
+          - at: '2:37:32'
+            title: Skills for data engineering
+            skip_if: 2
+      - title: 'Microsoft Learn: Azure Data Fundamentals (DP-900 path)'
+        url: https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/
+        type: course
+        note: Free. Pick Azure if you target India
+      - title: 'AWS Skill Builder: data analytics and engineering'
+        url: https://skillbuilder.aws/
+        type: course
+        note: Free tier. Pick AWS if you target the US
+      - title: 'Microsoft Learn: Get started with Microsoft Fabric'
+        url: https://learn.microsoft.com/en-us/training/paths/get-started-fabric/
+        type: course
+    prompt: 'I am learning Azure (or AWS) for data engineering. Give me a 5-step hands-on lab: create storage, land a file, copy it with Data Factory (or Glue), lock down access, set
+      a budget alert. One step at a time.'
+    task: Land your Mission 1 files in cloud storage, give one identity read-only access, and set a budget alert at a small amount.
+  - id: dbt
+    phase: 4
+    hours: 6
+    skill: pipelines
+    name: 'dbt: transform with SQL like an engineer'
+    why: 'dbt brings software engineering to SQL: version control, tests, documentation and lineage. It is how most analytics and data engineering teams build their models.'
+    topics:
+      - Models, sources and refs
+      - 'Materializations: view, table, incremental'
+      - 'Tests: unique, not null, accepted values, relationships'
+      - Docs and the lineage graph
+      - Snapshots for slowly changing dimensions
+      - Jinja and macros, only when needed
+    skim:
+      - Installation
+      - Macros
+    focus:
+      - Incremental models
+      - Tests
+      - Snapshots
+    links:
+      - title: 'dbt for data analytics and engineering: full course with 2 projects'
+        url: https://www.youtube.com/watch?v=1Bf049kXV2g
+        type: video
+        length: '8:28:36'
+        note: External, by Luke Barousse. Use the chapters
+        chapters:
+          - at: 0:00:00
+            title: Course intro
+            skip_if: 1
+          - at: 0:06:11
+            title: What is dbt
+            skip_if: 1
+          - at: 0:13:21
+            title: Data and project intro
+            skip_if: 2
+          - at: 0:22:12
+            title: Tool setup
+            skip_if: 1
+          - at: 0:40:41
+            title: dbt setup
+            skip_if: 1
+          - at: '1:21:42'
+            title: Models
+            skip_if: 2
+          - at: '1:38:31'
+            title: Dependencies and Jinja
+            skip_if: 2
+          - at: '1:59:45'
+            title: Properties
+            skip_if: 2
+          - at: '2:13:53'
+            title: Docs and the DAG
+            skip_if: 2
+          - at: '2:34:06'
+            title: Materializations
+            skip_if: 2
+          - at: '2:46:21'
+            title: Tests part 1
+            skip_if: 2
+          - at: '2:59:44'
+            title: Ship and automate
+            skip_if: 3
+          - at: '3:16:33'
+            title: Showcase
+            skip_if: 2
+          - at: '3:30:38'
+            title: To the cloud
+            skip_if: 3
+          - at: '3:46:18'
+            title: Local setup
+            skip_if: 2
+          - at: '4:05:59'
+            title: Data modeling
+            skip_if: 3
+            skill: modeling
+          - at: '4:34:26'
+            title: Jinja part 2
+            skip_if: 3
+          - at: '5:02:36'
+            title: Macros part 1
+            skip_if: 2
+          - at: '5:25:38'
+            title: Macros part 2
+            skip_if: 2
+          - at: '5:43:14'
+            title: The star schema
+            skip_if: 3
+            skill: modeling
+          - at: '6:05:54'
+            title: Analyses
+            skip_if: 2
+          - at: '6:18:32'
+            title: Tests part 2
+            skip_if: 3
+          - at: '6:44:48'
+            title: Tests part 3
+            skip_if: 3
+          - at: '7:01:02'
+            title: Snapshots
+            skip_if: 3
+          - at: '7:37:06'
+            title: Incremental models
+            skip_if: 3
+          - at: '8:02:28'
+            title: Production orchestration
+            skip_if: 3
+          - at: '8:16:06'
+            title: Capstone
+            skip_if: 2
+      - title: dbt Fundamentals (free course by dbt Labs)
+        url: https://learn.getdbt.com/courses/dbt-fundamentals
+        type: course
+    prompt: I am modelling orders data with dbt. Review my staging, intermediate and mart models, and tell me which tests are missing. Do not write the models for me.
+    task: Rebuild your Mission 1 warehouse as dbt models with at least 10 tests and the docs site.
+  - id: airflow
+    phase: 4
+    hours: 5
+    skill: pipelines
+    name: Airflow and orchestration
+    why: A pipeline is only useful if it runs on time, in the right order, and tells you when it does not. Orchestrators do that; Airflow is the most asked for.
+    topics:
+      - DAGs, tasks and dependencies
+      - Schedules, catch-up and backfill
+      - Retries, timeouts and alerts
+      - Passing data between tasks (and when not to)
+      - Running dbt from Airflow
+      - 'Managed options: Lakeflow Jobs, Azure Data Factory, MWAA, Cloud Composer'
+    skim:
+      - Installing Airflow by hand
+    focus:
+      - Backfill
+      - Retries and alerts
+    links:
+      - title: What is Apache Airflow?
+        url: https://www.youtube.com/watch?v=P6gsMOoXFLU
+        type: video
+        length: 0:08:41
+      - title: 'Airflow tutorial for beginners: full course'
+        url: https://www.youtube.com/watch?v=K9AnJ9_ZAXE
+        type: video
+        length: '2:01:13'
+        note: External, by coder2j
+        chapters:
+          - at: 0:00:00
+            title: Airflow introduction
+            skip_if: 1
+          - at: 0:03:06
+            title: Run Airflow in Python env
+            skip_if: 2
+          - at: 0:10:44
+            title: Run Airflow in Docker
+            skip_if: 1
+          - at: 0:17:55
+            title: Basics and core concepts
+            skip_if: 2
+          - at: 0:21:55
+            title: Task lifecycle
+            skip_if: 2
+          - at: 0:26:19
+            title: Architecture
+            skip_if: 3
+          - at: 0:28:14
+            title: DAG with Bash operator
+            skip_if: 2
+          - at: 0:40:09
+            title: DAG with Python operator
+            skip_if: 2
+          - at: 0:45:04
+            title: XComs
+            skip_if: 3
+          - at: 0:52:53
+            title: TaskFlow API
+            skip_if: 3
+          - at: 0:57:56
+            title: Catch-up and backfill
+            skip_if: 3
+          - at: '1:02:09'
+            title: Scheduling with cron
+            skip_if: 3
+          - at: '1:07:25'
+            title: Postgres connection and operator
+            skip_if: 3
+          - at: '1:19:30'
+            title: Install Python packages
+            skip_if: 3
+          - at: '1:29:34'
+            title: S3 sensor
+            skip_if: 3
+          - at: '1:42:37'
+            title: 'Hooks: S3 and Postgres'
+            skip_if: 3
+          - at: '2:00:43'
+            title: Bonus
+            skip_if: 1
+    prompt: 'Design an Airflow DAG with me for a nightly pipeline: ingest, dbt build, checks, publish. Ask me what happens when each step fails, and grade my answers on retries, alerts
+      and backfill.'
+    task: Schedule your Mission 1 pipeline in Airflow with retries and a failure alert. Backfill 7 days and prove nothing was counted twice.
+  - id: quality
+    phase: 4
+    hours: 4
+    skill: pipelines
+    name: Data quality, CI/CD and reliability
+    why: 'Bad data that looks fine is worse than a failed job. Companies hire data engineers they can trust: checks before data reaches people, and alerts that say what to fix.'
+    topics:
+      - 'Checks: schema, nulls, uniqueness, volume, freshness'
+      - 'Data contracts: what you promise about each column'
+      - Quarantine bad rows instead of failing everything
+      - 'CI/CD: run tests on every pull request with GitHub Actions'
+      - 'Runbooks and on-call: how to rerun a day'
+      - 'Observability: lineage and freshness dashboards'
+    skim: []
+    focus:
+      - Freshness and volume checks
+      - CI on every pull request
+    links:
+      - title: dbt data tests
+        url: https://docs.getdbt.com/docs/build/data-tests
+        type: docs
+      - title: Great Expectations docs
+        url: https://docs.greatexpectations.io/docs/home/
+        type: docs
+      - title: 'Databricks: manage data quality with pipeline expectations'
+        url: https://docs.databricks.com/aws/en/ldp/expectations
+        type: docs
+      - title: GitHub Actions docs
+        url: https://docs.github.com/actions
+        type: docs
+    prompt: Here is my table and what the business uses it for. List the 10 data quality checks you would add, in priority order, and ask me which failures should stop the pipeline and
+      which should only warn.
+    task: Add freshness, volume and uniqueness checks to your pipeline, and a GitHub Actions workflow that runs dbt tests on every pull request.
+  - id: streaming
+    phase: 4
+    hours: 6
+    skill: streaming
+    name: Kafka and streaming
+    why: Fraud checks, delivery tracking and live dashboards cannot wait for a nightly batch. Learn when streaming is worth it, and the basics of building one.
+    topics:
+      - Events, topics, partitions, consumer groups
+      - 'Delivery guarantees: at least once, exactly once'
+      - 'Spark Structured Streaming: windows and watermarks'
+      - Late and duplicate events
+      - 'Managed options: Event Hubs, Kinesis, Confluent'
+      - When batch every 15 minutes is enough
+    skim: []
+    focus:
+      - Partitions and consumer groups
+      - Watermarks and late data
+    links:
+      - title: Kafka deep dive for system design
+        url: https://www.youtube.com/watch?v=DU8o-OTeoCc
+        type: video
+        length: 0:43:31
+        note: External, by Hello Interview
+        chapters:
+          - at: 0:00:00
+            title: Intro
+            skip_if: 1
+          - at: 0:01:53
+            title: Motivating example
+            skip_if: 2
+          - at: 0:08:09
+            title: Overview
+            skip_if: 2
+          - at: 0:18:41
+            title: When to use Kafka
+            skip_if: 3
+          - at: 0:23:43
+            title: Deep dives
+            skip_if: 3
+          - at: 0:41:54
+            title: Conclusion
+            skip_if: 2
+      - title: Apache Kafka 101 (free course by Confluent)
+        url: https://developer.confluent.io/courses/apache-kafka/events/
+        type: course
+      - title: Spark Structured Streaming programming guide
+        url: https://spark.apache.org/docs/latest/streaming/index.html
+        type: docs
+    prompt: Explain Kafka partitions, consumer groups and exactly-once to me with a food delivery example. Then give me 3 scenarios and ask me whether each needs streaming or a 15-minute
+      batch.
+    task: Send events to a Kafka topic (or Event Hubs) and update one table every minute with Spark Structured Streaming. Handle one late event.
+  - id: aipipe
+    phase: 5
+    hours: 6
+    skill: llm
+    name: AI inside your pipelines
+    why: 'Most company data is text: tickets, reviews, emails, PDFs. LLMs can turn it into tables, but only a data engineer can make that reliable, cheap and checked.'
+    topics:
+      - How LLMs work, in plain words, and what they get wrong
+      - Prompting for structured output (JSON with a fixed schema)
+      - 'AI functions in SQL: ai_query, ai_classify, ai_extract, ai_parse_document'
+      - Checking AI output against human labels
+      - Cost per 1,000 rows, batching and caching
+      - When a rule or regex beats an LLM
+    skim:
+      - AI family tree
+    focus:
+      - Structured output
+      - Checking AI output
+    links:
+      - title: AI basics in one video
+        url: https://www.youtube.com/watch?v=VGFpV3Qj4as
+        type: video
+        length: '1:00:44'
+        chapters:
+          - at: 0:00:00
+            title: Introduction
+            skip_if: 1
+          - at: 0:00:16
+            title: AI family tree
+            skip_if: 2
+          - at: 0:03:02
+            title: Machine learning
+            skip_if: 2
+          - at: 0:15:55
+            title: Deep learning
+            skip_if: 2
+          - at: 0:34:18
+            title: Generative AI
+            skip_if: 3
+          - at: 0:36:50
+            title: Traditional AI vs Gen AI
+            skip_if: 2
+          - at: 0:39:21
+            title: Large language models
+            skip_if: 3
+          - at: 0:44:06
+            title: AI agents and agentic AI
+            skip_if: 3
+          - at: 0:56:02
+            title: Agent vs agentic AI vs Gen AI
+            skip_if: 3
+      - title: Databricks AI Functions
+        url: https://docs.databricks.com/aws/en/large-language-models/ai-functions
+        type: docs
+      - title: AI-written reasons inside a pipeline (Lakebase project)
+        url: https://www.youtube.com/watch?v=2BkUARkg85Q
+        type: video
+        length: '1:52:48'
+        until: '1:27:17'
+        chapters:
+          - at: '1:21:30'
+            title: AI-written fraud reasons in plain English
+          - at: '1:24:38'
+            title: 'Recap: Lakehouse to model'
+            skip_if: 2
+    prompt: I have 5,000 customer tickets in a table. Help me design an AI step that adds category, product and urgency columns. Ask me how I will check it is right and what it will
+      cost, before any code.
+    task: Classify 200 rows of free text with an AI function or an LLM API, compare with 50 labels you wrote yourself, and report the accuracy and cost.
+  - id: semantic
+    phase: 5
+    hours: 5
+    skill: llm
+    name: Semantic layer, governance and AI agents
+    why: Business users now ask data questions in plain English through Genie or Copilot. The answers are only right if the data engineer defined the metrics, the names and the permissions
+      first.
+    topics:
+      - 'Metric views and semantic models: one definition of revenue'
+      - Table and column descriptions AI can read
+      - 'Genie spaces: instructions, example questions, scoring'
+      - Permissions and row-level security
+      - 'AI agents and MCP: read-only access, approvals, logging'
+      - Never let an agent write to production without a human
+    skim: []
+    focus:
+      - One definition per metric
+      - Agents with read-only access
+    links:
+      - title: Genie on governed tables (Lakebase project)
+        url: https://www.youtube.com/watch?v=2BkUARkg85Q
+        type: video
+        length: '1:52:48'
+        chapters:
+          - at: '1:46:50'
+            title: 'Genie: ask questions in plain English'
+          - at: '1:49:54'
+            title: Full project recap
+            skip_if: 2
+      - title: 'Databricks Genie: set up a space'
+        url: https://docs.databricks.com/aws/en/genie/
+        type: docs
+      - title: Unity Catalog metric views
+        url: https://docs.databricks.com/aws/en/metric-views/
+        type: docs
+      - title: How to manage AI agents in production (a Databricks engineer explains)
+        url: https://www.youtube.com/watch?v=vpuOkeuCjhU
+        type: video
+        length: 0:40:00
+        chapters:
+          - at: 0:00:00
+            title: An AI agent deleted a production database
+          - at: 0:03:42
+            title: How the game works
+            skip_if: 2
+          - at: 0:04:20
+            title: 'Level 1: what agents may touch'
+          - at: 0:17:25
+            title: 'Level 2: disasters'
+          - at: 0:22:15
+            title: Terms every data engineer must know
+          - at: 0:25:40
+            title: Careers in the AI era
+            skip_if: 2
+          - at: 0:28:00
+            title: Q and A
+            skip_if: 2
+          - at: 0:37:17
+            title: Next and wrap-up
+            skip_if: 1
+    prompt: Act as a CFO asking my Genie space 10 questions about revenue. For each answer, tell me whether a missing metric definition, a bad column name or a permission could make
+      it wrong.
+    task: Write descriptions for every gold table and column, define 3 metrics once, and build a Genie space you score on 10 questions.
+  - id: vector
+    phase: 5
+    hours: 5
+    skill: llm
+    name: Embeddings, vector search and RAG pipelines
+    why: AI assistants answer from company documents through RAG. Someone has to parse, chunk, embed and keep that index fresh and secure. That someone is increasingly the data engineer.
+    topics:
+      - What embeddings and vector search are
+      - Parsing PDFs and chunking
+      - Building a vector index from a Delta table
+      - Keeping the index in sync when documents change
+      - Access control on documents
+      - Measuring retrieval quality
+    skim: []
+    focus:
+      - Index sync
+      - Access control
+    links:
+      - title: RAG explained (Codebasics)
+        url: https://www.youtube.com/watch?v=dDkynerzV-Q
+        type: video
+      - title: Databricks Vector Search
+        url: https://docs.databricks.com/aws/en/vector-search/vector-search
+        type: docs
+      - title: 'pgvector: vector search inside Postgres'
+        url: https://github.com/pgvector/pgvector
+        type: docs
+        note: If you are not on Databricks
+    prompt: I am building a pipeline that turns 40 policy PDFs into a vector index. Quiz me on chunk size, metadata, sync when a PDF changes, and who may see what. One question at a
+      time.
+    task: Parse and chunk 10 PDFs, build a vector index, change one PDF, and prove the index updated.
+  - id: platform2
+    phase: 6
+    hours: 4
+    skill: cloud
+    name: 'A second platform: Snowflake or Microsoft Fabric'
+    why: Many companies run Snowflake or Fabric instead of (or next to) Databricks. Knowing two platforms shows you learn tools, not just one tool.
+    topics:
+      - 'Snowflake: warehouses, stages, Snowpipe, streams and tasks'
+      - 'Fabric: OneLake, lakehouse, warehouse, pipelines'
+      - Cost models compared
+      - Moving a model between platforms
+    skim: []
+    focus:
+      - Cost model
+      - Loading data
+    links:
+      - title: What is Snowflake? Learn Snowflake in 30 minutes
+        url: https://www.youtube.com/watch?v=h78-o40MnRM
+        type: video
+        length: 0:31:16
+      - title: 'Microsoft Learn: Fabric Data Engineer (DP-700 path)'
+        url: https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/
+        type: course
+    prompt: 'Compare Databricks, Snowflake and Fabric for a mid-size retail company: cost, skills needed, AI features. Ask me which I would choose and push back on my reasons.'
+    task: Load your Mission 1 data into Snowflake or Fabric and rebuild one gold table there.
+  - id: perf
+    phase: 6
+    hours: 4
+    skill: spark
+    name: Performance and cost tuning
+    why: Senior interviews ask why a job is slow and why the bill is high. Learn to read the evidence and fix the cause, not the symptom.
+    topics:
+      - 'Spark UI: stages, skew, spills'
+      - Partitioning, clustering, file sizes and compaction
+      - Broadcast joins and caching
+      - Right-sizing compute and auto-stop
+      - Query plans in the warehouse
+    skim: []
+    focus:
+      - Skew
+      - File sizes
+    links:
+      - title: 'Databricks: comprehensive guide to optimize workloads'
+        url: https://www.databricks.com/discover/pages/optimize-data-workloads-guide
+        type: docs
+      - title: Designing Data-Intensive Applications (book)
+        url: https://dataintensive.net/
+        type: article
+        note: The book senior data engineers recommend most
+    prompt: Here is my slow Spark job and its plan. Ask me questions like a senior engineer until I find the cause myself.
+    task: Make your slowest Mission 2 query at least 2 times faster and write down what changed and why.
+  - id: resume
+    phase: 7
+    hours: 3
+    skill: null
+    name: Resume and a LinkedIn post for every project
+    why: 'By now you have four shipped projects: a batch pipeline, a lakehouse, a production pipeline and an AI-ready data layer. This phase turns them into offers.'
+    topics:
+      - A one-page resume, one quantified bullet per project
+      - A LinkedIn post for every project you shipped
+      - An architecture diagram in every README
+    skim:
+      - Fancy templates
+    focus:
+      - One number in every bullet
+    links:
+      - title: Resume tips and templates
+        url: https://www.youtube.com/watch?v=buQSI8NLOMw
+        type: video
+        length: 0:24:02
+      - title: Data engineering resume template (Codebasics)
+        url: https://codebasics.io/resources/data-engineering-resume-template
+        type: tool
+    prompt: Here is my resume and my 4 project READMEs. Rewrite my resume as one page for a data engineer role, with one number in each project bullet (rows, runtime, cost, tests). No
+      buzzwords.
+    task: A one-page resume with one quantified bullet per project, and a LinkedIn post for every project you shipped.
+  - id: interview
+    phase: 7
+    hours: 8
+    skill: null
+    name: SQL, Python and data system design interviews
+    why: 'Data engineer interviews have a pattern: a live SQL round, a Python round, a data modeling or system design round, and the story of your projects.'
+    topics:
+      - 'Live SQL: window functions, CTEs, dedupe, gaps and islands'
+      - 'Python: parse a file, call an API, transform a dict, explain complexity'
+      - 'Data modeling: design a schema for a business, live'
+      - 'System design: batch vs streaming, the lakehouse, failure and backfill'
+      - 'Behavioural: the STAR method'
+      - 'Telling the story of each project: the problem, your choices, what broke, and the numbers'
+    skim:
+      - Big O theory
+    focus:
+      - Live SQL
+      - Data system design
+    links:
+      - title: DataLemur SQL interview questions
+        url: https://datalemur.com/questions
+        type: tool
+      - title: 'StrataScratch: data engineer interview questions'
+        url: https://www.stratascratch.com/
+        type: tool
+      - title: Kafka and streaming in system design interviews
+        url: https://www.youtube.com/watch?v=DU8o-OTeoCc
+        type: video
+        length: 0:43:31
+        chapters:
+          - at: 0:18:41
+            title: When to use Kafka
+          - at: 0:23:43
+            title: Deep dives
+      - title: Interview practice skill (free, for Claude)
+        url: https://github.com/codebasics/data-engineer-mission-map/tree/main/skills/interview-practice
+        type: tool
+    prompt: 'Act as the hiring manager for this data engineer job description. Interview me for 20 minutes: one SQL problem, one data modeling question, one system design question about
+      my projects. Then grade me and tell me the 3 things to fix.'
+    task: Solve 20 interview SQL problems out loud. Answer 3 questions per project and record yourself once. Run 2 mock system design interviews with an AI assistant or a study partner.
+  - id: outreach
+    phase: 7
+    hours: 4
+    skill: null
+    name: Cold emails, cold messages, cold calls and referrals
+    why: 'Do not wait for replies to job ads. Reach the people who hire, with proof: short, personal, one project link, one polite follow-up. Then ask your network pool for referrals.'
+    topics:
+      - Pick 30 companies from this week's job list and find the hiring manager
+      - 'Find their email: the company site, LinkedIn, or the company''s email pattern'
+      - 'Cold email in 4 lines: who you are, why this company, one project that proves it, a small ask'
+      - A subject line that is specific, not 'Job application'
+      - 'Cold LinkedIn message: shorter, same 4 lines'
+      - A 60-second cold call
+      - Ask your network pool for referrals, and refer them back
+      - Follow up once after 5 to 7 days, then move on
+    skim:
+      - Mass applying
+    focus:
+      - One project link in every email
+      - Follow up once, politely
+    links:
+      - title: This week's data engineer jobs (from the job pulse)
+        url: https://github.com/codebasics/data-engineer-mission-map/blob/main/data/data-engineer-jobs.csv
+        type: tool
+      - title: How to write a cold email (Codebasics)
+        url: https://youtu.be/tD_sQSzq6uY
+        type: video
+      - title: The referral method (Codebasics)
+        url: https://bit.ly/3tezRFi
+        type: video
+      - title: Cold email templates for job seekers (Hunter)
+        url: https://hunter.io/templates/networking/job
+        type: tool
+      - title: How to ace a cold email, according to hiring experts (CNBC)
+        url: https://www.cnbc.com/2023/07/03/how-to-ace-a-cold-email-according-to-hiring-experts.html
+        type: article
+      - title: Data engineer jobs on LinkedIn
+        url: https://www.linkedin.com/jobs/search/?keywords=Data%20Engineer
+        type: tool
+      - title: Data engineer jobs on Naukri
+        url: https://www.naukri.com/data-engineer-jobs
+        type: tool
+      - title: Codebasics Discord (ask for referrals)
+        url: https://discord.gg/r42Kbuk
+        type: tool
+    prompt: 'Here is a job post and my best project. Write a cold email to the hiring manager: a specific subject line and 4 short lines (who I am, why this company, one project link,
+      a small ask). Then a 40-word LinkedIn version and a 60-second cold call script. Plain words, no flattery.'
+    task: 'This week: 10 cold emails or messages, 3 cold calls, 3 referral requests from your network pool and 10 matched applications. Track every one.'
+  - id: mentoring
+    phase: 7
+    hours: 3
+    skill: null
+    name: Mentoring and leadership (core skill)
+    why: Job posts ask for mentoring and ownership even at junior levels, and helping others is how you get noticed. You learn twice by teaching once.
+    topics:
+      - Answer 10 questions a week on Discord or in your study group
+      - Run one study session or code review for your group
+      - 'Teach what you learn: a short post or video for every project'
+      - Pair with someone a few weeks behind you
+      - 'Find your own mentor: a senior data engineer you check in with once a month'
+      - Toastmasters or a local meetup talk to practise speaking
+    skim: []
+    focus:
+      - Teach what you learn
+      - Run one study session
+    links:
+      - title: Mentoring software engineers (The Pragmatic Engineer)
+        url: https://blog.pragmaticengineer.com/mentoring/
+        type: article
+      - title: 'StaffEng: guides to technical leadership'
+        url: https://staffeng.com/guides/
+        type: article
+      - title: 'Toastmasters: find a club'
+        url: https://www.toastmasters.org/find-a-club
+        type: tool
+      - title: 'Codebasics Discord: help others'
+        url: https://discord.gg/r42Kbuk
+        type: tool
+    prompt: 'I am running a 45-minute study session on the medallion architecture for 5 learners. Help me plan it: one explanation, one hands-on exercise, and 3 questions to check understanding.
+      Then give me feedback on how I explain incremental loads.'
+    task: Answer 10 questions on Discord, run one study session for your group, and write one post teaching what you built.
+missions:
+  - code: M1
+    title: Batch Pipeline
+    hook: From messy files to a clean warehouse
+    theme: '#3B82F6'
+    thumb: pipeline
+    hours: 28
+    skills:
+      - python
+      - sql
+      - modeling
+    repo: de-mission-1-batch-pipeline
+    scenario: '{co} runs on CSV exports and a creaky API. Every Monday an analyst spends 6 hours stitching {txn} together by hand, and the numbers never match finance. Build a batch
+      pipeline that pulls the data, cleans it and loads a star schema that answers the business questions in seconds.'
+    youBuild: A tested, Dockerised batch pipeline into a Postgres star schema with slowly changing dimensions
+    stack:
+      - Python
+      - Pandas
+      - PostgreSQL
+      - SQL
+      - Docker
+      - pytest
+    learn:
+      - title: Data engineering fundamentals for analysts
+        url: https://www.youtube.com/watch?v=V1HRrdi4nOs
+        type: video
+      - title: Star vs snowflake schema
+        url: https://www.youtube.com/watch?v=hQvCOBv_-LE
+        type: video
+      - title: SQL data warehouse from scratch (Data with Baraa)
+        url: https://www.youtube.com/watch?v=9GVqKuTVANE
+        type: video
+      - title: Docker tutorial for beginners
+        url: https://www.youtube.com/watch?v=_YEUMen_khg
+        type: video
+    datasets:
+      - file: data/{slug}/daily/
+        what: '30 days of daily CSV exports of {txn}, with real mess: duplicates, late rows, bad dates'
+      - file: api_mock/
+        what: A small local API that serves customers and products, 100 rows a page
+      - file: business_questions.md
+        what: 10 questions the warehouse must answer
+      - file: expected_answers.csv
+        what: The right answers, to check yours against
+    build:
+      - Extract the daily files and the paged API, with retries and logging
+      - 'Validate and clean: types, duplicates, late-arriving rows; reject bad rows to a quarantine table'
+      - 'Design a star schema: one fact table and 3 dimensions, with SCD Type 2 on customers'
+      - 'Load incrementally and make reruns safe: the same day twice gives the same result'
+      - Answer the 10 business questions in SQL and match the expected answers
+      - pytest tests and docker compose so anyone can run it with one command
+    stretch: 'Generate a data dictionary from the schema, and a run report: rows in, rows loaded, rows rejected and why.'
+    interview:
+      - Why a star schema and not one wide table?
+      - A file arrives two days late. What does your pipeline do?
+      - What makes a pipeline idempotent, and how did you prove yours is?
+      - How did you choose the grain of your fact table?
+      - What changes when this has to handle 100 times the data, or data that arrives every second? Walk through partitioning, incremental processing, compute size and cost.
+    bullet: Built a Dockerised batch pipeline for {co} {txn} into a Postgres star schema with SCD Type 2, incremental and idempotent loads, quarantine for bad rows and pytest tests.
+    insight: SQL is the most required skill in data engineer job posts. A warehouse model you can defend line by line is what the first interview round checks.
+  - code: M2
+    title: Lakehouse
+    hook: Medallion lakehouse on Databricks
+    theme: '#6F53C1'
+    thumb: lakehouse
+    hours: 30
+    skills:
+      - spark
+      - sql
+      - cloud
+    repo: de-mission-2-lakehouse
+    scenario: '{co} has just bought a smaller rival. Two companies, two systems, two formats for the same {txn}. Leadership wants one view by the end of the quarter. Build a medallion
+      lakehouse on Databricks that lands both companies'' files from cloud storage, conforms them, and serves gold tables a dashboard and Genie can trust.'
+    youBuild: A bronze, silver and gold lakehouse on Databricks with incremental MERGE loads and a governed gold layer
+    stack:
+      - Databricks Free Edition
+      - PySpark
+      - Spark SQL
+      - Delta Lake
+      - Unity Catalog
+      - Amazon S3 or Azure Data Lake Storage
+    learn:
+      - title: Databricks tutorial with an end-to-end project
+        url: https://www.youtube.com/watch?v=761SQ9Hxbic
+        type: video
+      - title: FMCG lakehouse project on Databricks
+        url: https://www.youtube.com/watch?v=U6ZUKWdfSLY
+        type: video
+      - title: Medallion lakehouse live session
+        url: https://www.youtube.com/watch?v=s5gv46DcRSs
+        type: video
+      - title: Spark Declarative Pipelines project
+        url: https://www.youtube.com/watch?v=bIIC44n2Dss
+        type: video
+    datasets:
+      - file: company_a/
+        what: 2 years of {txn} as CSV
+      - file: company_b/
+        what: The same kind of data as JSON, with different names, codes and currencies
+      - file: mapping.csv
+        what: Product and region codes to match the two companies
+      - file: new_month/
+        what: One more month of files, with one new column, for the incremental load
+    build:
+      - Land raw files in bronze with a load date and source
+      - Clean, deduplicate and conform both companies in silver, with schema checks
+      - Build gold fact and dimension tables, and one wide table for BI
+      - Load the new month incrementally with MERGE, and handle the new column with schema evolution
+      - 'Set Unity Catalog permissions: analysts read gold only'
+      - Find your slowest query in the Spark plan and make it faster with partitioning or clustering
+    stretch: Rebuild silver and gold as a Lakeflow Spark Declarative Pipeline with expectations, and compare how much code you no longer need.
+    interview:
+      - Why three layers? What does each one protect you from?
+      - A daily job became 3 times slower. How do you find out why in Spark?
+      - How did you make the incremental load safe to rerun?
+      - Who can see what in your lakehouse, and how is that enforced?
+      - What changes when this has to handle 100 times the data, or data that arrives every second? Walk through partitioning, incremental processing, compute size and cost.
+    bullet: Built a medallion lakehouse on Databricks that merged two companies' {txn} for {co}, with incremental MERGE loads, schema evolution, Unity Catalog access control and a 2x
+      faster gold query.
+    insight: Databricks and Spark are among the most asked-for tools in data engineer posts, and the FMCG merger build is the most watched Codebasics data engineering project for a reason.
+  - code: M3
+    title: Production Pipeline
+    hook: Scheduled, tested, loud when it breaks
+    theme: '#20C997'
+    thumb: production
+    hours: 28
+    skills:
+      - pipelines
+      - git
+      - sql
+    repo: de-mission-3-production-pipeline
+    scenario: 'Your {co} pipeline works on your laptop. Now it has to run every night without you. Last month a broken file silently zeroed the revenue dashboard and nobody noticed for
+      3 days. Make it production grade: scheduled, tested, version controlled, and loud when something is wrong.'
+    youBuild: An orchestrated dbt and Airflow pipeline with data contracts, quality checks, CI/CD, backfills and alerts
+    stack:
+      - Airflow (or Lakeflow Jobs)
+      - dbt Core
+      - PostgreSQL or Databricks
+      - GitHub Actions
+      - Docker
+    learn:
+      - title: What is Apache Airflow?
+        url: https://www.youtube.com/watch?v=P6gsMOoXFLU
+        type: video
+      - title: dbt for data analytics and engineering
+        url: https://www.youtube.com/watch?v=1Bf049kXV2g
+        type: video
+      - title: dbt data tests
+        url: https://docs.getdbt.com/docs/build/data-tests
+        type: docs
+      - title: GitHub Actions docs
+        url: https://docs.github.com/actions
+        type: docs
+    datasets:
+      - file: incoming/
+        what: 14 days of {txn} files, 3 of them broken on purpose
+      - file: data_contract.yaml
+        what: What the business promises about each column
+      - file: sla.md
+        what: When the dashboard must be ready, and who to tell when it is not
+    build:
+      - dbt models for staging, intermediate and marts, with docs and lineage
+      - 'Tests and contract checks: nulls, uniqueness, accepted values, freshness and row counts'
+      - An Airflow DAG that runs ingest, dbt build and checks, with retries and backfill
+      - 'Alert on failure with a clear message: what broke, where, and how to fix it'
+      - 'GitHub Actions: lint and run dbt tests on every pull request'
+      - 'A runbook in the README: how to rerun a day and backfill a month'
+    stretch: 'Add a streaming leg: send new {txn} events through Kafka and update one table every minute with Spark Structured Streaming.'
+    interview:
+      - A broken file arrived at 2 am. Walk me through what your pipeline did.
+      - How do you backfill 3 months without double counting?
+      - What do you test in a data pipeline, and what do you not?
+      - When is dbt worth it over plain SQL scripts?
+      - What changes when this has to handle 100 times the data, or data that arrives every second? Walk through partitioning, incremental processing, compute size and cost.
+    bullet: 'Productionised a {co} data pipeline with Airflow and dbt: 25+ data quality tests, data contracts, CI on every pull request, backfills and failure alerts.'
+    insight: Interviewers ask about failure more than success. A runbook and a broken-file story will carry your system design round.
+  - code: M4
+    title: AI-Ready Data
+    hook: The data behind the company's AI
+    theme: '#FD7E15'
+    thumb: aidata
+    hours: 30
+    skills:
+      - llm
+      - spark
+      - sql
+    repo: de-mission-4-ai-ready-data
+    scenario: '{co} sits on thousands of {ticket} and PDFs nobody can query. Leadership wants two things: dashboards on what customers complain about, and an internal assistant that
+      answers from the {docs}. Both fail if the data under them is wrong. Build the data layer for both, and prove it is right.'
+    youBuild: An AI enrichment pipeline, a governed semantic layer with Genie, and a vector index kept in sync with its source
+    stack:
+      - Databricks (AI Functions, Vector Search, Genie, Unity Catalog)
+      - PySpark
+      - SQL
+      - Python
+    learn:
+      - title: 'Lakebase project: AI-written reasons and Genie'
+        url: https://www.youtube.com/watch?v=2BkUARkg85Q
+        type: video
+      - title: A senior data engineer's AI workflow
+        url: https://www.youtube.com/watch?v=4xUdRSf5Vs0
+        type: video
+      - title: How to manage AI agents in production
+        url: https://www.youtube.com/watch?v=vpuOkeuCjhU
+        type: video
+      - title: Databricks AI Functions
+        url: https://docs.databricks.com/aws/en/large-language-models/ai-functions
+        type: docs
+    datasets:
+      - file: tickets/
+        what: 5,000 {ticket} as JSON, with free text
+      - file: docs/{slug}/
+        what: 40 PDFs of {docs}
+      - file: labels_sample.csv
+        what: 200 tickets labelled by a human, to check the AI against
+      - file: questions.csv
+        what: 30 business questions for Genie, with the expected answers
+    build:
+      - 'Turn free-text tickets into a table with AI functions or an LLM API: category, product, sentiment, urgency'
+      - Check the AI against 200 human labels; send low-confidence rows to a review table
+      - Define governed metrics and table descriptions, then a Genie space scored on the 30 questions
+      - Parse and chunk the PDFs, embed them, and build a vector index that updates when a document changes
+      - 'Access control: who can query which tables and documents'
+      - Track cost per 1,000 rows and decide where a rule beats the AI
+    stretch: Give an AI agent read-only access to your gold tables through an MCP server, and log every query it runs.
+    interview:
+      - How do you know the AI's labels are right? What did you do with the ones that are not?
+      - A PDF changed. How does the vector index stay in sync, and how do you prove it?
+      - Why define a semantic layer before giving business users Genie?
+      - Would you let an AI agent write to production tables? What guardrails?
+      - What changes when this has to handle 100 times the data, or data that arrives every second? Walk through partitioning, incremental processing, compute size and cost.
+    bullet: 'Built an AI-ready data layer for {co}: LLM enrichment of 5,000 {ticket} checked against human labels, a governed Genie space scored on 30 questions, and a synced vector
+      index over {docs}.'
+    insight: Data engineers are now hired to build the data behind AI. This project shows you can, and that you check what the AI produces.

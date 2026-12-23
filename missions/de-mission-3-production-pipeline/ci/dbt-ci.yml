@@ -1,0 +1,21 @@
+# Copy to .github/workflows/dbt-ci.yml in your repo. Runs dbt build against a throwaway Postgres on every pull request.
+name: dbt CI
+on:
+  pull_request:
+jobs:
+  dbt:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env: {POSTGRES_USER: de, POSTGRES_PASSWORD: de, POSTGRES_DB: warehouse}
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: python scripts/make_data.py --domain retail
+      - run: for d in 2026-11-01 2026-11-02 2026-11-03; do python src/ingest.py --date $d; done
+      - run: cd dbt && dbt build --profiles-dir .
