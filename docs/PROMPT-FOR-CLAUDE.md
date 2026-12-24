@@ -9,7 +9,7 @@ The Data Engineer Mission Map is one offline HTML page (no login, no server) tha
 - 4 mission kits: Batch Pipeline, Lakehouse, Production Pipeline, AI-Ready Data. Each has a brief, starter code, a data generator for 6 industries and tests.
 - A weekly job pulse: the latest 1,000 data engineer posts from 8 countries, required skills only.
 - A tracker that learners edit on the page; their Excel file is where it is saved.
-- Career Shorts, a tutorial video box (video coming soon), the cohort box and AI tutor skills.
+- Career Shorts, a five-step guide (a video can be added later), the cohort box and AI tutor skills.
 
 ## Where everything lives
 GitHub repo: https://github.com/codebasics/data-engineer-mission-map (must be public for the Sync with GitHub button and kit links).

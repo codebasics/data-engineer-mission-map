@@ -14,6 +14,8 @@ CHANGES = [
   {"date": "23 Dec 2026", "title": "Review before publishing", "items": [
     I("Cohort box", "Removed 'Cohort 4 starts Saturday 9 Jan 2027'. The box now points to the bootcamp page for the next start date.",
       "The live bootcamp page says Cohort 1, and dates go stale inside a downloaded file.", "Bootcamp page, checked 23 Dec 2026", "cohort", DONE),
+    I("How to use this map", "The 'Video coming soon' box is now a five-step guide. When the video is ready, add its id in content/mission-map.yaml and it appears by itself.",
+      "The page is complete without a video, and nobody has to edit or resend the page later.", "Kiran", "Stuck? Get help", DONE),
     I("GitHub links", "Mission kits, AI skills, Sync, job pulse and job list now point to github.com/codebasics/data-engineer-mission-map.",
       "The repo is public in the codebasics organisation.", "Hem", "All GitHub links", DONE),
     I("Bootcamp link", "The Join the bootcamp button and the footer link now go to codebasics.io/live-bootcamp/ai-data-engineering-bootcamp.",
