@@ -5,9 +5,11 @@ Exit code 0 = loaded, 1 = contract failed (nothing loaded), 2 = duplicate file (
 """
 import argparse, os, sys, logging
 import pandas as pd, yaml
+from dotenv import load_dotenv
 from sqlalchemy import create_engine, text
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+load_dotenv()   # reads .env
 DOMAIN = os.getenv("DOMAIN", "retail")
 DB_URL = os.getenv("DB_URL", "postgresql+psycopg2://de:de@localhost:5432/warehouse")
 
