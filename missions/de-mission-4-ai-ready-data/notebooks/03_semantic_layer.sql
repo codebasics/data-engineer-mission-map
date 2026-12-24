@@ -13,5 +13,5 @@
 
 -- COMMAND ----------
 
--- TODO: a metric view. See https://docs.databricks.com/aws/en/metric-views/
+-- TODO: a metric view. See https://docs.databricks.com/aws/en/uc-semantics/metric-views/
 -- Measures to define: tickets, high_urgency_tickets, high_urgency_share, negative_share. Dimensions: month, channel, category, item.
