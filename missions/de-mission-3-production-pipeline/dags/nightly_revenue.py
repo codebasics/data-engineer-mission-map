@@ -5,7 +5,7 @@ TODO:
   * an on_failure_callback that sends a clear alert (Slack webhook, email, or a log line to start):
     which task, which date, which check, and the runbook link in the README
   * handle ingest exit code 2 (duplicate file): skip downstream tasks instead of failing
-  * catchup so you can backfill: airflow dags backfill nightly_revenue -s 2026-11-01 -e 2026-11-14
+  * catchup so you can backfill: airflow dags backfill nightly_revenue -s 2026-11-01 -e 2026-11-15
 """
 from datetime import datetime, timedelta
 from airflow import DAG
@@ -16,7 +16,7 @@ PROJECT = "/opt/project"
 with DAG(
     dag_id="nightly_revenue",
     start_date=datetime(2026, 11, 1),
-    end_date=datetime(2026, 11, 14),
+    end_date=datetime(2026, 11, 15),   # midnight, so the 14 November run at 20:00 is included
     schedule="0 20 * * *",          # 20:00 UTC = 01:30 IST
     catchup=False,                  # TODO: True when you are ready to backfill
     default_args={"retries": 0},    # TODO
