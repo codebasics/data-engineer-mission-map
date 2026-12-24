@@ -295,7 +295,6 @@ details.more>summary{font-size:13px}
 .coh{padding:32px 34px}
 #trk .card{padding:24px 26px}
 footer{margin-top:96px}
-.dbox ul.tps{margin:0 0 10px}.tps li{margin:3px 0}
 .it>div{display:flex;flex-wrap:wrap;align-items:center;column-gap:16px}
 .it>div>.t{flex-basis:100%}
 .it>div>details.more{margin-top:5px}
@@ -407,7 +406,7 @@ footer{margin-top:96px}
     <h1>Your mission map to become a job&#8209;ready <mark>AI&#8209;enabled data engineer</mark></h1>
     <p class="lead">Week by week, with free resources.</p>
     <div class="auto card">
-      <div class="at"><span class="ai"><span data-i="refresh-cw"></span></span><div><b>A mission map that stays up to date.</b><span id="cLine"></span></div></div>
+      <div class="at"><span class="ai"><span data-i="refresh-cw"></span></span><div><b>The first mission map that updates automatically every week.</b><span id="cLine"></span></div></div>
       <button class="btn primary" id="cStatus"><span data-i="github"></span><span class="t">Sync with GitHub</span></button>
     </div>
     <h2 class="four">The market is competitive.<br>Do <u>4 things at once</u>.</h2>
@@ -425,7 +424,7 @@ footer{margin-top:96px}
   </section>
 
   <section class="sect" id="road">
-    <div class="sh"><div><h2 id="roadH">Your week-by-week map</h2><p id="roadP"></p></div><span class="sp"></span><button class="btn primary" id="custBtn"><span data-i="sliders-horizontal"></span>Customise</button></div>
+    <div class="sh"><div><h2 id="roadH">Your week-by-week map</h2><p id="roadP"></p></div><span class="sp"></span><button class="btn primary" id="custBtn"><span data-i="sliders-horizontal"></span>Customize</button></div>
     <div class="card sum" id="sum"></div>
     <div id="weeks"></div>
   </section>
@@ -461,7 +460,7 @@ footer{margin-top:96px}
 
 <div class="ov hide" id="cust" role="dialog" aria-modal="true" aria-labelledby="custH">
   <div class="md">
-    <div class="hd"><h2 id="custH">Customise your map</h2><button class="x" id="custX" aria-label="Close"><span data-i="x"></span></button></div>
+    <div class="hd"><h2 id="custH">Customize your map</h2><button class="x" id="custX" aria-label="Close"><span data-i="x"></span></button></div>
     <p style="margin:0;color:var(--ink2);font-size:14px">Answer a few questions. We skip what you know and fit the weeks to your time.</p>
     <div class="q"><span class="ql">1. Where are you starting from? <small>Software engineers and data professionals skim Phase 1 and get Advanced data engineering.</small></span><div class="opts" id="qStage"></div></div>
     <div class="q" id="qTargetW"><span class="ql">2. Which companies are you targeting? <small id="qTargetWhy"></small></span><div class="opts" id="qTarget"></div></div>
@@ -484,19 +483,27 @@ const ICONS={"compass": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"m16.2
 <script>
 /* =====================================================================
    AI-ENABLED DATA ENGINEER MISSION MAP  ·  CONTENT
+   Sources: Codebasics Data Engineering Roadmap 2026 (SharePoint) and
+   the Live AI Data Engineering Bootcamp plan (Cohort 4).
    Edit content here. The app below reads only from this block.
    ===================================================================== */
 const CONFIG = {
   version:'2026.12.14',
+  updatedLabel:'14 Dec 2026',
   // Mission kits: one repo per mission under github.com/codebasics (see mission.repo).
   repoBase:'https://github.com/codebasics/data-engineer-mission-map/tree/main/missions/',
+  ai30:{se:'https://codebasics.io/ai-in-30-days#software-engineer', fresher:'https://codebasics.io/ai-in-30-days#fresher'},
+  roadmapVideo:'https://youtu.be/SETspQRY9ZU',
+  suitability:'https://codebasics.io/survey/find-your-match-de',
+  jobsAnalysis:'https://github.com/codebasics/job-scrapper',
   discord:'https://discord.gg/r42Kbuk',
-  bootcamp:'https://codebasics.io/live-bootcamp/ai-data-engineering-bootcamp',
+  bootcamp:'https://codebasics.io/bootcamps/data-engineering-bootcamp-for-analysts',
   hashtag:'#CodebasicsMissionMap',
-  // Live content: the page checks this file when online and updates playlists and links.
+  // Live content: the page checks this file when online and updates playlists and links. TODO(team): publish it.
   skillsUrl:'https://github.com/codebasics/data-engineer-mission-map/tree/main/skills',
   pulseUrl:'https://raw.githubusercontent.com/codebasics/data-engineer-mission-map/main/data/job-pulse.json',
   jobsUrl:'https://github.com/codebasics/data-engineer-mission-map/blob/main/data/data-engineer-jobs.csv',
+  repoUrl:'https://github.com/codebasics/data-engineer-mission-map',
   contentUrl:'https://raw.githubusercontent.com/codebasics/data-engineer-mission-map/main/content/mission-map.json'
 };
 
@@ -512,7 +519,7 @@ const DOMAINS = {
 const SKILLS = {
   python:{name:'Python', rx:/\b(python|pandas|numpy|jupyter|pyspark)\b/gi},
   sql:{name:'SQL & databases', rx:/\b(sql|mysql|postgres(?:ql)?|t-sql|pl\/sql|oracle|sql server|bigquery|snowflake|redshift)\b/gi},
-  modeling:{name:'Data modelling & warehousing', rx:/\b(data model(?:l?ing)?|star schema|dimensional|data warehous\w*|kimball|scd|fact tables?)\b/gi},
+  modeling:{name:'Data modeling & warehousing', rx:/\b(data model(?:l?ing)?|star schema|dimensional|data warehous\w*|kimball|scd|fact tables?)\b/gi},
   git:{name:'Git & Linux', rx:/\b(git|github|gitlab|version control|linux|unix|bash|shell)\b/gi},
   spark:{name:'Spark & Databricks', rx:/\b(spark|pyspark|databricks|delta lake|lakehouse|hadoop|hive)\b/gi},
   cloud:{name:'Cloud & Docker', rx:/\b(aws|azure|gcp|google cloud|docker|kubernetes|data factory|glue|fabric|s3|adls)\b/gi},
@@ -525,12 +532,60 @@ const SKILLS = {
   comms:{name:'Communication & LinkedIn', rx:/\b(stakeholders?|presentations?|storytelling|client[- ]facing|blog(?:ger|s)?|speaker|content creator|top voice|mentor(?:ing)?)\b/gi}
 };
 
-/* Phase names, filled from content/mission-map.yaml when the page loads. */
-const CAMPS = {};
+/* Fundamentals. gate = the mission this must be done before.
+   ai30 = the AI in 30 Days lessons this fundamental reuses. */
+/* Fundamentals, grouped into camps. gate = camp number: Camp N is trained before Mission N.
+   Camp 5 = interview prep after Mission 4. links = the ordered playlist: [title, url, kind]
+   kind: video | course | docs | tool. The live copy of these playlists is synced from GitHub. */
+const CAMPS = {1:'Learn: foundations',2:'Learn: APIs and agents',3:'Learn: data and ML',4:'Learn: cloud and security',5:'Approach: get the job'};
+/* Camps: where you learn. Each one is led by a commander. */
+const CAMPINFO = {
+  1:{name:'Base Camp', sub:'Python, Git, LLM basics and how to talk about your work', cmd:'hem'},
+  2:{name:'Camp 2', sub:'APIs, tools and AI agents', cmd:'siddhant'},
+  3:{name:'Camp 3', sub:'Data, the math behind AI and machine learning', cmd:'dhaval'},
+  4:{name:'Camp 4', sub:'Docker, the cloud and AI security', cmd:'siddhant'},
+  5:{name:'The Summit', sub:'Interview prep and the job hunt', cmd:'hem'}
+};
+/* Commanders: the faces of the Mission Map. Edit names, roles and lines here. */
+const COMMANDERS = {
+  dhaval:{name:'Dhaval Patel', short:'Dhaval', rank:'AI Engineering', img:'dhaval',
+    teaches:['LLMs, RAG and agents','Machine learning','Math for AI','Data'],
+    line:'Build first. Read only when you are stuck. That is how engineers learn.'},
+  siddhant:{name:'Siddhant Pandey', short:'Siddhant', rank:'Code & Ship', img:'siddhant',
+    teaches:['Python and Git','APIs and the web','Docker and cloud','Open source'],
+    line:'If it is not on GitHub and live on a link, it did not happen.'},
+  hem:{name:'Hemanand Vadivel', short:'Hem', rank:'Career & Mindset', img:'hem',
+    teaches:['Stakeholder management','LinkedIn and personal brand','Interviews','Mindset'],
+    line:'Skills get you into the room. The way you talk about them gets you the offer.'}
+};
+/* Which commander teaches each fundamental. */
+const FUNDCMD = {security:'siddhant', zero:'hem', comms:'hem', ai30:'dhaval', llm:'dhaval', agents:'dhaval', data:'dhaval', math:'dhaval', ml:'dhaval', python:'siddhant', git:'siddhant', web:'siddhant', cloud:'siddhant', dsa:'siddhant'};
+/* Ranks: you move up one rank each time you clear a stage. */
+const RANKS = ['Recruit','Cadet','Specialist','Operator','Engineer','Data Engineer'];
+/* The summit briefing. */
+/* Camp briefings, shown when a learner opens a camp. */
+const CAMPBRIEF = {
+  1:'Welcome, recruit. Base Camp gets you ready: Python, Git, how LLMs work, and how to explain your work to people who are not engineers. Keep it light. You will learn the rest on the mission.',
+  2:'Agents call tools, and tools are APIs. This camp makes you comfortable with APIs, FastAPI and agent frameworks, so Mission 2 feels like building, not reading.',
+  3:'Mission 3 needs judgement: when regex is enough, when ML wins, and when only an LLM will do. Here you pick up the data, math and ML to make that call.',
+  4:'Production is a different sport. Learn Docker, CI/CD and the cloud basics to put your work on a link that stays up, and the security basics so it does not leak data when it does.'
+};
+/* Page copy. Every line here can be changed from GitHub (content/mission-map.json > copy). */
+const COPY = {
+  heroLede:'Learn the skills data engineer roles require, one phase and one mission at a time. About 3 months at 20 hours a week.',
+  pact:'We do not promise you a job. We promise you the skills that keep you relevant, and the proof to go hunt for one.',
+  routeLede:'Learn at camp. Prove it on the mission. Every mission you ship unlocks the next camp. Tap any stop for its briefing.',
+  mottoA:'The camp teaches you.',
+  mottoB:'The mission makes you.',
+  mottoSub:'Do not think the learning stops when camp ends. Most of it happens on the mission, when the code breaks at 11 pm and you fix it anyway.',
+  captainsLede:'One captain leads each camp and every mission. They tell you what to do, why it matters, and what good looks like.',
+  pactLine:'The Mission Map does not guarantee a job. It guarantees the skills that keep you relevant in the market, and it helps you hunt for the job with proof.'
+};
 /* Job market pulse: share of recent data engineer job posts that mention each skill.
    Filled from GitHub (content/mission-map.json > market), refreshed weekly by the team. Hidden until data exists.
    Shape: {updated:'13 Dec 2026', jobs:1000, source:'LinkedIn, India + US', skills:[['Python',82],['RAG',61,'rising'], ...]} */
 let MARKET = null;
+const SUMMIT = {cmd:'hem', story:'You have the skills and the proof. Now the hunt, at your own pace: a sharp one-page resume, a LinkedIn that shows your four missions, and interviews where you tell the story of what you built and why.'};
 // Learning blocks and missions now come from content/mission-map.yaml (built into the page at build time).
 const FUND = [];
 const MISSIONS = [];
@@ -4245,8 +4300,8 @@ const TRACKER = (function(){
 
     /* Read Me */
     help.getColumn(2).width=100;
-    [['How this tracker works',true],['This Excel file works with your Data Engineer Mission Map page. It is your progress database. Keep both files together in OneDrive, Google Drive or Documents.'],[''],
-     ['Connect it to the Mission Map page',true],['1. Open the Data Engineer Mission Map page.'],['2. In the Tracker section, click "Connect my tracker" and pick this file (Chrome or Edge on a laptop).'],['3. Every tick you make is saved into this file automatically.'],['4. On Safari, Firefox or a phone: use "Download updated tracker" to save, and "Open tracker" to load it again.'],[''],
+    [['How this tracker works',true],['This Excel file came with your Data Engineer Mission Map page. It is your progress database. Keep both files together in OneDrive, Google Drive or Documents.'],[''],
+     ['Connect it to the Mission Map page',true],['1. Open the Data Engineer Mission Map page.'],['2. In the Tracker section, click "Connect my tracker" and pick this file (Chrome or Edge on a laptop).'],['3. Every tick you make is saved into this file automatically.'],['4. On Safari, Firefox or a phone: use "Download tracker" to save, and "Open tracker" to load it again.'],[''],
      ['Update it in Excel directly',true],['Set Done to Yes in the Fundamentals or Missions sheet. Next time you connect, the page picks it up.'],['Change your skill levels in the Skills sheet (None / Basic / Intermediate / Expert).'],[''],
      ['Please do not',true],['Rename the sheets or reorder the columns. The page reads them by position.'],[''],
      ['Privacy',true],['This file stays with you. Codebasics never sees it unless you share it.']].forEach((r,i)=>{const c=help.getCell('B'+(i+2));c.value=r[0];if(r[1])c.font={bold:true,size:13,color:{argb:NAVY}}});
@@ -4293,13 +4348,13 @@ const isExt=u=>{try{const h=new URL(u).hostname.replace(/^www\./,'');return !/(^
 const hms=t=>{t=Math.max(0,Math.round(t));const h=Math.floor(t/3600),m=Math.floor(t%3600/60),x=t%60;return h?`${h}:${String(m).padStart(2,'0')}:${String(x).padStart(2,'0')}`:`${m}:${String(x).padStart(2,'0')}`};
 const dur=t=>{const h=Math.floor(t/3600),m=Math.round(t%3600/60);return h?`${h}h ${String(m).padStart(2,'0')}m`:`${m} min`};
 const tsUrl=(u,t)=>u+(u.includes('?')?'&':'?')+'t='+t+'s';
-function chapters(l,f){const x=l[3]||{};let C=x.chapters||[];if(!C.length)return '';
-  const end=x.until_s||x.len_s||0;if(x.until_s)C=C.filter(c=>c.t<x.until_s);const lvlOf=c=>S.skills[c.skill||(f&&f.skill)]||0;let w=0,all=0;
-  const rows=C.map((c,i)=>{const nx=i+1<C.length?C[i+1].t:end,d=Math.max(0,(nx||c.t)-c.t),sk=c.skip_if!=null&&lvlOf(c)>=c.skip_if;all+=d;if(!sk)w+=d;
+function chapters(l,f){const x=l[3]||{},C=x.chapters||[];if(!C.length)return '';
+  const end=x.until_s||x.len_s||0,lvlOf=c=>S.skills[c.skill||(f&&f.skill)]||0;let w=0,all=0;
+  const rows=C.map((c,i)=>{const nx=i+1<C.length?C[i+1].t:end,d=Math.max(0,(nx||c.t)-c.t),sk=!!(c.skip_if&&lvlOf(c)>=c.skip_if);all+=d;if(!sk)w+=d;
     return `<li class="${sk?'s':'w'}"><a href="${esc(tsUrl(l[1],c.t))}" target="_blank" rel="noopener">${hms(c.t)}</a><span class="tt2">${esc(c.title)}</span><span class="wt">${sk?'Skip':'Watch'}</span></li>`}).join('');
-  const sum=!S.generated?`${w<all?`Watch ${dur(w)} of ${dur(all)}.`:all?`Total ${dur(all)}.`:''} Customise your map to skip more.`:(w<all?`Watch ${dur(w)} of ${dur(all)}. Skip the rest.`:`Watch all ${dur(all)}.`);
+  const sum=!S.generated?`Customize your map to see which parts you can skip.${all?' Total '+dur(all)+'.':''}`:(w<all?`Watch ${dur(w)} of ${dur(all)}. Skip the rest, you know it.`:`Watch all ${dur(all)}.`);
   return `<details class="chs"${S.generated?' open':''}><summary>${ic('list-checks')}Chapters: what to watch, what to skip ${ic('chevron-down')}</summary><p class="sum2">${sum}</p><ol>${rows}</ol></details>`}
-const plist=(links,f)=>`<ol class="pl">${(links||[]).filter(l=>l[1]!==CONFIG.jobsUrl||MARKET).map(l=>{const k=KIND[l[2]]||KIND.docs,x=l[3]||{};return `<li><a href="${esc(l[1])}" target="_blank" rel="noopener">${ic(k[0])}<span class="tt">${esc(l[0])}</span><span class="kd">${isExt(l[1])?'External · ':''}${k[1]}${x.length?' · '+esc(x.length):''}</span>${ic('arrow-up-right')}</a>${x.note?`<div class="lnote">${esc(x.note)}</div>`:''}${x.until_s?`<div class="lnote">Stop at ${hms(x.until_s)}</div>`:''}${chapters(l,f)}</li>`}).join('')}</ol>`;
+const plist=(links,f)=>`<ol class="pl">${(links||[]).map(l=>{const k=KIND[l[2]]||KIND.docs,x=l[3]||{};return `<li><a href="${esc(l[1])}" target="_blank" rel="noopener">${ic(k[0])}<span class="tt">${esc(l[0])}</span><span class="kd">${isExt(l[1])?'External · ':''}${k[1]}${x.length?' · '+esc(x.length):''}</span>${ic('arrow-up-right')}</a>${x.note?`<div class="lnote">${esc(x.note)}</div>`:''}${chapters(l,f)}</li>`}).join('')}</ol>`;
 const LEVELS=['None','Basic','Intermediate','Expert'];
 const STEPS={learn:['Learn','book-open','Free courses and videos. Only what the job needs. AI is your tutor.'],do:['Do','hammer','4 real projects with starter code and data, in your industry.'],show:['Show','megaphone','Push to GitHub, post on LinkedIn, record a short walkthrough.'],approach:['Approach','send','Resume, referrals, interview practice. Apply with proof.']};
 const STAGES=[['student','Student','graduation-cap'],['fresher','Fresher','sparkle'],['tech','Software engineer','code-xml'],['data','Data professional','chart-column'],['nontech','Non-tech role','briefcase'],['break','Career break','coffee']];
@@ -4329,7 +4384,7 @@ function buildPlan(){
     else if(pro&&(PH(f.gate).skim)){st='refresh';h=Math.ceil(f.hours*.5)}
     return Object.assign({},f,{st,h,lvl})});
   const ms=MISSIONS.map(m=>{const lv=m.skills.map(k=>S.skills[k]||0),avg=lv.length?lv.reduce((a,b)=>a+b,0)/lv.length:0,fast=avg>=2;
-    return Object.assign({},m,{fast,h:Math.round(m.hours*(avg>=2.75?.6:fast?.75:1)),stretch:m.stretch?fill(m.stretch,d,slug):'',youBuild:fill(m.youBuild,d,slug),sc:fill(m.scenario,d,slug),bl:fill(m.bullet,d,slug),bd:m.build.map(b=>fill(b,d,slug)),ds:m.datasets.map(x=>[fill(x[0],d,slug),fill(x[1],d,slug)])})});
+    return Object.assign({},m,{fast,h:Math.round(m.hours*(avg>=2.75?.6:fast?.75:1)),sc:fill(m.scenario,d,slug),bl:fill(m.bullet,d,slug),bd:m.build.map(b=>fill(b,d,slug)),ds:m.datasets.map(x=>[fill(x[0],d,slug),fill(x[1],d,slug)])})});
   const dh=dsaHours(),hpw=Math.max(1,P.hours-dh),blocks=[];let cur=0;
   const camp=g=>{const h=funds.filter(f=>f.gate===g&&f.st!=='optional').reduce((a,f)=>a+f.h,0);if(h>0){blocks.push({label:CAMPS[g],w:h/hpw,s:cur,h,kind:'fund',ref:g});cur+=h/hpw}};
   PHASES.forEach(p=>{if(!inPlan(p.id))return;camp(p.id);const m=p.mission&&ms.find(x=>x.code===p.mission);
@@ -4338,7 +4393,7 @@ function buildPlan(){
     for(let n=1;n<=W;n++){const pat=pt[Math.min(n-1,pt.length-1)]||'Mixed practice';
       funds.push({id:'dsa-w'+n,name:'DSA practice: '+pat,gate:'dsa',hours:dh,h:dh,st:'must',lvl:S.skills.dsa||0,skill:'dsa',wk:n,
         why:DSA.why||'',topics:[pat],skim:[],focus:[],prompt:(DSA.prompt||'').replace('{pattern}',pat.toLowerCase()),
-        task:`Solve ${dh>=4?'10 to 12':dh>=2?'5 to 6':'2 to 3'} ${pat.toLowerCase()} problems. Explain each approach out loud before you code. ${DSA.goal||''}`,links:(DSA.links||[]).map(lk)})}}
+        task:`Solve ${dh>=4?'10 to 12':'5 to 6'} ${pat.toLowerCase()} problems. Explain each approach out loud before you code. ${DSA.goal||''}`,links:(DSA.links||[]).map(lk)})}}
   return {funds,ms,blocks,weeks:cur,dh,fh:funds.reduce((a,f)=>a+f.h,0),mh:ms.reduce((a,m)=>a+m.h,0)};
 }
 const SHIP=['Push code, data dictionary and a README with screenshots to GitHub','Add a "How to run" section a recruiter can follow in 5 minutes'];
@@ -4374,7 +4429,7 @@ function renderSteps(){
   let extra='';
   if(k==='learn'&&MARKET){const T=(MARKET.tech||(MARKET.skills||[]).filter(x=>!CORE_NAMES.includes(x[0]))).slice(0,4);extra=`<div class="mini">${T.map(x=>`<div>${ic('trending-up')}<div><b>${esc(x[0])}</b><span>${Math.round(x[1])}% of the latest job posts</span></div></div>`).join('')}</div><p class="tap"><button class="lnk" data-go="pulse">See all skills from the latest ${MARKET.jobs||''} job posts ${ic('arrow-right')}</button></p>`}
   if(k==='do'){const pl=buildPlan();extra=`<div class="mini">${pl.ms.map(m=>`<a href="${esc(CONFIG.repoBase+m.repo)}" target="_blank" rel="noopener">${ic('github')}<div><b>Mission ${m.n}: ${esc(m.title)}</b><span>${esc(m.hook)}</span></div></a>`).join('')}</div>`}
-  if(k==='approach'){extra=`<p class="tap">Your Approach tasks have a checklist and an AI prompt for each step: connection notes, cold emails and a cold call script.</p>`}
+  if(k==='approach'){extra=`<p class="tap">Your Approach weeks have message templates, a cold call script and AI prompts for each step.</p>`}
   pn.innerHTML=`<h3>${ic(s[1])} ${esc(t.line||s[0])}</h3><ul>${(t.points||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${extra}`;
   pn.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>$('#'+b.dataset.go).scrollIntoView({behavior:'smooth'}));
 }
@@ -4389,15 +4444,15 @@ function renderDeeper(){const el=$('#deeper');let h='';
   const notMine=FUND.filter(f=>inPlan(f.gate)&&!forMe(f));
   if(notMine.length)h+=`<div class="card dp"><h3>Recommended for students and freshers <span class="chip grey">Optional for you</span></h3><p>You likely know these from work. Skim them if an interviewer could ask.</p>${notMine.map(f=>`<details class="more"><summary>${esc(f.name)} ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(f.why)}</p><p><b>Topics:</b> ${esc((f.topics||[]).join(' · '))}</p>${plist(f.links,f)}${f.task?`<h5>Done when</h5><p>${esc(f.task)}</p>`:''}</div></details>`).join('')}</div>`;
   const adv=PHASES.filter(p=>p.optional&&!inPlan(p.id));
-  adv.forEach(p=>{const bs=FUND.filter(f=>f.gate===p.id);h+=`<div class="card dp"><h3>${esc(p.name)} <span class="chip grey">Optional for you</span></h3><p>${esc(p.note||'')} It is in your plan if you pick Software engineer or Data professional in Customise.</p>${bs.map(f=>`<details class="more"><summary>${esc(f.name)} ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(f.why)}</p><p><b>Topics:</b> ${esc((f.topics||[]).join(' · '))}</p>${plist(f.links,f)}${f.task?`<h5>Build</h5><p>${esc(f.task)}</p>`:''}</div></details>`).join('')}</div>`});
-  if(SPECS.length)h+=`<div class="card dp"><h3>Optional specialisations</h3><p>Each of these appears in relatively few job posts. Pick one only when your target roles ask for it.</p><div class="tbl">${SPECS.map(x=>`<div class="tr"><b>${esc(x.name)}</b><span>${esc(x.when)}</span><span>${(x.links||[]).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a>`).join('<br>')}</span></div>`).join('')}</div></div>`;
+  adv.forEach(p=>{const bs=FUND.filter(f=>f.gate===p.id);h+=`<div class="card dp"><h3>${esc(p.name)} <span class="chip grey">Optional for you</span></h3><p>${esc(p.note||'')} It is in your plan if you pick Software engineer or Data professional in Customize.</p>${bs.map(f=>`<details class="more"><summary>${esc(f.name)} ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(f.why)}</p><p><b>Topics:</b> ${esc((f.topics||[]).join(' · '))}</p>${plist(f.links,f)}${f.task?`<h5>Build</h5><p>${esc(f.task)}</p>`:''}</div></details>`).join('')}</div>`});
+  if(SPECS.length)h+=`<div class="card dp"><h3>Optional specializations</h3><p>Each of these appears in relatively few job posts. Pick one only when your target roles ask for it.</p><div class="tbl">${SPECS.map(x=>`<div class="tr"><b>${esc(x.name)}</b><span>${esc(x.when)}</span><span>${(x.links||[]).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a>`).join('<br>')}</span></div>`).join('')}</div></div>`;
   if(AUDIENCE)h+=`<div class="card dp"><h3>Freshers vs experienced professionals</h3><p>${esc(AUDIENCE.intro)}</p><div class="tbl"><div class="tr th"><b>You are</b><span>Go deep on</span><span>Can go lighter on</span></div>${AUDIENCE.rows.map(r=>`<div class="tr"><b>${esc(r.who)}</b><span>${esc(r.deep)}</span><span>${esc(r.light)}</span></div>`).join('')}</div><p class="tap">${esc(AUDIENCE.tip||'')}</p></div>`;
   el.innerHTML=h?`<div class="sh"><div><h2>Go deeper</h2><p>Optional extras, when you want more.</p></div></div>${h}`:'';paintIcons(el)}
 function renderTut(){const T=TUT||{},el=$('#tut');if(!el)return;
   const id=T.video_id,u=id?`https://www.youtube.com/watch?v=${id}`:'',chs=T.chapters||[];
   const toS=x=>String(x).split(':').reduce((a,b)=>a*60+(+b),0);
   el.innerHTML=`${id?`<a class="tv" href="${u}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" onerror="this.remove()"><span class="pl">${ic('play')}</span></a>`:`<div class="tv"><span class="pl">${ic('play')}</span></div>`}
-  <div><h3>${esc(T.title||'How to use this mission map')}</h3><p>${esc(T.text||'A short video walkthrough: customise your map, use the free resources, run the missions and track your progress.')}</p>
+  <div><h3>${esc(T.title||'How to use this mission map')}</h3><p>${esc(T.text||'A short video walkthrough: customize your map, use the free resources, run the missions and track your progress.')}</p>
   ${id?(chs.length?`<ol>${chs.map(c=>`<li><a href="${u}&t=${toS(c.at)}s" target="_blank" rel="noopener">${esc(c.at)}</a>${esc(c.title)}</li>`).join('')}</ol>`:''):`<span class="soon">Video coming soon</span>`}</div>`}
 function renderShorts(){const el=$('#shorts'),S2=SHORTS,it=(S2&&S2.items||[]).filter(x=>/^[\w-]{11}$/.test(x.id));
   if(!it.length){el.classList.add('hide');return}el.classList.remove('hide');
@@ -4409,7 +4464,7 @@ function renderCohort(){const c=COHORT,el=$('#cohort');if(!c||!c.url){el.classLi
 const itemDetail=it=>{
   if(it.f){const f=it.f,sk=(f.skim||[]).join(', '),fo=(f.focus||[]).join(', ');
     const fs=f.lvl===1&&fo?`<div class="fs"><b>You know the basics.</b> ${sk?'Skip: '+esc(sk)+'. ':''}Focus on: ${esc(fo)}.</div>`:f.lvl===2&&fo?`<div class="fs"><b>Quick refresh.</b> Only check: ${esc(fo)}.</div>`:(sk&&fo?`<div class="fs"><b>Know some of this?</b> Skip: ${esc(sk)}. Focus on: ${esc(fo)}.</div>`:'');
-    return `<details class="more"><summary>Resources ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(f.why)}</p>${f.gate!=='dsa'&&(f.topics||[]).length?`<h5>${f.id==='linkedin'?'Your checklist':'What to cover'}</h5><ul class="tps">${f.topics.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}${fs}${plist(f.links,f)}${f.task?`<h5>Done when</h5><p>${esc(f.task)}</p>`:''}${f.prompt?`<div class="aip"><div class="h">${ic('wand-sparkles')}Learn it with AI<button class="btn sm" data-copy="f:${esc(f.id)}">${ic('copy')}Copy prompt</button></div>${esc(f.prompt)}</div>`:''}</div></details>`}
+    return `<details class="more"><summary>Resources ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(f.why)}</p>${fs}${plist(f.links,f)}${f.task?`<h5>Done when</h5><p>${esc(f.task)}</p>`:''}${f.prompt?`<div class="aip"><div class="h">${ic('wand-sparkles')}Learn it with AI<button class="btn sm" data-copy="f:${esc(f.id)}">${ic('copy')}Copy prompt</button></div>${esc(f.prompt)}</div>`:''}</div></details>`}
   const m=it.m,x=it.k.split(':')[1];
   if(x==='w0')return `<details class="more"><summary>LinkedIn post template ${ic('chevron-down')}</summary><div class="dbox"><div class="pre">${esc(post(m))}</div><div class="row" style="margin-top:8px"><button class="btn sm" data-copy="post:${m.code}">${ic('copy')}Copy post</button></div></div></details>`;
   if(x==='p0')return `<details class="more"><summary>Interview questions ${ic('chevron-down')}</summary><div class="dbox"><ul>${m.interview.map(q=>`<li>${esc(q)}</li>`).join('')}</ul></div></details>`;
@@ -4426,7 +4481,7 @@ function renderPlan(scroll){
   const all=wp.items,dn=all.filter(it=>done(it.k)).length,pct=all.length?Math.round(dn/all.length*100):0;
   const end=addDays(st,wp.W*7-1),P=S.prefs;
   $('#roadH').textContent=`Your ${wp.W}-week map`;
-  $('#roadP').innerHTML=S.generated?`Built for you: ${esc((STAGES.find(x=>x[0]===P.stage)||STAGES[1])[1])} · ${P.hours} hours a week · ${esc(dom().label)} projects.`:`${P.hours} hours a week, starting from zero. <button class="lnk" data-cust>Customise</button> to skip what you know.`;
+  $('#roadP').innerHTML=S.generated?`Built for you: ${esc((STAGES.find(x=>x[0]===P.stage)||STAGES[1])[1])} · ${P.hours} hours a week · ${esc(dom().label)} projects.`:`${P.hours} hours a week, starting from zero. <button class="lnk" data-cust>Customize</button> to skip what you know.`;
   $('#sum').innerHTML=`<div class="prog"><div class="t"><span>${dn} of ${all.length} tasks done</span><span>${pct}%</span></div><i><em style="width:${pct}%"></em></i></div><span class="chip grey">${ic('calendar-days')}${fmtShort(addDays(st,0))} to ${fmtDate(end)}</span><span class="chip grey">${ic('clock')}${Math.round(wp.hours)} hours</span>`;
   const used=new Set();
   $('#weeks').innerHTML=wp.weeks.map(w=>{
@@ -4460,7 +4515,7 @@ Thanks Codebasics for the free Mission Map.
 ${CONFIG.hashtag} #DataEngineering`;
 function copy(t){const ok=()=>toast('Copied');if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok,fb);else fb();function fb(){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){toast('Select and copy manually')}a.remove()}}
 function bindCopy(){$$('[data-copy]').forEach(b=>b.onclick=()=>{const [t,id]=b.dataset.copy.split(':'),pl=buildPlan();
-  if(t==='f'){const f=FUND.find(x=>x.id===id);if(f)copy(f.prompt+(f.id==='linkedin'?'\n\nChecklist:\n- '+f.topics.join('\n- '):''))}else{const m=pl.ms.find(x=>x.code===id);if(m)copy(t==='post'?post(m):m.bl)}})}
+  if(t==='f'){const f=FUND.find(x=>x.id===id);if(f)copy(f.prompt)}else{const m=pl.ms.find(x=>x.code===id);if(m)copy(t==='post'?post(m):m.bl)}})}
 
 /* ---------------- JOB PULSE ---------------- */
 let PULSEALL=false;
@@ -4542,7 +4597,7 @@ const FS=typeof window.showOpenFilePicker==='function'&&typeof window.showSaveFi
 const XL_TYPES=[{description:'Excel tracker',accept:{'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet':['.xlsx']}}];
 const TRK_NAME='Data Engineer Mission Map Tracker.xlsx';
 let trkLoaded=false,trkTab='dash',trkOpen=false,fileHandle=null,pendingHandle=null,saveTimer=null,lastSaved=null,trkError='',writing=false,dirty=false;
-const idb=(()=>{let p;const open=()=>p||(p=new Promise((res,rej)=>{try{const r=indexedDB.open('cb-de-mission-map',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}}));
+const idb=(()=>{let p;const open=()=>p||(p=new Promise((res,rej)=>{try{const r=indexedDB.open('cb-mission-map',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}}));
   return{get:k=>open().then(db=>new Promise(res=>{const q=db.transaction('kv').objectStore('kv').get(k);q.onsuccess=()=>res(q.result);q.onerror=()=>res(null)})).catch(()=>null),
          set:(k,v)=>open().then(db=>new Promise(res=>{const tx=db.transaction('kv','readwrite');tx.objectStore('kv').put(v,k);tx.oncomplete=()=>res(true);tx.onerror=()=>res(false)})).catch(()=>false),
          del:k=>open().then(db=>new Promise(res=>{const tx=db.transaction('kv','readwrite');tx.objectStore('kv').delete(k);tx.oncomplete=()=>res(true)})).catch(()=>false)}})();
@@ -4584,10 +4639,9 @@ async function makeBuffer(){if(typeof ExcelJS==='undefined')throw new Error('Exc
 function applyTracker(d){
   if(d.map&&d.map!=='Data Engineer')throw new Error('This tracker belongs to the '+d.map+' Mission Map');
   if(d.blank&&S.generated){toast('Starter tracker connected. Your plan is now saved into it.');return}
-  if(d.blank)d.prefs.start=todayISO();
   for(const [k,v] of Object.entries(d.prefs))if(v!==''&&v!=null)S.prefs[k]=v;
   if(d.profile&&(d.profile.headline||d.profile.years!=null))S.profile=Object.assign({source:'your Excel tracker'},S.profile||{},d.profile);
-  S.skills=Object.assign({},S.skills,d.skills);S.progress=d.progress;S.generated=!d.blank||Object.values(d.skills).some(x=>x>0)||S.prefs.stage!=='fresher'||S.prefs.hours!==20;trkLoaded=true;
+  S.skills=Object.assign({},S.skills,d.skills);S.progress=d.progress;S.generated=true;trkLoaded=true;
   try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
   initPrefs();renderRates();renderMissions();renderPlan(true);
 }
@@ -4632,7 +4686,7 @@ function renderTrk(){
   const on=!!fileHandle;let title,sub,btns;
   if(on){title='Connected to '+esc(fileHandle.name);sub='Every tick saves to Excel automatically'+(t?' · synced '+t:'');btns=`<button class="btn sm" data-trk="save">${ic('refresh-cw')}Sync now</button><button class="btn sm" data-trk="off">Disconnect</button>`}
   else if(pendingHandle){title='Reconnect '+esc(pendingHandle.name);sub='One click and your Excel tracker is live again.';btns=`<button class="btn sm xl" data-trk="re">${ic('file-spreadsheet')}Reconnect</button><button class="btn sm" data-trk="off">Forget</button>`}
-  else if(FS){title='Connect your Excel tracker';sub='Create a tracker, or pick the one you already have. From then on, every tick saves into it.';btns=`<button class="btn sm xl" data-trk="open">${ic('file-spreadsheet')}Connect my tracker</button><button class="btn sm" data-trk="new">Create a new one</button>`}
+  else if(FS){title='Connect your Excel tracker';sub='Pick the tracker file that came with this page. From then on, every tick saves into it.';btns=`<button class="btn sm xl" data-trk="open">${ic('file-spreadsheet')}Connect my tracker</button><button class="btn sm" data-trk="new">Create a new one</button>`}
   else{title='Your Excel tracker';sub='Open your tracker file to load progress, then download it again to save.'+(t?' · saved '+t:'');btns=`<button class="btn sm xl" data-trk="open">${ic('upload')}Open tracker</button><button class="btn sm" data-trk="down">${ic('download')}Download updated tracker</button>`}
   if(trkError)sub+=`<div style="color:#B0256A;margin-top:4px;font-weight:700">${esc(trkError)}</div>`;
   box.innerHTML=`<div class="conn ${on?'on':''}"><span class="cnode" title="Mission Map page">${ic('route')}</span><span class="wire"><i></i><i></i><i></i></span><span class="cnode xlnode" title="Excel tracker">${ic('file-spreadsheet')}</span></div>
