@@ -1,6 +1,6 @@
 # AI-Enabled Data Engineer Mission Map: content pack
 
-Version 2026.12.24.0918 · 24 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
+Version 2026.12.24.0923 · 24 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
 
 ## Before you start
 
