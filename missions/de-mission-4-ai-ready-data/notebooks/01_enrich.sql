@@ -2,6 +2,7 @@
 -- MAGIC %md
 -- MAGIC # Turn free text into a table
 -- MAGIC Upload `data/<domain>/` to a volume (as in Mission 2), then land the tickets in bronze.
+-- MAGIC The paths below use `retail`. Change it to your industry, and use your own categories in `ai_classify`.
 -- MAGIC Start with 50 rows. AI functions cost money per row: never run the full table until the 50 look right.
 
 -- COMMAND ----------
