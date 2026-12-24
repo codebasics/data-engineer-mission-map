@@ -125,6 +125,9 @@ def main():
     tu = d.get("tutorial") or {}
     if tu.get("video_id") and not re.fullmatch(r"[A-Za-z0-9_-]{11}", str(tu["video_id"])):
         err("tutorial", "video_id must be the 11 characters after watch?v=")
+    for c in tu.get("steps") or []:
+        if not isinstance(c, dict) or not c.get("title") or not c.get("text"):
+            err("tutorial step", "needs a title and a text")
     for c in tu.get("chapters") or []:
         if not re.fullmatch(r"\d{1,2}:\d{2}(:\d{2})?", str(c.get("at", ""))) or not c.get("title"):
             err("tutorial chapter", "needs at (like 2:15) and a title")
