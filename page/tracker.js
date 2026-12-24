@@ -127,8 +127,8 @@ const TRACKER = (function(){
 
     /* Read Me */
     help.getColumn(2).width=100;
-    [['How this tracker works',true],['This Excel file came with your Data Engineer Mission Map page. It is your progress database. Keep both files together in OneDrive, Google Drive or Documents.'],[''],
-     ['Connect it to the Mission Map page',true],['1. Open the Data Engineer Mission Map page.'],['2. In the Tracker section, click "Connect my tracker" and pick this file (Chrome or Edge on a laptop).'],['3. Every tick you make is saved into this file automatically.'],['4. On Safari, Firefox or a phone: use "Download tracker" to save, and "Open tracker" to load it again.'],[''],
+    [['How this tracker works',true],['This Excel file works with your Data Engineer Mission Map page. It is your progress database. Keep both files together in OneDrive, Google Drive or Documents.'],[''],
+     ['Connect it to the Mission Map page',true],['1. Open the Data Engineer Mission Map page.'],['2. In the Tracker section, click "Connect my tracker" and pick this file (Chrome or Edge on a laptop).'],['3. Every tick you make is saved into this file automatically.'],['4. On Safari, Firefox or a phone: use "Download updated tracker" to save, and "Open tracker" to load it again.'],[''],
      ['Update it in Excel directly',true],['Set Done to Yes in the Fundamentals or Missions sheet. Next time you connect, the page picks it up.'],['Change your skill levels in the Skills sheet (None / Basic / Intermediate / Expert).'],[''],
      ['Please do not',true],['Rename the sheets or reorder the columns. The page reads them by position.'],[''],
      ['Privacy',true],['This file stays with you. Codebasics never sees it unless you share it.']].forEach((r,i)=>{const c=help.getCell('B'+(i+2));c.value=r[0];if(r[1])c.font={bold:true,size:13,color:{argb:NAVY}}});

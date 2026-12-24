@@ -61,7 +61,7 @@ TECH = {  # label: regex on lower-cased title + description (+ listed skills)
     "AWS data stack (Glue, Redshift, EMR)": r"\b(glue|redshift|emr|athena|kinesis|lambda|s3)\b",
     "GCP data stack (BigQuery, Dataflow)": r"\b(bigquery|dataflow|dataproc|pub/?sub|cloud composer)\b",
     "Snowflake": r"\bsnowflake\b",
-    "Data modeling and warehousing": r"\b(data model(?:l?ing)?|dimensional model\w*|star schema|snowflake schema|data warehous\w*|kimball|scd|slowly changing|fact tables?|dimension tables?)\b",
+    "Data modelling and warehousing": r"\b(data model(?:l?ing)?|dimensional model\w*|star schema|snowflake schema|data warehous\w*|kimball|scd|slowly changing|fact tables?|dimension tables?)\b",
     "ETL/ELT pipelines": r"\b(etl|elt|data pipelines?|ingestion|batch processing|incremental load\w*|cdc|change data capture)\b",
     "Lakehouse (Delta, Iceberg)": r"\b(lakehouse|delta lake|delta tables?|iceberg|hudi|medallion|unity catalog|parquet)\b",
     "Airflow and orchestration": r"\b(airflow|orchestrat\w+|dagster|prefect|lakeflow|oozie|control-m|cloud composer)\b",

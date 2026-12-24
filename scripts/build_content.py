@@ -47,8 +47,8 @@ def check_link(where, l):
             err(w, "chapters must be in time order")
         last = s
         c["t"] = s
-        if "skip_if" in c and c["skip_if"] not in (1, 2, 3):
-            err(w, "skip_if must be 1, 2 or 3")
+        if "skip_if" in c and c["skip_if"] not in (0, 1, 2, 3):
+            err(w, "skip_if must be 0, 1, 2 or 3")
         if c.get("skill") and c["skill"] not in SKILLS:
             err(w, f"unknown skill '{c['skill']}'")
     if l.get("length"):
@@ -166,7 +166,7 @@ def write_pack(d):
             for l in b["links"]:
                 L.append(f"- [{l['title']}]({l['url']}) ({l['type']}{', ' + l['length'] if l.get('length') else ''}){' · ' + l['note'] if l.get('note') else ''}")
                 for c in l.get("chapters") or []:
-                    sk = f" · skip at level {c['skip_if']}+" + (f" in {c['skill']}" if c.get("skill") else "") if c.get("skip_if") else " · always watch"
+                    sk = f" · skip at level {c['skip_if']}+" + (f" in {c['skill']}" if c.get("skill") else "") if c.get("skip_if") else (" · skip, covered elsewhere" if c.get("skip_if") == 0 else " · always watch")
                     L.append(f"  - {c['at']} {c['title']}{sk}")
             L += ["", f"Done when: {b.get('task', '')}", ""]
         if ph.get("mission"):
@@ -174,7 +174,7 @@ def write_pack(d):
             L += [f"### Build: Mission {m['code'][1]}: {m['title']} ({m['hours']} h)", "", m["scenario"], "", "Build:"] + [f"- {x}" for x in m["build"]] + [""]
     if d.get("shorts"):
         L += ["## Career guidance Shorts", ""] + [f"- [{x['title']}](https://www.youtube.com/shorts/{x['id']})" for x in d["shorts"].get("items", [])] + [""]
-    L += ["## Optional specializations", ""] + [f"- **{x['name']}**: {x['when']}. " + ", ".join(f"[{l['title']}]({l['url']})" for l in x["links"]) for x in d.get("specializations") or []] + [""]
+    L += ["## Optional specialisations", ""] + [f"- **{x['name']}**: {x['when']}. " + ", ".join(f"[{l['title']}]({l['url']})" for l in x["links"]) for x in d.get("specializations") or []] + [""]
     L += ["## What 1,000 job posts map to (skill_map)", ""] + [f"- {k} → {v}" for k, v in d["skill_map"].items()]
     open(PACK, "w", encoding="utf-8").write("\n".join(L) + "\n")
 

@@ -3,7 +3,7 @@ const FS=typeof window.showOpenFilePicker==='function'&&typeof window.showSaveFi
 const XL_TYPES=[{description:'Excel tracker',accept:{'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet':['.xlsx']}}];
 const TRK_NAME='Data Engineer Mission Map Tracker.xlsx';
 let trkLoaded=false,trkTab='dash',trkOpen=false,fileHandle=null,pendingHandle=null,saveTimer=null,lastSaved=null,trkError='',writing=false,dirty=false;
-const idb=(()=>{let p;const open=()=>p||(p=new Promise((res,rej)=>{try{const r=indexedDB.open('cb-mission-map',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}}));
+const idb=(()=>{let p;const open=()=>p||(p=new Promise((res,rej)=>{try{const r=indexedDB.open('cb-de-mission-map',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}}));
   return{get:k=>open().then(db=>new Promise(res=>{const q=db.transaction('kv').objectStore('kv').get(k);q.onsuccess=()=>res(q.result);q.onerror=()=>res(null)})).catch(()=>null),
          set:(k,v)=>open().then(db=>new Promise(res=>{const tx=db.transaction('kv','readwrite');tx.objectStore('kv').put(v,k);tx.oncomplete=()=>res(true);tx.onerror=()=>res(false)})).catch(()=>false),
          del:k=>open().then(db=>new Promise(res=>{const tx=db.transaction('kv','readwrite');tx.objectStore('kv').delete(k);tx.oncomplete=()=>res(true)})).catch(()=>false)}})();
@@ -45,9 +45,10 @@ async function makeBuffer(){if(typeof ExcelJS==='undefined')throw new Error('Exc
 function applyTracker(d){
   if(d.map&&d.map!=='Data Engineer')throw new Error('This tracker belongs to the '+d.map+' Mission Map');
   if(d.blank&&S.generated){toast('Starter tracker connected. Your plan is now saved into it.');return}
+  if(d.blank)d.prefs.start=todayISO();
   for(const [k,v] of Object.entries(d.prefs))if(v!==''&&v!=null)S.prefs[k]=v;
   if(d.profile&&(d.profile.headline||d.profile.years!=null))S.profile=Object.assign({source:'your Excel tracker'},S.profile||{},d.profile);
-  S.skills=Object.assign({},S.skills,d.skills);S.progress=d.progress;S.generated=true;trkLoaded=true;
+  S.skills=Object.assign({},S.skills,d.skills);S.progress=d.progress;S.generated=!d.blank||Object.values(d.skills).some(x=>x>0)||S.prefs.stage!=='fresher'||S.prefs.hours!==20;trkLoaded=true;
   try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
   initPrefs();renderRates();renderMissions();renderPlan(true);
 }
@@ -92,7 +93,7 @@ function renderTrk(){
   const on=!!fileHandle;let title,sub,btns;
   if(on){title='Connected to '+esc(fileHandle.name);sub='Every tick saves to Excel automatically'+(t?' · synced '+t:'');btns=`<button class="btn sm" data-trk="save">${ic('refresh-cw')}Sync now</button><button class="btn sm" data-trk="off">Disconnect</button>`}
   else if(pendingHandle){title='Reconnect '+esc(pendingHandle.name);sub='One click and your Excel tracker is live again.';btns=`<button class="btn sm xl" data-trk="re">${ic('file-spreadsheet')}Reconnect</button><button class="btn sm" data-trk="off">Forget</button>`}
-  else if(FS){title='Connect your Excel tracker';sub='Pick the tracker file that came with this page. From then on, every tick saves into it.';btns=`<button class="btn sm xl" data-trk="open">${ic('file-spreadsheet')}Connect my tracker</button><button class="btn sm" data-trk="new">Create a new one</button>`}
+  else if(FS){title='Connect your Excel tracker';sub='Create a tracker, or pick the one you already have. From then on, every tick saves into it.';btns=`<button class="btn sm xl" data-trk="open">${ic('file-spreadsheet')}Connect my tracker</button><button class="btn sm" data-trk="new">Create a new one</button>`}
   else{title='Your Excel tracker';sub='Open your tracker file to load progress, then download it again to save.'+(t?' · saved '+t:'');btns=`<button class="btn sm xl" data-trk="open">${ic('upload')}Open tracker</button><button class="btn sm" data-trk="down">${ic('download')}Download updated tracker</button>`}
   if(trkError)sub+=`<div style="color:#B0256A;margin-top:4px;font-weight:700">${esc(trkError)}</div>`;
   box.innerHTML=`<div class="conn ${on?'on':''}"><span class="cnode" title="Mission Map page">${ic('route')}</span><span class="wire"><i></i><i></i><i></i></span><span class="cnode xlnode" title="Excel tracker">${ic('file-spreadsheet')}</span></div>
