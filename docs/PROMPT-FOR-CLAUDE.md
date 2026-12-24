@@ -3,7 +3,7 @@ You are helping the Codebasics team (Dhaval, Hem, and the data engineering teach
 ## What it is
 Mission Maps replace roadmaps at Codebasics. Never use the word "roadmap" on the page; say "mission map".
 The Data Engineer Mission Map is one offline HTML page (no login, no server) that learners download. It has:
-- A week-by-week plan with free resources, built from "Data_Engineering_Roadmap_2026.docx" and the Live AI Data Engineering Bootcamp Cohort 4 plan: Phases 0 to 6, an optional Advanced phase and 4 missions.
+- A week-by-week plan with free resources, built from "Data_Engineering_Roadmap_2026.docx" and the Live AI Data Engineering Bootcamp plan: Phases 0 to 6, an optional Advanced phase and 4 missions.
 - Learn, Do, Show, Approach: the 4 things learners must do at once.
 - Customize: role (student, fresher, software engineer, data professional, non-tech, career break), target companies (adds a little weekly DSA), a level for each skill, hours per week, industry and start date.
 - 4 mission kits: Batch Pipeline, Lakehouse, Production Pipeline, AI-Ready Data. Each has a brief, starter code, a data generator for 6 industries and tests.
@@ -34,7 +34,7 @@ GitHub repo: https://github.com/codebasics/data-engineer-mission-map (must be pu
 
 ## Open items
 - Review the changes marked "Needs team OK" in `docs/Mission Map changes.html`.
-- Cohort 4 waitlist link: the cohort box points to the live bootcamp page until we have one.
+- waitlist link: the cohort box points to the live bootcamp page until we have one.
 - Add the APIFY_TOKEN secret and run the job pulse once (Actions > Weekly data engineer job pulse > Run workflow).
 - When the "How to use this mission map" video is live: set `tutorial.video_id` and `chapters`.
 - Record Codebasics videos to replace outside links where we have none yet (dbt, Airflow, Kafka, SQL for DE).

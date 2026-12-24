@@ -1,6 +1,6 @@
 # License
 
-This mission kit is part of the Codebasics AI Engineer Mission Map.
+This mission kit is part of the Codebasics AI-Enabled Data Engineer Mission Map.
 
 © 2026 Codebasics (LearnerX EdTech Pvt Ltd). All rights reserved.
 

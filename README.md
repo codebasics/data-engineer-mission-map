@@ -1,13 +1,13 @@
 # AI-Enabled Data Engineer Mission Map (Codebasics)
 
-Your week-by-week mission map to become a job-ready, AI-enabled data engineer, with free resources.
+Your week-by-week mission map to become a job-ready AI-enabled data engineer, with free resources.
 
 **Learn → Do → Show → Approach.** Learn just enough, build 4 real projects, show your work, then approach jobs with proof.
 
 ## Start here
 
 1. Download [`download/Data Engineer Mission Map.html`](download/). Open it in any browser. It works offline.
-2. Tap **Customize my map** to fit it to you: where you start, what you already know, hours per week, your industry.
+2. Tap **Customise** to fit it to you: where you start, what you already know, hours per week, your industry.
 3. Tap **Sync with GitHub** any time you are online. It pulls the latest map and this week's job pulse from this repo.
 4. Tick tasks as you go. Download the Excel tracker from the page and connect it (Chrome or Edge): every tick saves into it.
 

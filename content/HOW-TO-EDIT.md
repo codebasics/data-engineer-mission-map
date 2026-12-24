@@ -17,7 +17,7 @@ If something is wrong (a missing link, a bad timestamp, broken indentation), the
 | You want to | Edit this |
 |---|---|
 | Change a video, playlist or doc link | `blocks` → the block → `links` |
-| Say which parts of a video to skip | `chapters`: `at`, `title`, `skip_if` (1 basic, 2 intermediate, 3 expert) |
+| Say which parts of a video to skip | `chapters`: `at`, `title`, `skip_if` (1 basic, 2 intermediate, 3 expert, 0 everyone skips it because another block covers it) |
 | Add or remove a learning block | Copy a block, give it a new `id`, set `phase` (0 to 7, see `phases`) and `hours` |
 | Change hours | `hours` (beginner level; Customize shortens it for people who know the skill) |
 | Change a mission | `missions` → `M1` to `M4`: title, scenario, build steps, interview questions |
@@ -32,7 +32,7 @@ If something is wrong (a missing link, a bad timestamp, broken indentation), the
 
 ## Keep in sync with the courses
 
-Each block's `why` line says which **live cohort** session it matches (Cohort 4 curriculum). When the cohort or Bootcamp 4.0 changes, update the matching block here.
+Each block's `why` line says which **live cohort** session it matches. When the cohort or Bootcamp 4.0 changes, update the matching block here.
 
 ## The job pulse
 

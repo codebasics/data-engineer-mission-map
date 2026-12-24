@@ -295,6 +295,7 @@ details.more>summary{font-size:13px}
 .coh{padding:32px 34px}
 #trk .card{padding:24px 26px}
 footer{margin-top:96px}
+.dbox ul.tps{margin:0 0 10px}.tps li{margin:3px 0}
 .it>div{display:flex;flex-wrap:wrap;align-items:center;column-gap:16px}
 .it>div>.t{flex-basis:100%}
 .it>div>details.more{margin-top:5px}
@@ -406,7 +407,7 @@ footer{margin-top:96px}
     <h1>Your mission map to become a job&#8209;ready <mark>AI&#8209;enabled data engineer</mark></h1>
     <p class="lead">Week by week, with free resources.</p>
     <div class="auto card">
-      <div class="at"><span class="ai"><span data-i="refresh-cw"></span></span><div><b>The first mission map that updates automatically every week.</b><span id="cLine"></span></div></div>
+      <div class="at"><span class="ai"><span data-i="refresh-cw"></span></span><div><b>A mission map that stays up to date.</b><span id="cLine"></span></div></div>
       <button class="btn primary" id="cStatus"><span data-i="github"></span><span class="t">Sync with GitHub</span></button>
     </div>
     <h2 class="four">The market is competitive.<br>Do <u>4 things at once</u>.</h2>
@@ -424,7 +425,7 @@ footer{margin-top:96px}
   </section>
 
   <section class="sect" id="road">
-    <div class="sh"><div><h2 id="roadH">Your week-by-week map</h2><p id="roadP"></p></div><span class="sp"></span><button class="btn primary" id="custBtn"><span data-i="sliders-horizontal"></span>Customize</button></div>
+    <div class="sh"><div><h2 id="roadH">Your week-by-week map</h2><p id="roadP"></p></div><span class="sp"></span><button class="btn primary" id="custBtn"><span data-i="sliders-horizontal"></span>Customise</button></div>
     <div class="card sum" id="sum"></div>
     <div id="weeks"></div>
   </section>
@@ -460,7 +461,7 @@ footer{margin-top:96px}
 
 <div class="ov hide" id="cust" role="dialog" aria-modal="true" aria-labelledby="custH">
   <div class="md">
-    <div class="hd"><h2 id="custH">Customize your map</h2><button class="x" id="custX" aria-label="Close"><span data-i="x"></span></button></div>
+    <div class="hd"><h2 id="custH">Customise your map</h2><button class="x" id="custX" aria-label="Close"><span data-i="x"></span></button></div>
     <p style="margin:0;color:var(--ink2);font-size:14px">Answer a few questions. We skip what you know and fit the weeks to your time.</p>
     <div class="q"><span class="ql">1. Where are you starting from? <small>Software engineers and data professionals skim Phase 1 and get Advanced data engineering.</small></span><div class="opts" id="qStage"></div></div>
     <div class="q" id="qTargetW"><span class="ql">2. Which companies are you targeting? <small id="qTargetWhy"></small></span><div class="opts" id="qTarget"></div></div>
@@ -483,27 +484,19 @@ const ICONS={"compass": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"m16.2
 <script>
 /* =====================================================================
    AI-ENABLED DATA ENGINEER MISSION MAP  ·  CONTENT
-   Sources: Codebasics Data Engineering Roadmap 2026 (SharePoint) and
-   the Live AI Data Engineering Bootcamp plan (Cohort 4).
    Edit content here. The app below reads only from this block.
    ===================================================================== */
 const CONFIG = {
   version:'2026.12.14',
-  updatedLabel:'14 Dec 2026',
   // Mission kits: one repo per mission under github.com/codebasics (see mission.repo).
   repoBase:'https://github.com/codebasics/data-engineer-mission-map/tree/main/missions/',
-  ai30:{se:'https://codebasics.io/ai-in-30-days#software-engineer', fresher:'https://codebasics.io/ai-in-30-days#fresher'},
-  roadmapVideo:'https://youtu.be/SETspQRY9ZU',
-  suitability:'https://codebasics.io/survey/find-your-match-de',
-  jobsAnalysis:'https://github.com/codebasics/job-scrapper',
   discord:'https://discord.gg/r42Kbuk',
-  bootcamp:'https://codebasics.io/bootcamps/data-engineering-bootcamp-for-analysts',
+  bootcamp:'https://codebasics.io/live-bootcamp/ai-data-engineering-bootcamp',
   hashtag:'#CodebasicsMissionMap',
-  // Live content: the page checks this file when online and updates playlists and links. TODO(team): publish it.
+  // Live content: the page checks this file when online and updates playlists and links.
   skillsUrl:'https://github.com/codebasics/data-engineer-mission-map/tree/main/skills',
   pulseUrl:'https://raw.githubusercontent.com/codebasics/data-engineer-mission-map/main/data/job-pulse.json',
   jobsUrl:'https://github.com/codebasics/data-engineer-mission-map/blob/main/data/data-engineer-jobs.csv',
-  repoUrl:'https://github.com/codebasics/data-engineer-mission-map',
   contentUrl:'https://raw.githubusercontent.com/codebasics/data-engineer-mission-map/main/content/mission-map.json'
 };
 
@@ -519,7 +512,7 @@ const DOMAINS = {
 const SKILLS = {
   python:{name:'Python', rx:/\b(python|pandas|numpy|jupyter|pyspark)\b/gi},
   sql:{name:'SQL & databases', rx:/\b(sql|mysql|postgres(?:ql)?|t-sql|pl\/sql|oracle|sql server|bigquery|snowflake|redshift)\b/gi},
-  modeling:{name:'Data modeling & warehousing', rx:/\b(data model(?:l?ing)?|star schema|dimensional|data warehous\w*|kimball|scd|fact tables?)\b/gi},
+  modeling:{name:'Data modelling & warehousing', rx:/\b(data model(?:l?ing)?|star schema|dimensional|data warehous\w*|kimball|scd|fact tables?)\b/gi},
   git:{name:'Git & Linux', rx:/\b(git|github|gitlab|version control|linux|unix|bash|shell)\b/gi},
   spark:{name:'Spark & Databricks', rx:/\b(spark|pyspark|databricks|delta lake|lakehouse|hadoop|hive)\b/gi},
   cloud:{name:'Cloud & Docker', rx:/\b(aws|azure|gcp|google cloud|docker|kubernetes|data factory|glue|fabric|s3|adls)\b/gi},
@@ -532,60 +525,12 @@ const SKILLS = {
   comms:{name:'Communication & LinkedIn', rx:/\b(stakeholders?|presentations?|storytelling|client[- ]facing|blog(?:ger|s)?|speaker|content creator|top voice|mentor(?:ing)?)\b/gi}
 };
 
-/* Fundamentals. gate = the mission this must be done before.
-   ai30 = the AI in 30 Days lessons this fundamental reuses. */
-/* Fundamentals, grouped into camps. gate = camp number: Camp N is trained before Mission N.
-   Camp 5 = interview prep after Mission 4. links = the ordered playlist: [title, url, kind]
-   kind: video | course | docs | tool. The live copy of these playlists is synced from GitHub. */
-const CAMPS = {1:'Learn: foundations',2:'Learn: APIs and agents',3:'Learn: data and ML',4:'Learn: cloud and security',5:'Approach: get the job'};
-/* Camps: where you learn. Each one is led by a commander. */
-const CAMPINFO = {
-  1:{name:'Base Camp', sub:'Python, Git, LLM basics and how to talk about your work', cmd:'hem'},
-  2:{name:'Camp 2', sub:'APIs, tools and AI agents', cmd:'siddhant'},
-  3:{name:'Camp 3', sub:'Data, the math behind AI and machine learning', cmd:'dhaval'},
-  4:{name:'Camp 4', sub:'Docker, the cloud and AI security', cmd:'siddhant'},
-  5:{name:'The Summit', sub:'Interview prep and the job hunt', cmd:'hem'}
-};
-/* Commanders: the faces of the Mission Map. Edit names, roles and lines here. */
-const COMMANDERS = {
-  dhaval:{name:'Dhaval Patel', short:'Dhaval', rank:'AI Engineering', img:'dhaval',
-    teaches:['LLMs, RAG and agents','Machine learning','Math for AI','Data'],
-    line:'Build first. Read only when you are stuck. That is how engineers learn.'},
-  siddhant:{name:'Siddhant Pandey', short:'Siddhant', rank:'Code & Ship', img:'siddhant',
-    teaches:['Python and Git','APIs and the web','Docker and cloud','Open source'],
-    line:'If it is not on GitHub and live on a link, it did not happen.'},
-  hem:{name:'Hemanand Vadivel', short:'Hem', rank:'Career & Mindset', img:'hem',
-    teaches:['Stakeholder management','LinkedIn and personal brand','Interviews','Mindset'],
-    line:'Skills get you into the room. The way you talk about them gets you the offer.'}
-};
-/* Which commander teaches each fundamental. */
-const FUNDCMD = {security:'siddhant', zero:'hem', comms:'hem', ai30:'dhaval', llm:'dhaval', agents:'dhaval', data:'dhaval', math:'dhaval', ml:'dhaval', python:'siddhant', git:'siddhant', web:'siddhant', cloud:'siddhant', dsa:'siddhant'};
-/* Ranks: you move up one rank each time you clear a stage. */
-const RANKS = ['Recruit','Cadet','Specialist','Operator','Engineer','Data Engineer'];
-/* The summit briefing. */
-/* Camp briefings, shown when a learner opens a camp. */
-const CAMPBRIEF = {
-  1:'Welcome, recruit. Base Camp gets you ready: Python, Git, how LLMs work, and how to explain your work to people who are not engineers. Keep it light. You will learn the rest on the mission.',
-  2:'Agents call tools, and tools are APIs. This camp makes you comfortable with APIs, FastAPI and agent frameworks, so Mission 2 feels like building, not reading.',
-  3:'Mission 3 needs judgement: when regex is enough, when ML wins, and when only an LLM will do. Here you pick up the data, math and ML to make that call.',
-  4:'Production is a different sport. Learn Docker, CI/CD and the cloud basics to put your work on a link that stays up, and the security basics so it does not leak data when it does.'
-};
-/* Page copy. Every line here can be changed from GitHub (content/mission-map.json > copy). */
-const COPY = {
-  heroLede:'Learn the skills data engineer roles require, one phase and one mission at a time. About 3 months at 20 hours a week.',
-  pact:'We do not promise you a job. We promise you the skills that keep you relevant, and the proof to go hunt for one.',
-  routeLede:'Learn at camp. Prove it on the mission. Every mission you ship unlocks the next camp. Tap any stop for its briefing.',
-  mottoA:'The camp teaches you.',
-  mottoB:'The mission makes you.',
-  mottoSub:'Do not think the learning stops when camp ends. Most of it happens on the mission, when the code breaks at 11 pm and you fix it anyway.',
-  captainsLede:'One captain leads each camp and every mission. They tell you what to do, why it matters, and what good looks like.',
-  pactLine:'The Mission Map does not guarantee a job. It guarantees the skills that keep you relevant in the market, and it helps you hunt for the job with proof.'
-};
+/* Phase names, filled from content/mission-map.yaml when the page loads. */
+const CAMPS = {};
 /* Job market pulse: share of recent data engineer job posts that mention each skill.
    Filled from GitHub (content/mission-map.json > market), refreshed weekly by the team. Hidden until data exists.
    Shape: {updated:'13 Dec 2026', jobs:1000, source:'LinkedIn, India + US', skills:[['Python',82],['RAG',61,'rising'], ...]} */
 let MARKET = null;
-const SUMMIT = {cmd:'hem', story:'You have the skills and the proof. Now the hunt, at your own pace: a sharp one-page resume, a LinkedIn that shows your four missions, and interviews where you tell the story of what you built and why.'};
 // Learning blocks and missions now come from content/mission-map.yaml (built into the page at build time).
 const FUND = [];
 const MISSIONS = [];
@@ -595,9 +540,9 @@ const MISSIONS = [];
 const BUILTIN={
  "map": "data-engineer",
  "title": "Your mission map to become a job-ready AI-enabled data engineer",
- "source": "Built from the Codebasics Data Engineering Roadmap 2026, the Live AI Data Engineering Bootcamp plan and the Codebasics weekly job pulse.",
+ "source": "Built from the Codebasics data engineering curriculum and the Live AI Data Engineering Bootcamp plan.",
  "links": {
-  "bootcamp": "https://codebasics.io/bootcamps/data-engineering-bootcamp-for-analysts",
+  "bootcamp": "https://codebasics.io/live-bootcamp/ai-data-engineering-bootcamp",
   "discord": "https://discord.gg/r42Kbuk"
  },
  "cohort": {
@@ -608,16 +553,16 @@ const BUILTIN={
    "A capstone with an AI layer, reviewed by mentors",
    "Self-paced Data Engineering Bootcamp included"
   ],
-  "note": "Built for analysts, software engineers and support professionals who are comfortable with SQL. Cohort 4 starts Saturday 9 Jan 2027.",
+  "note": "Built for analysts, software engineers and support professionals who are comfortable with SQL. See the bootcamp page for the next start date.",
   "button": "Join the bootcamp",
-  "url": "https://codebasics.io/bootcamps/data-engineering-bootcamp-for-analysts"
+  "url": "https://codebasics.io/live-bootcamp/ai-data-engineering-bootcamp"
  },
  "steps": {
   "learn": {
    "line": "Only what the job needs.",
    "points": [
-    "Ordered by what 1,000 new data engineer job posts require, updated every week.",
-    "SQL, Python and modeling first. Spark and one cloud are core.",
+    "Ordered by what data engineer jobs ask for most.",
+    "SQL, Python and modelling first. Spark and one cloud are core.",
     "Free resources, with the exact video parts to watch or skip."
    ]
   },
@@ -661,7 +606,7 @@ const BUILTIN={
   },
   {
    "id": 2,
-   "name": "Phase 2: Data modeling and your first pipeline",
+   "name": "Phase 2: Data modelling and your first pipeline",
    "short": "First pipeline",
    "mission": "M1"
   },
@@ -707,7 +652,7 @@ const BUILTIN={
   "AWS data stack (Glue, Redshift, EMR)": "cloud",
   "GCP data stack (BigQuery, Dataflow)": "cloud",
   "Snowflake": "platform2",
-  "Data modeling and warehousing": "modeling",
+  "Data modelling and warehousing": "modeling",
   "ETL/ELT pipelines": "pipelines",
   "Lakehouse (Delta, Iceberg)": "lakehouse",
   "Airflow and orchestration": "airflow",
@@ -718,10 +663,10 @@ const BUILTIN={
   "Git and CI/CD": "quality",
   "Docker and Kubernetes": "docker",
   "Linux and shell": "gitlinux",
-  "Scala or Java": "Optional specialization",
-  "NoSQL (MongoDB, Cassandra)": "Optional specialization",
-  "Hadoop and Hive": "Optional specialization",
-  "BI tools (Power BI, Tableau)": "Optional specialization",
+  "Scala or Java": "Optional specialisation",
+  "NoSQL (MongoDB, Cassandra)": "Optional specialisation",
+  "Hadoop and Hive": "Optional specialisation",
+  "BI tools (Power BI, Tableau)": "Optional specialisation",
   "AI, LLMs and GenAI": "aipipe",
   "Vector search and RAG": "vector",
   "Communication": "linkedin",
@@ -736,25 +681,25 @@ const BUILTIN={
   "Networking": "network"
  },
  "audience": {
-  "intro": "The core is the same for everyone: SQL, Python, data modeling, Spark and one cloud. The difference is where you start and how much production depth is expected.",
+  "intro": "The core is the same for everyone: SQL, Python, data modelling, Spark and one cloud. The difference is where you start and how much production depth is expected.",
   "rows": [
    {
     "who": "Student or fresher (0 to 2 years)",
-    "deep": "SQL, Python, data modeling, one cloud, Spark on Databricks, one production pipeline. DSA only if you target big product companies.",
+    "deep": "SQL, Python, data modelling, one cloud, Spark on Databricks, one production pipeline. DSA only if you target big product companies.",
     "light": "Kafka and streaming at scale, Kubernetes. Fewer junior posts ask for them, though one small streaming demo still sets you apart."
    },
    {
     "who": "Software engineer",
-    "deep": "Data modeling, SQL for analytics, Spark and the lakehouse, data quality, the AI layer",
+    "deep": "Data modelling, SQL for analytics, Spark and the lakehouse, data quality, the AI layer",
     "light": "Python, Git, Linux and Docker: skim them. You know most of Phase 1."
    },
    {
     "who": "Data analyst or scientist",
     "deep": "Python for pipelines, Spark, orchestration, cloud, CI/CD and data quality",
-    "light": "SQL basics and data modeling ideas: skim them. Spend the time on window functions and engineering habits instead."
+    "light": "SQL basics and data modelling ideas: skim them. Spend the time on window functions and engineering habits instead."
    }
   ],
-  "tip": "Software engineers and data professionals skim Phase 1 automatically when they pick their role in Customize. Set your skill levels to skip even more."
+  "tip": "Software engineers and data professionals skim Phase 1 automatically when they pick their role in Customise. Set your skill levels to skip even more."
  },
  "specializations": [
   {
@@ -768,7 +713,7 @@ const BUILTIN={
     },
     {
      "title": "Snowflake free trial and quickstarts",
-     "url": "https://quickstarts.snowflake.com/",
+     "url": "https://www.snowflake.com/en/developers/guides/",
      "type": "tool"
     }
    ]
@@ -860,7 +805,7 @@ const BUILTIN={
     "hours": 0
    }
   ],
-  "goal": "About 75 pattern-based problems in total, solved and explained out loud. SQL problems count more than these.",
+  "goal": "Learn the pattern, not a problem count. SQL problems matter more than these.",
   "patterns": [
    "Arrays and strings",
    "Hash maps and sets",
@@ -889,7 +834,7 @@ const BUILTIN={
  },
  "tutorial": {
   "title": "How to use this mission map",
-  "text": "A short video walkthrough: customize your map, use the free resources, run the missions and track your progress in Excel.",
+  "text": "A short video walkthrough: customise your map, use the free resources, run the missions and track your progress in Excel.",
   "video_id": null,
   "chapters": []
  },
@@ -898,10 +843,6 @@ const BUILTIN={
   "text": "Short answers to the questions learners ask us most. New ones are added as we publish them.",
   "channel": "https://www.youtube.com/@codebasics/shorts",
   "items": [
-   {
-    "id": "mcS0smQHxww",
-    "title": "2027 Layoffs: Think Before You Take any Debt"
-   },
    {
     "id": "SJeFX5ypW2g",
     "title": "Skills alone won't get you HIRED!"
@@ -1019,7 +960,7 @@ const BUILTIN={
      "title": "Data engineering fit test (Codebasics)",
      "url": "https://codebasics.io/survey/find-your-match-de",
      "type": "tool",
-     "note": "5 minutes. Be honest with yourself"
+     "note": "5 minutes. Needs a free Codebasics login"
     },
     {
      "title": "Codebasics Discord",
@@ -1050,7 +991,7 @@ const BUILTIN={
     "Headline: 'Aspiring Data Engineer | SQL, Python, Spark, Databricks', not 'Student'",
     "About: 3 lines on what you build and what you want next",
     "Open to work turned on, with data engineer roles",
-    "Skills: the top 5 from the job pulse",
+    "Skills: put SQL, Python, Spark, data modelling and your cloud first",
     "Featured: your GitHub, and each project as you ship it",
     "Custom profile URL",
     "Follow 10 data engineers and companies you want to work for"
@@ -1064,10 +1005,10 @@ const BUILTIN={
    ],
    "links": [
     {
-     "title": "LinkedIn and ATS resume checklists (Codebasics)",
+     "title": "Data engineering resume template (Codebasics)",
      "url": "https://codebasics.io/resources/data-engineering-resume-template",
      "type": "tool",
-     "note": "Data engineering resume template and checklists"
+     "note": "Use it for the same headline and skills on LinkedIn"
     },
     {
      "title": "How to build a professional network as a student or new grad",
@@ -1299,7 +1240,7 @@ const BUILTIN={
      "url": "https://www.youtube.com/watch?v=UjhFbq4uU2Y",
      "type": "video",
      "length": "14:45:12",
-     "note": "External, by Luke Barousse. Long, so use the chapters: most people skip half of it",
+     "note": "External, by Luke Barousse. Long, so use the chapters. Git, terminal and modelling parts are marked Skip because other blocks teach them",
      "chapters": [
       {
        "at": "0:00:00",
@@ -1316,7 +1257,7 @@ const BUILTIN={
       {
        "at": "0:12:15",
        "title": "Data and pipeline intro",
-       "skip_if": 2,
+       "skip_if": 0,
        "t": 735
       },
       {
@@ -1352,13 +1293,13 @@ const BUILTIN={
       {
        "at": "1:38:10",
        "title": "Aggregate functions",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 5890
       },
       {
        "at": "1:55:01",
        "title": "Terminal intro",
-       "skip_if": 2,
+       "skip_if": 0,
        "skill": "git",
        "t": 6901
       },
@@ -1371,13 +1312,13 @@ const BUILTIN={
       {
        "at": "3:06:24",
        "title": "VS Code intro",
-       "skip_if": 2,
+       "skip_if": 0,
        "t": 11184
       },
       {
        "at": "3:28:56",
-       "title": "Data modeling part 1",
-       "skip_if": 2,
+       "title": "Data modelling part 1",
+       "skip_if": 0,
        "skill": "modeling",
        "t": 12536
       },
@@ -1390,32 +1331,32 @@ const BUILTIN={
       {
        "at": "4:11:34",
        "title": "Order of execution",
-       "skip_if": 3,
+       "skip_if": 1,
        "t": 15094
       },
       {
        "at": "4:30:51",
        "title": "Project 1",
-       "skip_if": 3,
+       "skip_if": 0,
        "t": 16251
       },
       {
        "at": "5:27:27",
        "title": "Git and GitHub part 1",
-       "skip_if": 2,
+       "skip_if": 0,
        "skill": "git",
        "t": 19647
       },
       {
        "at": "6:10:27",
        "title": "Data types",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 22227
       },
       {
        "at": "6:27:17",
        "title": "DDL and DML",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 23237
       },
       {
@@ -1432,33 +1373,33 @@ const BUILTIN={
       },
       {
        "at": "8:44:55",
-       "title": "Data modeling part 2",
-       "skip_if": 3,
+       "title": "Data modelling part 2",
+       "skip_if": 0,
        "skill": "modeling",
        "t": 31495
       },
       {
        "at": "9:08:07",
        "title": "CASE expressions",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 32887
       },
       {
        "at": "9:28:54",
        "title": "Date functions",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 34134
       },
       {
        "at": "9:51:19",
        "title": "Set operators",
-       "skip_if": 3,
+       "skip_if": 1,
        "t": 35479
       },
       {
        "at": "10:08:04",
        "title": "Text and NULL functions",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 36484
       },
       {
@@ -1476,14 +1417,14 @@ const BUILTIN={
       {
        "at": "11:50:17",
        "title": "Git and GitHub part 2",
-       "skip_if": 3,
+       "skip_if": 0,
        "skill": "git",
        "t": 42617
       },
       {
        "at": "12:32:36",
        "title": "Project 2: build a data warehouse",
-       "skip_if": 3,
+       "skip_if": 0,
        "skill": "modeling",
        "t": 45156
       }
@@ -1592,7 +1533,7 @@ const BUILTIN={
       },
       {
        "at": "0:46:46",
-       "title": "Data modeling",
+       "title": "Data modelling",
        "skip_if": 2,
        "skill": "modeling",
        "t": 2806
@@ -1606,7 +1547,7 @@ const BUILTIN={
       },
       {
        "at": "0:58:43",
-       "title": "Dimensional modeling",
+       "title": "Dimensional modelling",
        "skip_if": 3,
        "skill": "modeling",
        "t": 3523
@@ -1673,7 +1614,7 @@ const BUILTIN={
     },
     {
      "title": "Linux Journey (free, interactive)",
-     "url": "https://linuxjourney.com/",
+     "url": "https://labex.io/linuxjourney",
      "type": "course"
     }
    ],
@@ -1882,9 +1823,9 @@ const BUILTIN={
   {
    "id": "modeling",
    "phase": 2,
-   "hours": 6,
+   "hours": 8,
    "skill": "modeling",
-   "name": "Data modeling and warehousing",
+   "name": "Data modelling and warehousing",
    "why": "A good model makes every downstream question easy; a bad one makes every dashboard wrong. Interviewers ask you to design one live, so learn to defend your choices.",
    "topics": [
     "Facts and dimensions, grain",
@@ -1903,53 +1844,12 @@ const BUILTIN={
    ],
    "links": [
     {
-     "title": "Data modeling, star schema and slowly changing dimensions",
+     "title": "Data modelling, star schema and slowly changing dimensions",
      "url": "https://www.youtube.com/watch?v=V1HRrdi4nOs",
      "type": "video",
      "length": "1:07:44",
+     "note": "Start at 40:51. You watched the first part in the fundamentals block",
      "chapters": [
-      {
-       "at": "0:00:00",
-       "title": "Intro",
-       "skip_if": 1,
-       "t": 0
-      },
-      {
-       "at": "0:00:32",
-       "title": "OLAP vs OLTP vs ETL vs data warehouse",
-       "skip_if": 2,
-       "t": 32
-      },
-      {
-       "at": "0:10:02",
-       "title": "Data lake vs warehouse vs lakehouse",
-       "skip_if": 2,
-       "t": 602
-      },
-      {
-       "at": "0:16:53",
-       "title": "ETL vs ELT",
-       "skip_if": 2,
-       "t": 1013
-      },
-      {
-       "at": "0:22:51",
-       "title": "Medallion architecture",
-       "skip_if": 3,
-       "t": 1371
-      },
-      {
-       "at": "0:28:53",
-       "title": "Row-based formats: CSV, JSON",
-       "skip_if": 2,
-       "t": 1733
-      },
-      {
-       "at": "0:37:09",
-       "title": "Column-based formats: Parquet",
-       "skip_if": 3,
-       "t": 2229
-      },
       {
        "at": "0:40:51",
        "title": "Normalisation and denormalisation",
@@ -1959,7 +1859,7 @@ const BUILTIN={
       },
       {
        "at": "0:46:46",
-       "title": "Data modeling",
+       "title": "Data modelling",
        "skip_if": 2,
        "skill": "modeling",
        "t": 2806
@@ -1973,7 +1873,7 @@ const BUILTIN={
       },
       {
        "at": "0:58:43",
-       "title": "Dimensional modeling",
+       "title": "Dimensional modelling",
        "skip_if": 3,
        "skill": "modeling",
        "t": 3523
@@ -2023,12 +1923,12 @@ const BUILTIN={
       {
        "at": "0:09:41",
        "title": "What is ETL",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 581
       },
       {
        "at": "0:30:54",
-       "title": "Analyzing requirements",
+       "title": "Analysing requirements",
        "skip_if": 2,
        "t": 1854
       },
@@ -2047,18 +1947,18 @@ const BUILTIN={
       {
        "at": "1:13:14",
        "title": "Bronze layer",
-       "skip_if": 3,
+       "skip_if": 1,
        "t": 4394
       },
       {
        "at": "1:50:31",
        "title": "Silver layer",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 6631
       },
       {
        "at": "3:28:09",
-       "title": "Gold layer: data modeling",
+       "title": "Gold layer: data modelling",
        "skip_if": 3,
        "t": 12489
       },
@@ -2213,7 +2113,6 @@ const BUILTIN={
      "url": "https://www.youtube.com/watch?v=_YEUMen_khg",
      "type": "video",
      "length": "2:18:38",
-     "until": "2:13:49",
      "chapters": [
       {
        "at": "0:00:00",
@@ -2224,7 +2123,7 @@ const BUILTIN={
       {
        "at": "0:06:42",
        "title": ".venv vs container vs VM",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 402
       },
       {
@@ -2236,7 +2135,7 @@ const BUILTIN={
       {
        "at": "0:14:42",
        "title": "Docker commands",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 882
       },
       {
@@ -2248,7 +2147,7 @@ const BUILTIN={
       {
        "at": "0:34:11",
        "title": "Your first container",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 2051
       },
       {
@@ -2266,13 +2165,13 @@ const BUILTIN={
       {
        "at": "1:04:10",
        "title": "Multi-stage builds",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 3850
       },
       {
        "at": "1:18:28",
        "title": "Networking",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 4708
       },
       {
@@ -2282,7 +2181,7 @@ const BUILTIN={
       },
       {
        "at": "2:13:49",
-       "title": "Dockerize an app",
+       "title": "Dockerise an app",
        "skip_if": 3,
        "t": 8029
       },
@@ -2293,8 +2192,7 @@ const BUILTIN={
        "t": 8280
       }
      ],
-     "len_s": 8318,
-     "until_s": 8029
+     "len_s": 8318
     }
    ],
    "prompt": "Help me containerise a Python ETL job that writes to Postgres. One step at a time: explain why each Dockerfile and compose line exists, and check my files before I build.",
@@ -2419,25 +2317,25 @@ const BUILTIN={
       {
        "at": "1:39:37",
        "title": "Managed vs external tables",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 5977
       },
       {
        "at": "1:43:26",
        "title": "Medallion architecture",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 6206
       },
       {
        "at": "1:49:18",
        "title": "Unity Catalog",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 6558
       },
       {
        "at": "1:59:21",
        "title": "ACID and time travel",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 7161
       },
       {
@@ -2449,7 +2347,7 @@ const BUILTIN={
       {
        "at": "2:11:39",
        "title": "Delta Lake and the Delta format",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 7899
       },
       {
@@ -2501,7 +2399,7 @@ const BUILTIN={
     },
     {
      "title": "Databricks Free Edition",
-     "url": "https://bit.ly/4nK0NTN",
+     "url": "https://www.databricks.com/learn/free-edition",
      "type": "tool",
      "note": "Sign up free. No credit card"
     }
@@ -2512,7 +2410,7 @@ const BUILTIN={
   {
    "id": "lakehouse",
    "phase": 3,
-   "hours": 6,
+   "hours": 7,
    "skill": "spark",
    "name": "Delta Lake, medallion and Unity Catalog",
    "why": "The lakehouse is how most new platforms are built: cheap storage, warehouse reliability. Learn the layers, the table format and the governance that holds it together.",
@@ -2585,13 +2483,13 @@ const BUILTIN={
       {
        "at": "0:34:34",
        "title": "Dimension processing",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 2074
       },
       {
        "at": "1:40:23",
        "title": "Fact processing: historical load",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 6023
       },
       {
@@ -2609,7 +2507,7 @@ const BUILTIN={
       },
       {
        "at": "2:38:07",
-       "title": "Denormalized table and Genie",
+       "title": "Denormalised table and Genie",
        "skip_if": 3,
        "skill": "llm",
        "t": 9487
@@ -2715,7 +2613,7 @@ const BUILTIN={
    "hours": 6,
    "skill": "cloud",
    "name": "One cloud, well: storage, ingestion, security, cost",
-   "why": "Every data engineer job names a cloud. Azure leads in India, AWS in the US. Learn one well; the ideas carry over to the others.",
+   "why": "Every data engineer job names a cloud. Azure is a common choice in India, AWS in the US. Learn one well; the ideas carry over to the others.",
    "topics": [
     "Object storage: S3 or Azure Data Lake Storage",
     "Ingestion: Azure Data Factory or AWS Glue",
@@ -2740,7 +2638,7 @@ const BUILTIN={
       {
        "at": "0:00:00",
        "title": "Introduction",
-       "skip_if": 3,
+       "skip_if": 0,
        "t": 0
       },
       {
@@ -2818,7 +2716,7 @@ const BUILTIN={
   {
    "id": "dbt",
    "phase": 4,
-   "hours": 6,
+   "hours": 8,
    "skill": "pipelines",
    "name": "dbt: transform with SQL like an engineer",
    "why": "dbt brings software engineering to SQL: version control, tests, documentation and lineage. It is how most analytics and data engineering teams build their models.",
@@ -2845,7 +2743,7 @@ const BUILTIN={
      "url": "https://www.youtube.com/watch?v=1Bf049kXV2g",
      "type": "video",
      "length": "8:28:36",
-     "note": "External, by Luke Barousse. Use the chapters",
+     "note": "External, by Luke Barousse. Follow the chapters marked Watch, that is all Mission 3 needs",
      "chapters": [
       {
        "at": "0:00:00",
@@ -2862,7 +2760,7 @@ const BUILTIN={
       {
        "at": "0:13:21",
        "title": "Data and project intro",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 801
       },
       {
@@ -2880,25 +2778,25 @@ const BUILTIN={
       {
        "at": "1:21:42",
        "title": "Models",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 4902
       },
       {
        "at": "1:38:31",
        "title": "Dependencies and Jinja",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 5911
       },
       {
        "at": "1:59:45",
        "title": "Properties",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 7185
       },
       {
        "at": "2:13:53",
        "title": "Docs and the DAG",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 8033
       },
       {
@@ -2916,19 +2814,19 @@ const BUILTIN={
       {
        "at": "2:59:44",
        "title": "Ship and automate",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 10784
       },
       {
        "at": "3:16:33",
        "title": "Showcase",
-       "skip_if": 2,
+       "skip_if": 0,
        "t": 11793
       },
       {
        "at": "3:30:38",
        "title": "To the cloud",
-       "skip_if": 3,
+       "skip_if": 0,
        "t": 12638
       },
       {
@@ -2939,40 +2837,40 @@ const BUILTIN={
       },
       {
        "at": "4:05:59",
-       "title": "Data modeling",
-       "skip_if": 3,
+       "title": "Data modelling",
+       "skip_if": 0,
        "skill": "modeling",
        "t": 14759
       },
       {
        "at": "4:34:26",
        "title": "Jinja part 2",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 16466
       },
       {
        "at": "5:02:36",
        "title": "Macros part 1",
-       "skip_if": 2,
+       "skip_if": 0,
        "t": 18156
       },
       {
        "at": "5:25:38",
        "title": "Macros part 2",
-       "skip_if": 2,
+       "skip_if": 0,
        "t": 19538
       },
       {
        "at": "5:43:14",
        "title": "The star schema",
-       "skip_if": 3,
+       "skip_if": 0,
        "skill": "modeling",
        "t": 20594
       },
       {
        "at": "6:05:54",
        "title": "Analyses",
-       "skip_if": 2,
+       "skip_if": 0,
        "t": 21954
       },
       {
@@ -3058,7 +2956,7 @@ const BUILTIN={
      "url": "https://www.youtube.com/watch?v=K9AnJ9_ZAXE",
      "type": "video",
      "length": "2:01:13",
-     "note": "External, by coder2j",
+     "note": "External, by coder2j. Recorded on Airflow 2, the same major version as the Mission 3 kit",
      "chapters": [
       {
        "at": "0:00:00",
@@ -3460,7 +3358,7 @@ const BUILTIN={
     },
     {
      "title": "Unity Catalog metric views",
-     "url": "https://docs.databricks.com/aws/en/metric-views/",
+     "url": "https://docs.databricks.com/aws/en/uc-semantics/metric-views/",
      "type": "docs"
     },
     {
@@ -3547,7 +3445,7 @@ const BUILTIN={
      "type": "video"
     },
     {
-     "title": "Databricks Vector Search",
+     "title": "Databricks AI Search (formerly Vector Search)",
      "url": "https://docs.databricks.com/aws/en/vector-search/vector-search",
      "type": "docs"
     },
@@ -3672,11 +3570,11 @@ const BUILTIN={
    "hours": 8,
    "skill": null,
    "name": "SQL, Python and data system design interviews",
-   "why": "Data engineer interviews have a pattern: a live SQL round, a Python round, a data modeling or system design round, and the story of your projects.",
+   "why": "Data engineer interviews have a pattern: a live SQL round, a Python round, a data modelling or system design round, and the story of your projects.",
    "topics": [
     "Live SQL: window functions, CTEs, dedupe, gaps and islands",
     "Python: parse a file, call an API, transform a dict, explain complexity",
-    "Data modeling: design a schema for a business, live",
+    "Data modelling: design a schema for a business, live",
     "System design: batch vs streaming, the lakehouse, failure and backfill",
     "Behavioural: the STAR method",
     "Telling the story of each project: the problem, your choices, what broke, and the numbers"
@@ -3724,7 +3622,7 @@ const BUILTIN={
      "type": "tool"
     }
    ],
-   "prompt": "Act as the hiring manager for this data engineer job description. Interview me for 20 minutes: one SQL problem, one data modeling question, one system design question about my projects. Then grade me and tell me the 3 things to fix.",
+   "prompt": "Act as the hiring manager for this data engineer job description. Interview me for 20 minutes: one SQL problem, one data modelling question, one system design question about my projects. Then grade me and tell me the 3 things to fix.",
    "task": "Solve 20 interview SQL problems out loud. Answer 3 questions per project and record yourself once. Run 2 mock system design interviews with an AI assistant or a study partner."
   },
   {
@@ -3735,7 +3633,7 @@ const BUILTIN={
    "name": "Cold emails, cold messages, cold calls and referrals",
    "why": "Do not wait for replies to job ads. Reach the people who hire, with proof: short, personal, one project link, one polite follow-up. Then ask your network pool for referrals.",
    "topics": [
-    "Pick 30 companies from this week's job list and find the hiring manager",
+    "Pick 30 companies from this week's job posts and find the hiring manager",
     "Find their email: the company site, LinkedIn, or the company's email pattern",
     "Cold email in 4 lines: who you are, why this company, one project that proves it, a small ask",
     "A subject line that is specific, not 'Job application'",
@@ -3765,7 +3663,7 @@ const BUILTIN={
     {
      "title": "The referral method (Codebasics)",
      "url": "https://bit.ly/3tezRFi",
-     "type": "video"
+     "type": "article"
     },
     {
      "title": "Cold email templates for job seekers (Hunter)",
@@ -3894,15 +3792,15 @@ const BUILTIN={
      "what": "30 days of daily CSV exports of {txn}, with real mess: duplicates, late rows, bad dates"
     },
     {
-     "file": "api_mock/",
+     "file": "scripts/mock_api.py",
      "what": "A small local API that serves customers and products, 100 rows a page"
     },
     {
-     "file": "business_questions.md",
+     "file": "data/{slug}/business_questions.md",
      "what": "10 questions the warehouse must answer"
     },
     {
-     "file": "expected_answers.csv",
+     "file": "data/{slug}/expected_answers.csv",
      "what": "The right answers, to check yours against"
     }
    ],
@@ -3972,19 +3870,19 @@ const BUILTIN={
    ],
    "datasets": [
     {
-     "file": "company_a/",
+     "file": "data/{slug}/company_a/",
      "what": "2 years of {txn} as CSV"
     },
     {
-     "file": "company_b/",
-     "what": "The same kind of data as JSON, with different names, codes and currencies"
+     "file": "data/{slug}/company_b/",
+     "what": "The same kind of data as JSON, with different names, codes and price units"
     },
     {
-     "file": "mapping.csv",
+     "file": "data/{slug}/mapping.csv",
      "what": "Product and region codes to match the two companies"
     },
     {
-     "file": "new_month/",
+     "file": "data/{slug}/new_month/",
      "what": "One more month of files, with one new column, for the incremental load"
     }
    ],
@@ -4005,7 +3903,7 @@ const BUILTIN={
     "What changes when this has to handle 100 times the data, or data that arrives every second? Walk through partitioning, incremental processing, compute size and cost."
    ],
    "bullet": "Built a medallion lakehouse on Databricks that merged two companies' {txn} for {co}, with incremental MERGE loads, schema evolution, Unity Catalog access control and a 2x faster gold query.",
-   "insight": "Databricks and Spark are among the most asked-for tools in data engineer posts, and the FMCG merger build is the most watched Codebasics data engineering project for a reason."
+   "insight": "Databricks and Spark are among the most asked-for tools in data engineer posts. A merger is a real reason companies build one."
   },
   {
    "code": "M3",
@@ -4053,7 +3951,7 @@ const BUILTIN={
    ],
    "datasets": [
     {
-     "file": "incoming/",
+     "file": "data/{slug}/incoming/",
      "what": "14 days of {txn} files, 3 of them broken on purpose"
     },
     {
@@ -4100,7 +3998,7 @@ const BUILTIN={
    "scenario": "{co} sits on thousands of {ticket} and PDFs nobody can query. Leadership wants two things: dashboards on what customers complain about, and an internal assistant that answers from the {docs}. Both fail if the data under them is wrong. Build the data layer for both, and prove it is right.",
    "youBuild": "An AI enrichment pipeline, a governed semantic layer with Genie, and a vector index kept in sync with its source",
    "stack": [
-    "Databricks (AI Functions, Vector Search, Genie, Unity Catalog)",
+    "Databricks (AI Functions, AI Search, Genie, Unity Catalog)",
     "PySpark",
     "SQL",
     "Python"
@@ -4129,19 +4027,19 @@ const BUILTIN={
    ],
    "datasets": [
     {
-     "file": "tickets/",
+     "file": "data/{slug}/tickets/",
      "what": "5,000 {ticket} as JSON, with free text"
     },
     {
-     "file": "docs/{slug}/",
+     "file": "data/{slug}/docs/",
      "what": "40 PDFs of {docs}"
     },
     {
-     "file": "labels_sample.csv",
+     "file": "data/{slug}/labels_sample.csv",
      "what": "200 tickets labelled by a human, to check the AI against"
     },
     {
-     "file": "questions.csv",
+     "file": "data/{slug}/questions.csv",
      "what": "30 business questions for Genie, with the expected answers"
     }
    ],
@@ -4165,8 +4063,8 @@ const BUILTIN={
    "insight": "Data engineers are now hired to build the data behind AI. This project shows you can, and that you check what the AI produces."
   }
  ],
- "version": "2026.12.23.1233",
- "updated": "23 Dec 2026"
+ "version": "2026.12.24.0847",
+ "updated": "24 Dec 2026"
 };
 const BUILTIN_PULSE=null;
 </script>
@@ -4347,8 +4245,8 @@ const TRACKER = (function(){
 
     /* Read Me */
     help.getColumn(2).width=100;
-    [['How this tracker works',true],['This Excel file came with your Data Engineer Mission Map page. It is your progress database. Keep both files together in OneDrive, Google Drive or Documents.'],[''],
-     ['Connect it to the Mission Map page',true],['1. Open the Data Engineer Mission Map page.'],['2. In the Tracker section, click "Connect my tracker" and pick this file (Chrome or Edge on a laptop).'],['3. Every tick you make is saved into this file automatically.'],['4. On Safari, Firefox or a phone: use "Download tracker" to save, and "Open tracker" to load it again.'],[''],
+    [['How this tracker works',true],['This Excel file works with your Data Engineer Mission Map page. It is your progress database. Keep both files together in OneDrive, Google Drive or Documents.'],[''],
+     ['Connect it to the Mission Map page',true],['1. Open the Data Engineer Mission Map page.'],['2. In the Tracker section, click "Connect my tracker" and pick this file (Chrome or Edge on a laptop).'],['3. Every tick you make is saved into this file automatically.'],['4. On Safari, Firefox or a phone: use "Download updated tracker" to save, and "Open tracker" to load it again.'],[''],
      ['Update it in Excel directly',true],['Set Done to Yes in the Fundamentals or Missions sheet. Next time you connect, the page picks it up.'],['Change your skill levels in the Skills sheet (None / Basic / Intermediate / Expert).'],[''],
      ['Please do not',true],['Rename the sheets or reorder the columns. The page reads them by position.'],[''],
      ['Privacy',true],['This file stays with you. Codebasics never sees it unless you share it.']].forEach((r,i)=>{const c=help.getCell('B'+(i+2));c.value=r[0];if(r[1])c.font={bold:true,size:13,color:{argb:NAVY}}});
@@ -4395,13 +4293,13 @@ const isExt=u=>{try{const h=new URL(u).hostname.replace(/^www\./,'');return !/(^
 const hms=t=>{t=Math.max(0,Math.round(t));const h=Math.floor(t/3600),m=Math.floor(t%3600/60),x=t%60;return h?`${h}:${String(m).padStart(2,'0')}:${String(x).padStart(2,'0')}`:`${m}:${String(x).padStart(2,'0')}`};
 const dur=t=>{const h=Math.floor(t/3600),m=Math.round(t%3600/60);return h?`${h}h ${String(m).padStart(2,'0')}m`:`${m} min`};
 const tsUrl=(u,t)=>u+(u.includes('?')?'&':'?')+'t='+t+'s';
-function chapters(l,f){const x=l[3]||{},C=x.chapters||[];if(!C.length)return '';
-  const end=x.until_s||x.len_s||0,lvlOf=c=>S.skills[c.skill||(f&&f.skill)]||0;let w=0,all=0;
-  const rows=C.map((c,i)=>{const nx=i+1<C.length?C[i+1].t:end,d=Math.max(0,(nx||c.t)-c.t),sk=!!(c.skip_if&&lvlOf(c)>=c.skip_if);all+=d;if(!sk)w+=d;
+function chapters(l,f){const x=l[3]||{};let C=x.chapters||[];if(!C.length)return '';
+  const end=x.until_s||x.len_s||0;if(x.until_s)C=C.filter(c=>c.t<x.until_s);const lvlOf=c=>S.skills[c.skill||(f&&f.skill)]||0;let w=0,all=0;
+  const rows=C.map((c,i)=>{const nx=i+1<C.length?C[i+1].t:end,d=Math.max(0,(nx||c.t)-c.t),sk=c.skip_if!=null&&lvlOf(c)>=c.skip_if;all+=d;if(!sk)w+=d;
     return `<li class="${sk?'s':'w'}"><a href="${esc(tsUrl(l[1],c.t))}" target="_blank" rel="noopener">${hms(c.t)}</a><span class="tt2">${esc(c.title)}</span><span class="wt">${sk?'Skip':'Watch'}</span></li>`}).join('');
-  const sum=!S.generated?`Customize your map to see which parts you can skip.${all?' Total '+dur(all)+'.':''}`:(w<all?`Watch ${dur(w)} of ${dur(all)}. Skip the rest, you know it.`:`Watch all ${dur(all)}.`);
+  const sum=!S.generated?`${w<all?`Watch ${dur(w)} of ${dur(all)}.`:all?`Total ${dur(all)}.`:''} Customise your map to skip more.`:(w<all?`Watch ${dur(w)} of ${dur(all)}. Skip the rest.`:`Watch all ${dur(all)}.`);
   return `<details class="chs"${S.generated?' open':''}><summary>${ic('list-checks')}Chapters: what to watch, what to skip ${ic('chevron-down')}</summary><p class="sum2">${sum}</p><ol>${rows}</ol></details>`}
-const plist=(links,f)=>`<ol class="pl">${(links||[]).map(l=>{const k=KIND[l[2]]||KIND.docs,x=l[3]||{};return `<li><a href="${esc(l[1])}" target="_blank" rel="noopener">${ic(k[0])}<span class="tt">${esc(l[0])}</span><span class="kd">${isExt(l[1])?'External · ':''}${k[1]}${x.length?' · '+esc(x.length):''}</span>${ic('arrow-up-right')}</a>${x.note?`<div class="lnote">${esc(x.note)}</div>`:''}${chapters(l,f)}</li>`}).join('')}</ol>`;
+const plist=(links,f)=>`<ol class="pl">${(links||[]).filter(l=>l[1]!==CONFIG.jobsUrl||MARKET).map(l=>{const k=KIND[l[2]]||KIND.docs,x=l[3]||{};return `<li><a href="${esc(l[1])}" target="_blank" rel="noopener">${ic(k[0])}<span class="tt">${esc(l[0])}</span><span class="kd">${isExt(l[1])?'External · ':''}${k[1]}${x.length?' · '+esc(x.length):''}</span>${ic('arrow-up-right')}</a>${x.note?`<div class="lnote">${esc(x.note)}</div>`:''}${x.until_s?`<div class="lnote">Stop at ${hms(x.until_s)}</div>`:''}${chapters(l,f)}</li>`}).join('')}</ol>`;
 const LEVELS=['None','Basic','Intermediate','Expert'];
 const STEPS={learn:['Learn','book-open','Free courses and videos. Only what the job needs. AI is your tutor.'],do:['Do','hammer','4 real projects with starter code and data, in your industry.'],show:['Show','megaphone','Push to GitHub, post on LinkedIn, record a short walkthrough.'],approach:['Approach','send','Resume, referrals, interview practice. Apply with proof.']};
 const STAGES=[['student','Student','graduation-cap'],['fresher','Fresher','sparkle'],['tech','Software engineer','code-xml'],['data','Data professional','chart-column'],['nontech','Non-tech role','briefcase'],['break','Career break','coffee']];
@@ -4431,7 +4329,7 @@ function buildPlan(){
     else if(pro&&(PH(f.gate).skim)){st='refresh';h=Math.ceil(f.hours*.5)}
     return Object.assign({},f,{st,h,lvl})});
   const ms=MISSIONS.map(m=>{const lv=m.skills.map(k=>S.skills[k]||0),avg=lv.length?lv.reduce((a,b)=>a+b,0)/lv.length:0,fast=avg>=2;
-    return Object.assign({},m,{fast,h:Math.round(m.hours*(avg>=2.75?.6:fast?.75:1)),sc:fill(m.scenario,d,slug),bl:fill(m.bullet,d,slug),bd:m.build.map(b=>fill(b,d,slug)),ds:m.datasets.map(x=>[fill(x[0],d,slug),fill(x[1],d,slug)])})});
+    return Object.assign({},m,{fast,h:Math.round(m.hours*(avg>=2.75?.6:fast?.75:1)),stretch:m.stretch?fill(m.stretch,d,slug):'',youBuild:fill(m.youBuild,d,slug),sc:fill(m.scenario,d,slug),bl:fill(m.bullet,d,slug),bd:m.build.map(b=>fill(b,d,slug)),ds:m.datasets.map(x=>[fill(x[0],d,slug),fill(x[1],d,slug)])})});
   const dh=dsaHours(),hpw=Math.max(1,P.hours-dh),blocks=[];let cur=0;
   const camp=g=>{const h=funds.filter(f=>f.gate===g&&f.st!=='optional').reduce((a,f)=>a+f.h,0);if(h>0){blocks.push({label:CAMPS[g],w:h/hpw,s:cur,h,kind:'fund',ref:g});cur+=h/hpw}};
   PHASES.forEach(p=>{if(!inPlan(p.id))return;camp(p.id);const m=p.mission&&ms.find(x=>x.code===p.mission);
@@ -4440,7 +4338,7 @@ function buildPlan(){
     for(let n=1;n<=W;n++){const pat=pt[Math.min(n-1,pt.length-1)]||'Mixed practice';
       funds.push({id:'dsa-w'+n,name:'DSA practice: '+pat,gate:'dsa',hours:dh,h:dh,st:'must',lvl:S.skills.dsa||0,skill:'dsa',wk:n,
         why:DSA.why||'',topics:[pat],skim:[],focus:[],prompt:(DSA.prompt||'').replace('{pattern}',pat.toLowerCase()),
-        task:`Solve ${dh>=4?'10 to 12':'5 to 6'} ${pat.toLowerCase()} problems. Explain each approach out loud before you code. ${DSA.goal||''}`,links:(DSA.links||[]).map(lk)})}}
+        task:`Solve ${dh>=4?'10 to 12':dh>=2?'5 to 6':'2 to 3'} ${pat.toLowerCase()} problems. Explain each approach out loud before you code. ${DSA.goal||''}`,links:(DSA.links||[]).map(lk)})}}
   return {funds,ms,blocks,weeks:cur,dh,fh:funds.reduce((a,f)=>a+f.h,0),mh:ms.reduce((a,m)=>a+m.h,0)};
 }
 const SHIP=['Push code, data dictionary and a README with screenshots to GitHub','Add a "How to run" section a recruiter can follow in 5 minutes'];
@@ -4476,7 +4374,7 @@ function renderSteps(){
   let extra='';
   if(k==='learn'&&MARKET){const T=(MARKET.tech||(MARKET.skills||[]).filter(x=>!CORE_NAMES.includes(x[0]))).slice(0,4);extra=`<div class="mini">${T.map(x=>`<div>${ic('trending-up')}<div><b>${esc(x[0])}</b><span>${Math.round(x[1])}% of the latest job posts</span></div></div>`).join('')}</div><p class="tap"><button class="lnk" data-go="pulse">See all skills from the latest ${MARKET.jobs||''} job posts ${ic('arrow-right')}</button></p>`}
   if(k==='do'){const pl=buildPlan();extra=`<div class="mini">${pl.ms.map(m=>`<a href="${esc(CONFIG.repoBase+m.repo)}" target="_blank" rel="noopener">${ic('github')}<div><b>Mission ${m.n}: ${esc(m.title)}</b><span>${esc(m.hook)}</span></div></a>`).join('')}</div>`}
-  if(k==='approach'){extra=`<p class="tap">Your Approach weeks have message templates, a cold call script and AI prompts for each step.</p>`}
+  if(k==='approach'){extra=`<p class="tap">Your Approach tasks have a checklist and an AI prompt for each step: connection notes, cold emails and a cold call script.</p>`}
   pn.innerHTML=`<h3>${ic(s[1])} ${esc(t.line||s[0])}</h3><ul>${(t.points||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${extra}`;
   pn.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>$('#'+b.dataset.go).scrollIntoView({behavior:'smooth'}));
 }
@@ -4491,15 +4389,15 @@ function renderDeeper(){const el=$('#deeper');let h='';
   const notMine=FUND.filter(f=>inPlan(f.gate)&&!forMe(f));
   if(notMine.length)h+=`<div class="card dp"><h3>Recommended for students and freshers <span class="chip grey">Optional for you</span></h3><p>You likely know these from work. Skim them if an interviewer could ask.</p>${notMine.map(f=>`<details class="more"><summary>${esc(f.name)} ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(f.why)}</p><p><b>Topics:</b> ${esc((f.topics||[]).join(' · '))}</p>${plist(f.links,f)}${f.task?`<h5>Done when</h5><p>${esc(f.task)}</p>`:''}</div></details>`).join('')}</div>`;
   const adv=PHASES.filter(p=>p.optional&&!inPlan(p.id));
-  adv.forEach(p=>{const bs=FUND.filter(f=>f.gate===p.id);h+=`<div class="card dp"><h3>${esc(p.name)} <span class="chip grey">Optional for you</span></h3><p>${esc(p.note||'')} It is in your plan if you pick Software engineer or Data professional in Customize.</p>${bs.map(f=>`<details class="more"><summary>${esc(f.name)} ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(f.why)}</p><p><b>Topics:</b> ${esc((f.topics||[]).join(' · '))}</p>${plist(f.links,f)}${f.task?`<h5>Build</h5><p>${esc(f.task)}</p>`:''}</div></details>`).join('')}</div>`});
-  if(SPECS.length)h+=`<div class="card dp"><h3>Optional specializations</h3><p>Each of these appears in relatively few job posts. Pick one only when your target roles ask for it.</p><div class="tbl">${SPECS.map(x=>`<div class="tr"><b>${esc(x.name)}</b><span>${esc(x.when)}</span><span>${(x.links||[]).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a>`).join('<br>')}</span></div>`).join('')}</div></div>`;
+  adv.forEach(p=>{const bs=FUND.filter(f=>f.gate===p.id);h+=`<div class="card dp"><h3>${esc(p.name)} <span class="chip grey">Optional for you</span></h3><p>${esc(p.note||'')} It is in your plan if you pick Software engineer or Data professional in Customise.</p>${bs.map(f=>`<details class="more"><summary>${esc(f.name)} ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(f.why)}</p><p><b>Topics:</b> ${esc((f.topics||[]).join(' · '))}</p>${plist(f.links,f)}${f.task?`<h5>Build</h5><p>${esc(f.task)}</p>`:''}</div></details>`).join('')}</div>`});
+  if(SPECS.length)h+=`<div class="card dp"><h3>Optional specialisations</h3><p>Each of these appears in relatively few job posts. Pick one only when your target roles ask for it.</p><div class="tbl">${SPECS.map(x=>`<div class="tr"><b>${esc(x.name)}</b><span>${esc(x.when)}</span><span>${(x.links||[]).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a>`).join('<br>')}</span></div>`).join('')}</div></div>`;
   if(AUDIENCE)h+=`<div class="card dp"><h3>Freshers vs experienced professionals</h3><p>${esc(AUDIENCE.intro)}</p><div class="tbl"><div class="tr th"><b>You are</b><span>Go deep on</span><span>Can go lighter on</span></div>${AUDIENCE.rows.map(r=>`<div class="tr"><b>${esc(r.who)}</b><span>${esc(r.deep)}</span><span>${esc(r.light)}</span></div>`).join('')}</div><p class="tap">${esc(AUDIENCE.tip||'')}</p></div>`;
   el.innerHTML=h?`<div class="sh"><div><h2>Go deeper</h2><p>Optional extras, when you want more.</p></div></div>${h}`:'';paintIcons(el)}
 function renderTut(){const T=TUT||{},el=$('#tut');if(!el)return;
   const id=T.video_id,u=id?`https://www.youtube.com/watch?v=${id}`:'',chs=T.chapters||[];
   const toS=x=>String(x).split(':').reduce((a,b)=>a*60+(+b),0);
   el.innerHTML=`${id?`<a class="tv" href="${u}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" onerror="this.remove()"><span class="pl">${ic('play')}</span></a>`:`<div class="tv"><span class="pl">${ic('play')}</span></div>`}
-  <div><h3>${esc(T.title||'How to use this mission map')}</h3><p>${esc(T.text||'A short video walkthrough: customize your map, use the free resources, run the missions and track your progress.')}</p>
+  <div><h3>${esc(T.title||'How to use this mission map')}</h3><p>${esc(T.text||'A short video walkthrough: customise your map, use the free resources, run the missions and track your progress.')}</p>
   ${id?(chs.length?`<ol>${chs.map(c=>`<li><a href="${u}&t=${toS(c.at)}s" target="_blank" rel="noopener">${esc(c.at)}</a>${esc(c.title)}</li>`).join('')}</ol>`:''):`<span class="soon">Video coming soon</span>`}</div>`}
 function renderShorts(){const el=$('#shorts'),S2=SHORTS,it=(S2&&S2.items||[]).filter(x=>/^[\w-]{11}$/.test(x.id));
   if(!it.length){el.classList.add('hide');return}el.classList.remove('hide');
@@ -4511,7 +4409,7 @@ function renderCohort(){const c=COHORT,el=$('#cohort');if(!c||!c.url){el.classLi
 const itemDetail=it=>{
   if(it.f){const f=it.f,sk=(f.skim||[]).join(', '),fo=(f.focus||[]).join(', ');
     const fs=f.lvl===1&&fo?`<div class="fs"><b>You know the basics.</b> ${sk?'Skip: '+esc(sk)+'. ':''}Focus on: ${esc(fo)}.</div>`:f.lvl===2&&fo?`<div class="fs"><b>Quick refresh.</b> Only check: ${esc(fo)}.</div>`:(sk&&fo?`<div class="fs"><b>Know some of this?</b> Skip: ${esc(sk)}. Focus on: ${esc(fo)}.</div>`:'');
-    return `<details class="more"><summary>Resources ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(f.why)}</p>${fs}${plist(f.links,f)}${f.task?`<h5>Done when</h5><p>${esc(f.task)}</p>`:''}${f.prompt?`<div class="aip"><div class="h">${ic('wand-sparkles')}Learn it with AI<button class="btn sm" data-copy="f:${esc(f.id)}">${ic('copy')}Copy prompt</button></div>${esc(f.prompt)}</div>`:''}</div></details>`}
+    return `<details class="more"><summary>Resources ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(f.why)}</p>${f.gate!=='dsa'&&(f.topics||[]).length?`<h5>${f.id==='linkedin'?'Your checklist':'What to cover'}</h5><ul class="tps">${f.topics.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}${fs}${plist(f.links,f)}${f.task?`<h5>Done when</h5><p>${esc(f.task)}</p>`:''}${f.prompt?`<div class="aip"><div class="h">${ic('wand-sparkles')}Learn it with AI<button class="btn sm" data-copy="f:${esc(f.id)}">${ic('copy')}Copy prompt</button></div>${esc(f.prompt)}</div>`:''}</div></details>`}
   const m=it.m,x=it.k.split(':')[1];
   if(x==='w0')return `<details class="more"><summary>LinkedIn post template ${ic('chevron-down')}</summary><div class="dbox"><div class="pre">${esc(post(m))}</div><div class="row" style="margin-top:8px"><button class="btn sm" data-copy="post:${m.code}">${ic('copy')}Copy post</button></div></div></details>`;
   if(x==='p0')return `<details class="more"><summary>Interview questions ${ic('chevron-down')}</summary><div class="dbox"><ul>${m.interview.map(q=>`<li>${esc(q)}</li>`).join('')}</ul></div></details>`;
@@ -4528,7 +4426,7 @@ function renderPlan(scroll){
   const all=wp.items,dn=all.filter(it=>done(it.k)).length,pct=all.length?Math.round(dn/all.length*100):0;
   const end=addDays(st,wp.W*7-1),P=S.prefs;
   $('#roadH').textContent=`Your ${wp.W}-week map`;
-  $('#roadP').innerHTML=S.generated?`Built for you: ${esc((STAGES.find(x=>x[0]===P.stage)||STAGES[1])[1])} · ${P.hours} hours a week · ${esc(dom().label)} projects.`:`${P.hours} hours a week, starting from zero. <button class="lnk" data-cust>Customize</button> to skip what you know.`;
+  $('#roadP').innerHTML=S.generated?`Built for you: ${esc((STAGES.find(x=>x[0]===P.stage)||STAGES[1])[1])} · ${P.hours} hours a week · ${esc(dom().label)} projects.`:`${P.hours} hours a week, starting from zero. <button class="lnk" data-cust>Customise</button> to skip what you know.`;
   $('#sum').innerHTML=`<div class="prog"><div class="t"><span>${dn} of ${all.length} tasks done</span><span>${pct}%</span></div><i><em style="width:${pct}%"></em></i></div><span class="chip grey">${ic('calendar-days')}${fmtShort(addDays(st,0))} to ${fmtDate(end)}</span><span class="chip grey">${ic('clock')}${Math.round(wp.hours)} hours</span>`;
   const used=new Set();
   $('#weeks').innerHTML=wp.weeks.map(w=>{
@@ -4562,7 +4460,7 @@ Thanks Codebasics for the free Mission Map.
 ${CONFIG.hashtag} #DataEngineering`;
 function copy(t){const ok=()=>toast('Copied');if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok,fb);else fb();function fb(){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){toast('Select and copy manually')}a.remove()}}
 function bindCopy(){$$('[data-copy]').forEach(b=>b.onclick=()=>{const [t,id]=b.dataset.copy.split(':'),pl=buildPlan();
-  if(t==='f'){const f=FUND.find(x=>x.id===id);if(f)copy(f.prompt)}else{const m=pl.ms.find(x=>x.code===id);if(m)copy(t==='post'?post(m):m.bl)}})}
+  if(t==='f'){const f=FUND.find(x=>x.id===id);if(f)copy(f.prompt+(f.id==='linkedin'?'\n\nChecklist:\n- '+f.topics.join('\n- '):''))}else{const m=pl.ms.find(x=>x.code===id);if(m)copy(t==='post'?post(m):m.bl)}})}
 
 /* ---------------- JOB PULSE ---------------- */
 let PULSEALL=false;
@@ -4644,7 +4542,7 @@ const FS=typeof window.showOpenFilePicker==='function'&&typeof window.showSaveFi
 const XL_TYPES=[{description:'Excel tracker',accept:{'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet':['.xlsx']}}];
 const TRK_NAME='Data Engineer Mission Map Tracker.xlsx';
 let trkLoaded=false,trkTab='dash',trkOpen=false,fileHandle=null,pendingHandle=null,saveTimer=null,lastSaved=null,trkError='',writing=false,dirty=false;
-const idb=(()=>{let p;const open=()=>p||(p=new Promise((res,rej)=>{try{const r=indexedDB.open('cb-mission-map',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}}));
+const idb=(()=>{let p;const open=()=>p||(p=new Promise((res,rej)=>{try{const r=indexedDB.open('cb-de-mission-map',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}}));
   return{get:k=>open().then(db=>new Promise(res=>{const q=db.transaction('kv').objectStore('kv').get(k);q.onsuccess=()=>res(q.result);q.onerror=()=>res(null)})).catch(()=>null),
          set:(k,v)=>open().then(db=>new Promise(res=>{const tx=db.transaction('kv','readwrite');tx.objectStore('kv').put(v,k);tx.oncomplete=()=>res(true);tx.onerror=()=>res(false)})).catch(()=>false),
          del:k=>open().then(db=>new Promise(res=>{const tx=db.transaction('kv','readwrite');tx.objectStore('kv').delete(k);tx.oncomplete=()=>res(true)})).catch(()=>false)}})();
@@ -4686,9 +4584,10 @@ async function makeBuffer(){if(typeof ExcelJS==='undefined')throw new Error('Exc
 function applyTracker(d){
   if(d.map&&d.map!=='Data Engineer')throw new Error('This tracker belongs to the '+d.map+' Mission Map');
   if(d.blank&&S.generated){toast('Starter tracker connected. Your plan is now saved into it.');return}
+  if(d.blank)d.prefs.start=todayISO();
   for(const [k,v] of Object.entries(d.prefs))if(v!==''&&v!=null)S.prefs[k]=v;
   if(d.profile&&(d.profile.headline||d.profile.years!=null))S.profile=Object.assign({source:'your Excel tracker'},S.profile||{},d.profile);
-  S.skills=Object.assign({},S.skills,d.skills);S.progress=d.progress;S.generated=true;trkLoaded=true;
+  S.skills=Object.assign({},S.skills,d.skills);S.progress=d.progress;S.generated=!d.blank||Object.values(d.skills).some(x=>x>0)||S.prefs.stage!=='fresher'||S.prefs.hours!==20;trkLoaded=true;
   try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
   initPrefs();renderRates();renderMissions();renderPlan(true);
 }
@@ -4733,7 +4632,7 @@ function renderTrk(){
   const on=!!fileHandle;let title,sub,btns;
   if(on){title='Connected to '+esc(fileHandle.name);sub='Every tick saves to Excel automatically'+(t?' · synced '+t:'');btns=`<button class="btn sm" data-trk="save">${ic('refresh-cw')}Sync now</button><button class="btn sm" data-trk="off">Disconnect</button>`}
   else if(pendingHandle){title='Reconnect '+esc(pendingHandle.name);sub='One click and your Excel tracker is live again.';btns=`<button class="btn sm xl" data-trk="re">${ic('file-spreadsheet')}Reconnect</button><button class="btn sm" data-trk="off">Forget</button>`}
-  else if(FS){title='Connect your Excel tracker';sub='Pick the tracker file that came with this page. From then on, every tick saves into it.';btns=`<button class="btn sm xl" data-trk="open">${ic('file-spreadsheet')}Connect my tracker</button><button class="btn sm" data-trk="new">Create a new one</button>`}
+  else if(FS){title='Connect your Excel tracker';sub='Create a tracker, or pick the one you already have. From then on, every tick saves into it.';btns=`<button class="btn sm xl" data-trk="open">${ic('file-spreadsheet')}Connect my tracker</button><button class="btn sm" data-trk="new">Create a new one</button>`}
   else{title='Your Excel tracker';sub='Open your tracker file to load progress, then download it again to save.'+(t?' · saved '+t:'');btns=`<button class="btn sm xl" data-trk="open">${ic('upload')}Open tracker</button><button class="btn sm" data-trk="down">${ic('download')}Download updated tracker</button>`}
   if(trkError)sub+=`<div style="color:#B0256A;margin-top:4px;font-weight:700">${esc(trkError)}</div>`;
   box.innerHTML=`<div class="conn ${on?'on':''}"><span class="cnode" title="Mission Map page">${ic('route')}</span><span class="wire"><i></i><i></i><i></i></span><span class="cnode xlnode" title="Excel tracker">${ic('file-spreadsheet')}</span></div>

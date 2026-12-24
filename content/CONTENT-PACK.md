@@ -1,6 +1,6 @@
 # AI-Enabled Data Engineer Mission Map: content pack
 
-Version 2026.12.23.1233 · 23 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
+Version 2026.12.24.0847 · 24 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
 
 ## Before you start
 
@@ -18,7 +18,7 @@ Check the role fits you before you invest months in it. Data engineers build the
   - 0:25:10 Can business users replace data engineers? · always watch
   - 0:26:38 Why you must verify AI output · always watch
   - 0:33:08 Keeping your critical thinking sharp · always watch
-- [Data engineering fit test (Codebasics)](https://codebasics.io/survey/find-your-match-de) (tool) · 5 minutes. Be honest with yourself
+- [Data engineering fit test (Codebasics)](https://codebasics.io/survey/find-your-match-de) (tool) · 5 minutes. Needs a free Codebasics login
 - [Codebasics Discord](https://discord.gg/r42Kbuk) (tool) · Ask questions and find a study partner
 - [Datakata: a free game where you build data pipelines](https://resources.codebasics.io/Ahkp3O) (tool) · Optional. A fun way to feel the job before you start
 
@@ -30,7 +30,7 @@ LinkedIn is the busy street where recruiters walk. Set up the shop on day 1; you
 
 Focus: Headline, Featured section
 
-- [LinkedIn and ATS resume checklists (Codebasics)](https://codebasics.io/resources/data-engineering-resume-template) (tool) · Data engineering resume template and checklists
+- [Data engineering resume template (Codebasics)](https://codebasics.io/resources/data-engineering-resume-template) (tool) · Use it for the same headline and skills on LinkedIn
 - [How to build a professional network as a student or new grad](https://careerservices.fas.harvard.edu/blog/2025/12/01/building-a-professional-network-in-a-digital-world-a-guide-for-college-students-and-new-grads/) (article)
 
 Done when: Tick every item on the checklist today. Then comment meaningfully on 3 data engineering posts every week.
@@ -83,37 +83,37 @@ SQL is the most required skill in data engineer job posts. Interviews start with
 
 Focus: Window functions, CTEs, MERGE and upserts
 
-- [SQL for data engineering: full course](https://www.youtube.com/watch?v=UjhFbq4uU2Y) (video, 14:45:12) · External, by Luke Barousse. Long, so use the chapters: most people skip half of it
+- [SQL for data engineering: full course](https://www.youtube.com/watch?v=UjhFbq4uU2Y) (video, 14:45:12) · External, by Luke Barousse. Long, so use the chapters. Git, terminal and modelling parts are marked Skip because other blocks teach them
   - 0:00:00 Course intro · skip at level 1+
   - 0:06:11 What is SQL · skip at level 1+
-  - 0:12:15 Data and pipeline intro · skip at level 2+
+  - 0:12:15 Data and pipeline intro · skip, covered elsewhere
   - 0:18:39 SQL and dataset setup · skip at level 1+
   - 0:32:39 Basic keywords · skip at level 1+
   - 0:52:06 Comparison and logical operators · skip at level 1+
   - 1:14:52 Wildcards and aliases · skip at level 1+
   - 1:26:10 Arithmetic operators · skip at level 1+
-  - 1:38:10 Aggregate functions · skip at level 2+
-  - 1:55:01 Terminal intro · skip at level 2+ in git
+  - 1:38:10 Aggregate functions · skip at level 1+
+  - 1:55:01 Terminal intro · skip, covered elsewhere
   - 2:28:32 Local DuckDB intro · skip at level 2+
-  - 3:06:24 VS Code intro · skip at level 2+
-  - 3:28:56 Data modeling part 1 · skip at level 2+ in modeling
+  - 3:06:24 VS Code intro · skip, covered elsewhere
+  - 3:28:56 Data modelling part 1 · skip, covered elsewhere
   - 3:49:10 JOINs · skip at level 2+
-  - 4:11:34 Order of execution · skip at level 3+
-  - 4:30:51 Project 1 · skip at level 3+
-  - 5:27:27 Git and GitHub part 1 · skip at level 2+ in git
-  - 6:10:27 Data types · skip at level 2+
-  - 6:27:17 DDL and DML · skip at level 3+
+  - 4:11:34 Order of execution · skip at level 1+
+  - 4:30:51 Project 1 · skip, covered elsewhere
+  - 5:27:27 Git and GitHub part 1 · skip, covered elsewhere
+  - 6:10:27 Data types · skip at level 1+
+  - 6:27:17 DDL and DML · skip at level 2+
   - 7:30:28 Subqueries and CTEs · skip at level 3+
   - 8:06:07 DDL and DML part 3 · skip at level 3+
-  - 8:44:55 Data modeling part 2 · skip at level 3+ in modeling
-  - 9:08:07 CASE expressions · skip at level 3+
-  - 9:28:54 Date functions · skip at level 3+
-  - 9:51:19 Set operators · skip at level 3+
-  - 10:08:04 Text and NULL functions · skip at level 3+
+  - 8:44:55 Data modelling part 2 · skip, covered elsewhere
+  - 9:08:07 CASE expressions · skip at level 2+
+  - 9:28:54 Date functions · skip at level 2+
+  - 9:51:19 Set operators · skip at level 1+
+  - 10:08:04 Text and NULL functions · skip at level 2+
   - 10:26:16 Window functions · skip at level 3+
   - 11:00:04 Nested functions · skip at level 3+
-  - 11:50:17 Git and GitHub part 2 · skip at level 3+ in git
-  - 12:32:36 Project 2: build a data warehouse · skip at level 3+ in modeling
+  - 11:50:17 Git and GitHub part 2 · skip, covered elsewhere
+  - 12:32:36 Project 2: build a data warehouse · skip, covered elsewhere
 - [SQLBolt (interactive)](https://sqlbolt.com/) (tool)
 - [DataLemur SQL interview questions](https://datalemur.com/questions) (tool) · Do 2 a day from week 2
 - [SQL interview practice: 3 best websites](https://www.youtube.com/watch?v=T-rAYiNjvbk) (video, 0:02:42)
@@ -135,9 +135,9 @@ Focus: ETL vs ELT, Why columnar formats are fast
   - 0:28:53 Row-based formats: CSV, JSON · skip at level 2+
   - 0:37:09 Column-based formats: Parquet · skip at level 3+
   - 0:40:51 Normalisation and denormalisation · skip at level 2+ in modeling
-  - 0:46:46 Data modeling · skip at level 2+ in modeling
+  - 0:46:46 Data modelling · skip at level 2+ in modeling
   - 0:49:54 Star and snowflake schema · skip at level 3+ in modeling
-  - 0:58:43 Dimensional modeling · skip at level 3+ in modeling
+  - 0:58:43 Dimensional modelling · skip at level 3+ in modeling
   - 1:01:27 Slowly changing dimensions · skip at level 3+ in modeling
   - 1:07:15 Outro · skip at level 1+
 - [Data warehouse vs data lake vs lakehouse](https://www.youtube.com/watch?v=yRerKDM1h74) (video, 0:16:18)
@@ -152,7 +152,7 @@ Focus: Branches and pull requests, Pipes, grep and cron
 
 - [Codebasics Git and GitHub playlist](https://bit.ly/3SECQQ7) (video)
 - [The Missing Semester (MIT): the shell and command line](https://missing.csail.mit.edu/2020/course-shell/) (course)
-- [Linux Journey (free, interactive)](https://linuxjourney.com/) (course)
+- [Linux Journey (free, interactive)](https://labex.io/linuxjourney) (course)
 
 Done when: Push your Python and SQL work to GitHub with a profile README. Then find the 5 most common errors in a log file using only the terminal.
 
@@ -200,39 +200,32 @@ Focus: Indexes and transactions, Processes vs threads, HTTP and DNS
 
 Done when: Explain processes vs threads, a database index, and what happens when you call an API, in 3 lines each, out loud.
 
-## Phase 2: Data modeling and your first pipeline
+## Phase 2: Data modelling and your first pipeline
 
-### Data modeling and warehousing  (6 h, skill: modeling, id: `modeling`)
+### Data modelling and warehousing  (8 h, skill: modeling, id: `modeling`)
 
 A good model makes every downstream question easy; a bad one makes every dashboard wrong. Interviewers ask you to design one live, so learn to defend your choices.
 
 Focus: Choosing the grain, SCD Type 2
 
-- [Data modeling, star schema and slowly changing dimensions](https://www.youtube.com/watch?v=V1HRrdi4nOs) (video, 1:07:44)
-  - 0:00:00 Intro · skip at level 1+
-  - 0:00:32 OLAP vs OLTP vs ETL vs data warehouse · skip at level 2+
-  - 0:10:02 Data lake vs warehouse vs lakehouse · skip at level 2+
-  - 0:16:53 ETL vs ELT · skip at level 2+
-  - 0:22:51 Medallion architecture · skip at level 3+
-  - 0:28:53 Row-based formats: CSV, JSON · skip at level 2+
-  - 0:37:09 Column-based formats: Parquet · skip at level 3+
+- [Data modelling, star schema and slowly changing dimensions](https://www.youtube.com/watch?v=V1HRrdi4nOs) (video, 1:07:44) · Start at 40:51. You watched the first part in the fundamentals block
   - 0:40:51 Normalisation and denormalisation · skip at level 2+ in modeling
-  - 0:46:46 Data modeling · skip at level 2+ in modeling
+  - 0:46:46 Data modelling · skip at level 2+ in modeling
   - 0:49:54 Star and snowflake schema · skip at level 3+ in modeling
-  - 0:58:43 Dimensional modeling · skip at level 3+ in modeling
+  - 0:58:43 Dimensional modelling · skip at level 3+ in modeling
   - 1:01:27 Slowly changing dimensions · skip at level 3+ in modeling
   - 1:07:15 Outro · skip at level 1+
 - [Star vs snowflake schema, fact vs dimension tables](https://www.youtube.com/watch?v=hQvCOBv_-LE) (video, 0:06:59)
 - [SQL data warehouse from scratch: a full project](https://www.youtube.com/watch?v=9GVqKuTVANE) (video, 4:23:09) · External, by Data with Baraa. Build along: it is the best free warehouse project
   - 0:00:00 Intro · skip at level 1+
   - 0:02:50 What is a data warehouse · skip at level 2+
-  - 0:09:41 What is ETL · skip at level 2+
-  - 0:30:54 Analyzing requirements · skip at level 2+
+  - 0:09:41 What is ETL · skip at level 1+
+  - 0:30:54 Analysing requirements · skip at level 2+
   - 0:34:10 Design the data architecture · skip at level 2+
   - 0:56:56 Naming conventions · skip at level 2+
-  - 1:13:14 Bronze layer · skip at level 3+
-  - 1:50:31 Silver layer · skip at level 3+
-  - 3:28:09 Gold layer: data modeling · skip at level 3+
+  - 1:13:14 Bronze layer · skip at level 1+
+  - 1:50:31 Silver layer · skip at level 2+
+  - 3:28:09 Gold layer: data modelling · skip at level 3+
   - 3:39:04 Dimensions and the fact table · skip at level 3+
   - 4:13:58 Data catalog and data flow · skip at level 2+
 
@@ -267,17 +260,17 @@ Focus: Dockerfile, docker compose
 
 - [Docker tutorial for beginners](https://www.youtube.com/watch?v=_YEUMen_khg) (video, 2:18:38)
   - 0:00:00 Introduction · skip at level 1+
-  - 0:06:42 .venv vs container vs VM · skip at level 2+
+  - 0:06:42 .venv vs container vs VM · skip at level 1+
   - 0:12:54 Install Docker · skip at level 1+
-  - 0:14:42 Docker commands · skip at level 2+
+  - 0:14:42 Docker commands · skip at level 1+
   - 0:28:58 Docker architecture · skip at level 3+
-  - 0:34:11 Your first container · skip at level 2+
+  - 0:34:11 Your first container · skip at level 1+
   - 0:49:15 Docker layers · skip at level 3+
   - 0:57:01 Volumes · skip at level 3+
-  - 1:04:10 Multi-stage builds · skip at level 3+
-  - 1:18:28 Networking · skip at level 3+
+  - 1:04:10 Multi-stage builds · skip at level 2+
+  - 1:18:28 Networking · skip at level 2+
   - 1:40:20 Docker Compose · always watch
-  - 2:13:49 Dockerize an app · skip at level 3+
+  - 2:13:49 Dockerise an app · skip at level 3+
   - 2:18:00 The end · skip at level 1+
 
 Done when: Run your pipeline and Postgres together with one docker compose command.
@@ -317,12 +310,12 @@ Focus: Shuffles, Partitions, Reading the Spark plan
   - 1:16:03 Narrow vs wide transformations · skip at level 3+
   - 1:19:55 Partitions: repartition · skip at level 3+
   - 1:34:00 Partitions: coalesce · skip at level 3+
-  - 1:39:37 Managed vs external tables · skip at level 3+
-  - 1:43:26 Medallion architecture · skip at level 3+
-  - 1:49:18 Unity Catalog · skip at level 3+
-  - 1:59:21 ACID and time travel · skip at level 3+
+  - 1:39:37 Managed vs external tables · skip at level 2+
+  - 1:43:26 Medallion architecture · skip at level 2+
+  - 1:49:18 Unity Catalog · skip at level 2+
+  - 1:59:21 ACID and time travel · skip at level 2+
   - 2:09:05 AWS account and Delta Lake · skip at level 2+
-  - 2:11:39 Delta Lake and the Delta format · skip at level 3+
+  - 2:11:39 Delta Lake and the Delta format · skip at level 2+
   - 2:25:09 Project: architecture and catalog · skip at level 3+
   - 2:36:20 Project: dimension processing · skip at level 3+
   - 3:00:45 Project: fact processing · skip at level 3+
@@ -330,11 +323,11 @@ Focus: Shuffles, Partitions, Reading the Spark plan
   - 3:18:02 BI dashboard · skip at level 3+
   - 3:28:15 Orchestration · skip at level 3+ in pipelines
   - 3:33:27 Stakeholder review and next steps · skip at level 2+
-- [Databricks Free Edition](https://bit.ly/4nK0NTN) (tool) · Sign up free. No credit card
+- [Databricks Free Edition](https://www.databricks.com/learn/free-edition) (tool) · Sign up free. No credit card
 
 Done when: Load a large public dataset into Databricks Free Edition, run 5 transformations, and explain the Spark plan of the slowest one.
 
-### Delta Lake, medallion and Unity Catalog  (6 h, skill: spark, id: `lakehouse`)
+### Delta Lake, medallion and Unity Catalog  (7 h, skill: spark, id: `lakehouse`)
 
 The lakehouse is how most new platforms are built: cheap storage, warehouse reliability. Learn the layers, the table format and the governance that holds it together.
 
@@ -348,11 +341,11 @@ Focus: MERGE and incremental loads, Schema evolution, Permissions in Unity Catal
   - 0:09:47 Data model · skip at level 2+ in modeling
   - 0:16:42 Setup, catalog and data import · skip at level 2+
   - 0:27:36 AWS account and S3 · skip at level 2+ in cloud
-  - 0:34:34 Dimension processing · skip at level 3+
-  - 1:40:23 Fact processing: historical load · skip at level 3+
+  - 0:34:34 Dimension processing · skip at level 2+
+  - 1:40:23 Fact processing: historical load · skip at level 2+
   - 2:02:11 Fact processing: incremental load · skip at level 3+
   - 2:25:51 Orchestration · skip at level 3+ in pipelines
-  - 2:38:07 Denormalized table and Genie · skip at level 3+ in llm
+  - 2:38:07 Denormalised table and Genie · skip at level 3+ in llm
   - 2:43:24 Dashboarding · skip at level 3+
   - 2:54:46 Stakeholder review · skip at level 2+
 - [End-to-end project with Lakeflow Spark Declarative Pipelines](https://www.youtube.com/watch?v=bIIC44n2Dss) (video, 1:35:02) · Optional second project. Watch after the FMCG one
@@ -372,12 +365,12 @@ Done when: Build the FMCG project along with the video, then add one change of y
 
 ### One cloud, well: storage, ingestion, security, cost  (6 h, skill: cloud, id: `cloud`)
 
-Every data engineer job names a cloud. Azure leads in India, AWS in the US. Learn one well; the ideas carry over to the others.
+Every data engineer job names a cloud. Azure is a common choice in India, AWS in the US. Learn one well; the ideas carry over to the others.
 
 Focus: Storage and access, Cost
 
 - [Fundamentals of data engineering masterclass: cloud chapters](https://www.youtube.com/watch?v=hf2go3E2m8g) (video, 3:02:26) · External, by Darshil Parmar. Start at 1:52:01
-  - 0:00:00 Introduction · skip at level 3+
+  - 0:00:00 Introduction · skip, covered elsewhere
   - 1:52:01 Data lake · skip at level 3+
   - 2:01:41 Big data landscape · skip at level 2+
   - 2:03:16 Cloud computing · always watch
@@ -407,34 +400,34 @@ Build:
 
 ## Phase 4: Orchestrate, test and stream (Airflow, dbt, Kafka)
 
-### dbt: transform with SQL like an engineer  (6 h, skill: pipelines, id: `dbt`)
+### dbt: transform with SQL like an engineer  (8 h, skill: pipelines, id: `dbt`)
 
 dbt brings software engineering to SQL: version control, tests, documentation and lineage. It is how most analytics and data engineering teams build their models.
 
 Focus: Incremental models, Tests, Snapshots
 
-- [dbt for data analytics and engineering: full course with 2 projects](https://www.youtube.com/watch?v=1Bf049kXV2g) (video, 8:28:36) · External, by Luke Barousse. Use the chapters
+- [dbt for data analytics and engineering: full course with 2 projects](https://www.youtube.com/watch?v=1Bf049kXV2g) (video, 8:28:36) · External, by Luke Barousse. Follow the chapters marked Watch, that is all Mission 3 needs
   - 0:00:00 Course intro · skip at level 1+
   - 0:06:11 What is dbt · skip at level 1+
-  - 0:13:21 Data and project intro · skip at level 2+
+  - 0:13:21 Data and project intro · skip at level 1+
   - 0:22:12 Tool setup · skip at level 1+
   - 0:40:41 dbt setup · skip at level 1+
-  - 1:21:42 Models · skip at level 2+
-  - 1:38:31 Dependencies and Jinja · skip at level 2+
-  - 1:59:45 Properties · skip at level 2+
-  - 2:13:53 Docs and the DAG · skip at level 2+
+  - 1:21:42 Models · skip at level 1+
+  - 1:38:31 Dependencies and Jinja · skip at level 1+
+  - 1:59:45 Properties · skip at level 1+
+  - 2:13:53 Docs and the DAG · skip at level 1+
   - 2:34:06 Materializations · skip at level 2+
   - 2:46:21 Tests part 1 · skip at level 2+
-  - 2:59:44 Ship and automate · skip at level 3+
-  - 3:16:33 Showcase · skip at level 2+
-  - 3:30:38 To the cloud · skip at level 3+
+  - 2:59:44 Ship and automate · skip at level 2+
+  - 3:16:33 Showcase · skip, covered elsewhere
+  - 3:30:38 To the cloud · skip, covered elsewhere
   - 3:46:18 Local setup · skip at level 2+
-  - 4:05:59 Data modeling · skip at level 3+ in modeling
-  - 4:34:26 Jinja part 2 · skip at level 3+
-  - 5:02:36 Macros part 1 · skip at level 2+
-  - 5:25:38 Macros part 2 · skip at level 2+
-  - 5:43:14 The star schema · skip at level 3+ in modeling
-  - 6:05:54 Analyses · skip at level 2+
+  - 4:05:59 Data modelling · skip, covered elsewhere
+  - 4:34:26 Jinja part 2 · skip at level 2+
+  - 5:02:36 Macros part 1 · skip, covered elsewhere
+  - 5:25:38 Macros part 2 · skip, covered elsewhere
+  - 5:43:14 The star schema · skip, covered elsewhere
+  - 6:05:54 Analyses · skip, covered elsewhere
   - 6:18:32 Tests part 2 · skip at level 3+
   - 6:44:48 Tests part 3 · skip at level 3+
   - 7:01:02 Snapshots · skip at level 3+
@@ -452,7 +445,7 @@ A pipeline is only useful if it runs on time, in the right order, and tells you 
 Focus: Backfill, Retries and alerts
 
 - [What is Apache Airflow?](https://www.youtube.com/watch?v=P6gsMOoXFLU) (video, 0:08:41)
-- [Airflow tutorial for beginners: full course](https://www.youtube.com/watch?v=K9AnJ9_ZAXE) (video, 2:01:13) · External, by coder2j
+- [Airflow tutorial for beginners: full course](https://www.youtube.com/watch?v=K9AnJ9_ZAXE) (video, 2:01:13) · External, by coder2j. Recorded on Airflow 2, the same major version as the Mission 3 kit
   - 0:00:00 Airflow introduction · skip at level 1+
   - 0:03:06 Run Airflow in Python env · skip at level 2+
   - 0:10:44 Run Airflow in Docker · skip at level 1+
@@ -551,7 +544,7 @@ Focus: One definition per metric, Agents with read-only access
   - 1:46:50 Genie: ask questions in plain English · always watch
   - 1:49:54 Full project recap · skip at level 2+
 - [Databricks Genie: set up a space](https://docs.databricks.com/aws/en/genie/) (docs)
-- [Unity Catalog metric views](https://docs.databricks.com/aws/en/metric-views/) (docs)
+- [Unity Catalog metric views](https://docs.databricks.com/aws/en/uc-semantics/metric-views/) (docs)
 - [How to manage AI agents in production (a Databricks engineer explains)](https://www.youtube.com/watch?v=vpuOkeuCjhU) (video, 0:40:00)
   - 0:00:00 An AI agent deleted a production database · always watch
   - 0:03:42 How the game works · skip at level 2+
@@ -571,7 +564,7 @@ AI assistants answer from company documents through RAG. Someone has to parse, c
 Focus: Index sync, Access control
 
 - [RAG explained (Codebasics)](https://www.youtube.com/watch?v=dDkynerzV-Q) (video)
-- [Databricks Vector Search](https://docs.databricks.com/aws/en/vector-search/vector-search) (docs)
+- [Databricks AI Search (formerly Vector Search)](https://docs.databricks.com/aws/en/vector-search/vector-search) (docs)
 - [pgvector: vector search inside Postgres](https://github.com/pgvector/pgvector) (docs) · If you are not on Databricks
 
 Done when: Parse and chunk 10 PDFs, build a vector index, change one PDF, and prove the index updated.
@@ -629,7 +622,7 @@ Done when: A one-page resume with one quantified bullet per project, and a Linke
 
 ### SQL, Python and data system design interviews  (8 h, skill: none, id: `interview`)
 
-Data engineer interviews have a pattern: a live SQL round, a Python round, a data modeling or system design round, and the story of your projects.
+Data engineer interviews have a pattern: a live SQL round, a Python round, a data modelling or system design round, and the story of your projects.
 
 Focus: Live SQL, Data system design
 
@@ -650,7 +643,7 @@ Focus: One project link in every email, Follow up once, politely
 
 - [This week's data engineer jobs (from the job pulse)](https://github.com/codebasics/data-engineer-mission-map/blob/main/data/data-engineer-jobs.csv) (tool)
 - [How to write a cold email (Codebasics)](https://youtu.be/tD_sQSzq6uY) (video)
-- [The referral method (Codebasics)](https://bit.ly/3tezRFi) (video)
+- [The referral method (Codebasics)](https://bit.ly/3tezRFi) (article)
 - [Cold email templates for job seekers (Hunter)](https://hunter.io/templates/networking/job) (tool)
 - [How to ace a cold email, according to hiring experts (CNBC)](https://www.cnbc.com/2023/07/03/how-to-ace-a-cold-email-according-to-hiring-experts.html) (article)
 - [Data engineer jobs on LinkedIn](https://www.linkedin.com/jobs/search/?keywords=Data%20Engineer) (tool)
@@ -674,7 +667,6 @@ Done when: Answer 10 questions on Discord, run one study session for your group,
 
 ## Career guidance Shorts
 
-- [2027 Layoffs: Think Before You Take any Debt](https://www.youtube.com/shorts/mcS0smQHxww)
 - [Skills alone won't get you HIRED!](https://www.youtube.com/shorts/SJeFX5ypW2g)
 - [How can freshers break into Swiggy?](https://www.youtube.com/shorts/OVuOPNQk4MQ)
 - [Do hiring managers care about your degree?](https://www.youtube.com/shorts/QH30081LoOY)
@@ -685,9 +677,9 @@ Done when: Answer 10 questions on Discord, run one study session for your group,
 - [LeetCode Is Dead For AI Hiring. Here's What Replaced It.](https://www.youtube.com/shorts/FHj9smIRM58)
 - [What Top AI Companies Really Look For When Hiring](https://www.youtube.com/shorts/g1qaqnA8PSI)
 
-## Optional specializations
+## Optional specialisations
 
-- **Snowflake**: Your target companies run Snowflake as their warehouse. [What is Snowflake? Learn it in 30 minutes](https://www.youtube.com/watch?v=h78-o40MnRM), [Snowflake free trial and quickstarts](https://quickstarts.snowflake.com/)
+- **Snowflake**: Your target companies run Snowflake as their warehouse. [What is Snowflake? Learn it in 30 minutes](https://www.youtube.com/watch?v=h78-o40MnRM), [Snowflake free trial and quickstarts](https://www.snowflake.com/en/developers/guides/)
 - **Microsoft Fabric**: Microsoft shops, especially in India and Europe. [Fabric Data Engineer (DP-700) learning path](https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/)
 - **Real-time at scale (Flink)**: Fraud, ads, logistics: roles where seconds matter. [Apache Flink: first steps](https://nightlies.apache.org/flink/flink-docs-stable/docs/try-flink/local_installation/)
 - **Open table formats (Iceberg)**: Platform teams and multi-engine lakehouses. [Apache Iceberg: getting started](https://iceberg.apache.org/docs/latest/)
@@ -705,7 +697,7 @@ Done when: Answer 10 questions on Discord, run one study session for your group,
 - AWS data stack (Glue, Redshift, EMR) → cloud
 - GCP data stack (BigQuery, Dataflow) → cloud
 - Snowflake → platform2
-- Data modeling and warehousing → modeling
+- Data modelling and warehousing → modeling
 - ETL/ELT pipelines → pipelines
 - Lakehouse (Delta, Iceberg) → lakehouse
 - Airflow and orchestration → airflow
@@ -716,10 +708,10 @@ Done when: Answer 10 questions on Discord, run one study session for your group,
 - Git and CI/CD → quality
 - Docker and Kubernetes → docker
 - Linux and shell → gitlinux
-- Scala or Java → Optional specialization
-- NoSQL (MongoDB, Cassandra) → Optional specialization
-- Hadoop and Hive → Optional specialization
-- BI tools (Power BI, Tableau) → Optional specialization
+- Scala or Java → Optional specialisation
+- NoSQL (MongoDB, Cassandra) → Optional specialisation
+- Hadoop and Hive → Optional specialisation
+- BI tools (Power BI, Tableau) → Optional specialisation
 - AI, LLMs and GenAI → aipipe
 - Vector search and RAG → vector
 - Communication → linkedin

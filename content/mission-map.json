@@ -1,9 +1,9 @@
 {
  "map": "data-engineer",
  "title": "Your mission map to become a job-ready AI-enabled data engineer",
- "source": "Built from the Codebasics Data Engineering Roadmap 2026, the Live AI Data Engineering Bootcamp plan and the Codebasics weekly job pulse.",
+ "source": "Built from the Codebasics data engineering curriculum and the Live AI Data Engineering Bootcamp plan.",
  "links": {
-  "bootcamp": "https://codebasics.io/bootcamps/data-engineering-bootcamp-for-analysts",
+  "bootcamp": "https://codebasics.io/live-bootcamp/ai-data-engineering-bootcamp",
   "discord": "https://discord.gg/r42Kbuk"
  },
  "cohort": {
@@ -14,16 +14,16 @@
    "A capstone with an AI layer, reviewed by mentors",
    "Self-paced Data Engineering Bootcamp included"
   ],
-  "note": "Built for analysts, software engineers and support professionals who are comfortable with SQL. Cohort 4 starts Saturday 9 Jan 2027.",
+  "note": "Built for analysts, software engineers and support professionals who are comfortable with SQL. See the bootcamp page for the next start date.",
   "button": "Join the bootcamp",
-  "url": "https://codebasics.io/bootcamps/data-engineering-bootcamp-for-analysts"
+  "url": "https://codebasics.io/live-bootcamp/ai-data-engineering-bootcamp"
  },
  "steps": {
   "learn": {
    "line": "Only what the job needs.",
    "points": [
-    "Ordered by what 1,000 new data engineer job posts require, updated every week.",
-    "SQL, Python and modeling first. Spark and one cloud are core.",
+    "Ordered by what data engineer jobs ask for most.",
+    "SQL, Python and modelling first. Spark and one cloud are core.",
     "Free resources, with the exact video parts to watch or skip."
    ]
   },
@@ -67,7 +67,7 @@
   },
   {
    "id": 2,
-   "name": "Phase 2: Data modeling and your first pipeline",
+   "name": "Phase 2: Data modelling and your first pipeline",
    "short": "First pipeline",
    "mission": "M1"
   },
@@ -113,7 +113,7 @@
   "AWS data stack (Glue, Redshift, EMR)": "cloud",
   "GCP data stack (BigQuery, Dataflow)": "cloud",
   "Snowflake": "platform2",
-  "Data modeling and warehousing": "modeling",
+  "Data modelling and warehousing": "modeling",
   "ETL/ELT pipelines": "pipelines",
   "Lakehouse (Delta, Iceberg)": "lakehouse",
   "Airflow and orchestration": "airflow",
@@ -124,10 +124,10 @@
   "Git and CI/CD": "quality",
   "Docker and Kubernetes": "docker",
   "Linux and shell": "gitlinux",
-  "Scala or Java": "Optional specialization",
-  "NoSQL (MongoDB, Cassandra)": "Optional specialization",
-  "Hadoop and Hive": "Optional specialization",
-  "BI tools (Power BI, Tableau)": "Optional specialization",
+  "Scala or Java": "Optional specialisation",
+  "NoSQL (MongoDB, Cassandra)": "Optional specialisation",
+  "Hadoop and Hive": "Optional specialisation",
+  "BI tools (Power BI, Tableau)": "Optional specialisation",
   "AI, LLMs and GenAI": "aipipe",
   "Vector search and RAG": "vector",
   "Communication": "linkedin",
@@ -142,25 +142,25 @@
   "Networking": "network"
  },
  "audience": {
-  "intro": "The core is the same for everyone: SQL, Python, data modeling, Spark and one cloud. The difference is where you start and how much production depth is expected.",
+  "intro": "The core is the same for everyone: SQL, Python, data modelling, Spark and one cloud. The difference is where you start and how much production depth is expected.",
   "rows": [
    {
     "who": "Student or fresher (0 to 2 years)",
-    "deep": "SQL, Python, data modeling, one cloud, Spark on Databricks, one production pipeline. DSA only if you target big product companies.",
+    "deep": "SQL, Python, data modelling, one cloud, Spark on Databricks, one production pipeline. DSA only if you target big product companies.",
     "light": "Kafka and streaming at scale, Kubernetes. Fewer junior posts ask for them, though one small streaming demo still sets you apart."
    },
    {
     "who": "Software engineer",
-    "deep": "Data modeling, SQL for analytics, Spark and the lakehouse, data quality, the AI layer",
+    "deep": "Data modelling, SQL for analytics, Spark and the lakehouse, data quality, the AI layer",
     "light": "Python, Git, Linux and Docker: skim them. You know most of Phase 1."
    },
    {
     "who": "Data analyst or scientist",
     "deep": "Python for pipelines, Spark, orchestration, cloud, CI/CD and data quality",
-    "light": "SQL basics and data modeling ideas: skim them. Spend the time on window functions and engineering habits instead."
+    "light": "SQL basics and data modelling ideas: skim them. Spend the time on window functions and engineering habits instead."
    }
   ],
-  "tip": "Software engineers and data professionals skim Phase 1 automatically when they pick their role in Customize. Set your skill levels to skip even more."
+  "tip": "Software engineers and data professionals skim Phase 1 automatically when they pick their role in Customise. Set your skill levels to skip even more."
  },
  "specializations": [
   {
@@ -174,7 +174,7 @@
     },
     {
      "title": "Snowflake free trial and quickstarts",
-     "url": "https://quickstarts.snowflake.com/",
+     "url": "https://www.snowflake.com/en/developers/guides/",
      "type": "tool"
     }
    ]
@@ -266,7 +266,7 @@
     "hours": 0
    }
   ],
-  "goal": "About 75 pattern-based problems in total, solved and explained out loud. SQL problems count more than these.",
+  "goal": "Learn the pattern, not a problem count. SQL problems matter more than these.",
   "patterns": [
    "Arrays and strings",
    "Hash maps and sets",
@@ -295,7 +295,7 @@
  },
  "tutorial": {
   "title": "How to use this mission map",
-  "text": "A short video walkthrough: customize your map, use the free resources, run the missions and track your progress in Excel.",
+  "text": "A short video walkthrough: customise your map, use the free resources, run the missions and track your progress in Excel.",
   "video_id": null,
   "chapters": []
  },
@@ -304,10 +304,6 @@
   "text": "Short answers to the questions learners ask us most. New ones are added as we publish them.",
   "channel": "https://www.youtube.com/@codebasics/shorts",
   "items": [
-   {
-    "id": "mcS0smQHxww",
-    "title": "2027 Layoffs: Think Before You Take any Debt"
-   },
    {
     "id": "SJeFX5ypW2g",
     "title": "Skills alone won't get you HIRED!"
@@ -425,7 +421,7 @@
      "title": "Data engineering fit test (Codebasics)",
      "url": "https://codebasics.io/survey/find-your-match-de",
      "type": "tool",
-     "note": "5 minutes. Be honest with yourself"
+     "note": "5 minutes. Needs a free Codebasics login"
     },
     {
      "title": "Codebasics Discord",
@@ -456,7 +452,7 @@
     "Headline: 'Aspiring Data Engineer | SQL, Python, Spark, Databricks', not 'Student'",
     "About: 3 lines on what you build and what you want next",
     "Open to work turned on, with data engineer roles",
-    "Skills: the top 5 from the job pulse",
+    "Skills: put SQL, Python, Spark, data modelling and your cloud first",
     "Featured: your GitHub, and each project as you ship it",
     "Custom profile URL",
     "Follow 10 data engineers and companies you want to work for"
@@ -470,10 +466,10 @@
    ],
    "links": [
     {
-     "title": "LinkedIn and ATS resume checklists (Codebasics)",
+     "title": "Data engineering resume template (Codebasics)",
      "url": "https://codebasics.io/resources/data-engineering-resume-template",
      "type": "tool",
-     "note": "Data engineering resume template and checklists"
+     "note": "Use it for the same headline and skills on LinkedIn"
     },
     {
      "title": "How to build a professional network as a student or new grad",
@@ -705,7 +701,7 @@
      "url": "https://www.youtube.com/watch?v=UjhFbq4uU2Y",
      "type": "video",
      "length": "14:45:12",
-     "note": "External, by Luke Barousse. Long, so use the chapters: most people skip half of it",
+     "note": "External, by Luke Barousse. Long, so use the chapters. Git, terminal and modelling parts are marked Skip because other blocks teach them",
      "chapters": [
       {
        "at": "0:00:00",
@@ -722,7 +718,7 @@
       {
        "at": "0:12:15",
        "title": "Data and pipeline intro",
-       "skip_if": 2,
+       "skip_if": 0,
        "t": 735
       },
       {
@@ -758,13 +754,13 @@
       {
        "at": "1:38:10",
        "title": "Aggregate functions",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 5890
       },
       {
        "at": "1:55:01",
        "title": "Terminal intro",
-       "skip_if": 2,
+       "skip_if": 0,
        "skill": "git",
        "t": 6901
       },
@@ -777,13 +773,13 @@
       {
        "at": "3:06:24",
        "title": "VS Code intro",
-       "skip_if": 2,
+       "skip_if": 0,
        "t": 11184
       },
       {
        "at": "3:28:56",
-       "title": "Data modeling part 1",
-       "skip_if": 2,
+       "title": "Data modelling part 1",
+       "skip_if": 0,
        "skill": "modeling",
        "t": 12536
       },
@@ -796,32 +792,32 @@
       {
        "at": "4:11:34",
        "title": "Order of execution",
-       "skip_if": 3,
+       "skip_if": 1,
        "t": 15094
       },
       {
        "at": "4:30:51",
        "title": "Project 1",
-       "skip_if": 3,
+       "skip_if": 0,
        "t": 16251
       },
       {
        "at": "5:27:27",
        "title": "Git and GitHub part 1",
-       "skip_if": 2,
+       "skip_if": 0,
        "skill": "git",
        "t": 19647
       },
       {
        "at": "6:10:27",
        "title": "Data types",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 22227
       },
       {
        "at": "6:27:17",
        "title": "DDL and DML",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 23237
       },
       {
@@ -838,33 +834,33 @@
       },
       {
        "at": "8:44:55",
-       "title": "Data modeling part 2",
-       "skip_if": 3,
+       "title": "Data modelling part 2",
+       "skip_if": 0,
        "skill": "modeling",
        "t": 31495
       },
       {
        "at": "9:08:07",
        "title": "CASE expressions",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 32887
       },
       {
        "at": "9:28:54",
        "title": "Date functions",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 34134
       },
       {
        "at": "9:51:19",
        "title": "Set operators",
-       "skip_if": 3,
+       "skip_if": 1,
        "t": 35479
       },
       {
        "at": "10:08:04",
        "title": "Text and NULL functions",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 36484
       },
       {
@@ -882,14 +878,14 @@
       {
        "at": "11:50:17",
        "title": "Git and GitHub part 2",
-       "skip_if": 3,
+       "skip_if": 0,
        "skill": "git",
        "t": 42617
       },
       {
        "at": "12:32:36",
        "title": "Project 2: build a data warehouse",
-       "skip_if": 3,
+       "skip_if": 0,
        "skill": "modeling",
        "t": 45156
       }
@@ -998,7 +994,7 @@
       },
       {
        "at": "0:46:46",
-       "title": "Data modeling",
+       "title": "Data modelling",
        "skip_if": 2,
        "skill": "modeling",
        "t": 2806
@@ -1012,7 +1008,7 @@
       },
       {
        "at": "0:58:43",
-       "title": "Dimensional modeling",
+       "title": "Dimensional modelling",
        "skip_if": 3,
        "skill": "modeling",
        "t": 3523
@@ -1079,7 +1075,7 @@
     },
     {
      "title": "Linux Journey (free, interactive)",
-     "url": "https://linuxjourney.com/",
+     "url": "https://labex.io/linuxjourney",
      "type": "course"
     }
    ],
@@ -1288,9 +1284,9 @@
   {
    "id": "modeling",
    "phase": 2,
-   "hours": 6,
+   "hours": 8,
    "skill": "modeling",
-   "name": "Data modeling and warehousing",
+   "name": "Data modelling and warehousing",
    "why": "A good model makes every downstream question easy; a bad one makes every dashboard wrong. Interviewers ask you to design one live, so learn to defend your choices.",
    "topics": [
     "Facts and dimensions, grain",
@@ -1309,53 +1305,12 @@
    ],
    "links": [
     {
-     "title": "Data modeling, star schema and slowly changing dimensions",
+     "title": "Data modelling, star schema and slowly changing dimensions",
      "url": "https://www.youtube.com/watch?v=V1HRrdi4nOs",
      "type": "video",
      "length": "1:07:44",
+     "note": "Start at 40:51. You watched the first part in the fundamentals block",
      "chapters": [
-      {
-       "at": "0:00:00",
-       "title": "Intro",
-       "skip_if": 1,
-       "t": 0
-      },
-      {
-       "at": "0:00:32",
-       "title": "OLAP vs OLTP vs ETL vs data warehouse",
-       "skip_if": 2,
-       "t": 32
-      },
-      {
-       "at": "0:10:02",
-       "title": "Data lake vs warehouse vs lakehouse",
-       "skip_if": 2,
-       "t": 602
-      },
-      {
-       "at": "0:16:53",
-       "title": "ETL vs ELT",
-       "skip_if": 2,
-       "t": 1013
-      },
-      {
-       "at": "0:22:51",
-       "title": "Medallion architecture",
-       "skip_if": 3,
-       "t": 1371
-      },
-      {
-       "at": "0:28:53",
-       "title": "Row-based formats: CSV, JSON",
-       "skip_if": 2,
-       "t": 1733
-      },
-      {
-       "at": "0:37:09",
-       "title": "Column-based formats: Parquet",
-       "skip_if": 3,
-       "t": 2229
-      },
       {
        "at": "0:40:51",
        "title": "Normalisation and denormalisation",
@@ -1365,7 +1320,7 @@
       },
       {
        "at": "0:46:46",
-       "title": "Data modeling",
+       "title": "Data modelling",
        "skip_if": 2,
        "skill": "modeling",
        "t": 2806
@@ -1379,7 +1334,7 @@
       },
       {
        "at": "0:58:43",
-       "title": "Dimensional modeling",
+       "title": "Dimensional modelling",
        "skip_if": 3,
        "skill": "modeling",
        "t": 3523
@@ -1429,12 +1384,12 @@
       {
        "at": "0:09:41",
        "title": "What is ETL",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 581
       },
       {
        "at": "0:30:54",
-       "title": "Analyzing requirements",
+       "title": "Analysing requirements",
        "skip_if": 2,
        "t": 1854
       },
@@ -1453,18 +1408,18 @@
       {
        "at": "1:13:14",
        "title": "Bronze layer",
-       "skip_if": 3,
+       "skip_if": 1,
        "t": 4394
       },
       {
        "at": "1:50:31",
        "title": "Silver layer",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 6631
       },
       {
        "at": "3:28:09",
-       "title": "Gold layer: data modeling",
+       "title": "Gold layer: data modelling",
        "skip_if": 3,
        "t": 12489
       },
@@ -1619,7 +1574,6 @@
      "url": "https://www.youtube.com/watch?v=_YEUMen_khg",
      "type": "video",
      "length": "2:18:38",
-     "until": "2:13:49",
      "chapters": [
       {
        "at": "0:00:00",
@@ -1630,7 +1584,7 @@
       {
        "at": "0:06:42",
        "title": ".venv vs container vs VM",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 402
       },
       {
@@ -1642,7 +1596,7 @@
       {
        "at": "0:14:42",
        "title": "Docker commands",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 882
       },
       {
@@ -1654,7 +1608,7 @@
       {
        "at": "0:34:11",
        "title": "Your first container",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 2051
       },
       {
@@ -1672,13 +1626,13 @@
       {
        "at": "1:04:10",
        "title": "Multi-stage builds",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 3850
       },
       {
        "at": "1:18:28",
        "title": "Networking",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 4708
       },
       {
@@ -1688,7 +1642,7 @@
       },
       {
        "at": "2:13:49",
-       "title": "Dockerize an app",
+       "title": "Dockerise an app",
        "skip_if": 3,
        "t": 8029
       },
@@ -1699,8 +1653,7 @@
        "t": 8280
       }
      ],
-     "len_s": 8318,
-     "until_s": 8029
+     "len_s": 8318
     }
    ],
    "prompt": "Help me containerise a Python ETL job that writes to Postgres. One step at a time: explain why each Dockerfile and compose line exists, and check my files before I build.",
@@ -1825,25 +1778,25 @@
       {
        "at": "1:39:37",
        "title": "Managed vs external tables",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 5977
       },
       {
        "at": "1:43:26",
        "title": "Medallion architecture",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 6206
       },
       {
        "at": "1:49:18",
        "title": "Unity Catalog",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 6558
       },
       {
        "at": "1:59:21",
        "title": "ACID and time travel",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 7161
       },
       {
@@ -1855,7 +1808,7 @@
       {
        "at": "2:11:39",
        "title": "Delta Lake and the Delta format",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 7899
       },
       {
@@ -1907,7 +1860,7 @@
     },
     {
      "title": "Databricks Free Edition",
-     "url": "https://bit.ly/4nK0NTN",
+     "url": "https://www.databricks.com/learn/free-edition",
      "type": "tool",
      "note": "Sign up free. No credit card"
     }
@@ -1918,7 +1871,7 @@
   {
    "id": "lakehouse",
    "phase": 3,
-   "hours": 6,
+   "hours": 7,
    "skill": "spark",
    "name": "Delta Lake, medallion and Unity Catalog",
    "why": "The lakehouse is how most new platforms are built: cheap storage, warehouse reliability. Learn the layers, the table format and the governance that holds it together.",
@@ -1991,13 +1944,13 @@
       {
        "at": "0:34:34",
        "title": "Dimension processing",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 2074
       },
       {
        "at": "1:40:23",
        "title": "Fact processing: historical load",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 6023
       },
       {
@@ -2015,7 +1968,7 @@
       },
       {
        "at": "2:38:07",
-       "title": "Denormalized table and Genie",
+       "title": "Denormalised table and Genie",
        "skip_if": 3,
        "skill": "llm",
        "t": 9487
@@ -2121,7 +2074,7 @@
    "hours": 6,
    "skill": "cloud",
    "name": "One cloud, well: storage, ingestion, security, cost",
-   "why": "Every data engineer job names a cloud. Azure leads in India, AWS in the US. Learn one well; the ideas carry over to the others.",
+   "why": "Every data engineer job names a cloud. Azure is a common choice in India, AWS in the US. Learn one well; the ideas carry over to the others.",
    "topics": [
     "Object storage: S3 or Azure Data Lake Storage",
     "Ingestion: Azure Data Factory or AWS Glue",
@@ -2146,7 +2099,7 @@
       {
        "at": "0:00:00",
        "title": "Introduction",
-       "skip_if": 3,
+       "skip_if": 0,
        "t": 0
       },
       {
@@ -2224,7 +2177,7 @@
   {
    "id": "dbt",
    "phase": 4,
-   "hours": 6,
+   "hours": 8,
    "skill": "pipelines",
    "name": "dbt: transform with SQL like an engineer",
    "why": "dbt brings software engineering to SQL: version control, tests, documentation and lineage. It is how most analytics and data engineering teams build their models.",
@@ -2251,7 +2204,7 @@
      "url": "https://www.youtube.com/watch?v=1Bf049kXV2g",
      "type": "video",
      "length": "8:28:36",
-     "note": "External, by Luke Barousse. Use the chapters",
+     "note": "External, by Luke Barousse. Follow the chapters marked Watch, that is all Mission 3 needs",
      "chapters": [
       {
        "at": "0:00:00",
@@ -2268,7 +2221,7 @@
       {
        "at": "0:13:21",
        "title": "Data and project intro",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 801
       },
       {
@@ -2286,25 +2239,25 @@
       {
        "at": "1:21:42",
        "title": "Models",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 4902
       },
       {
        "at": "1:38:31",
        "title": "Dependencies and Jinja",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 5911
       },
       {
        "at": "1:59:45",
        "title": "Properties",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 7185
       },
       {
        "at": "2:13:53",
        "title": "Docs and the DAG",
-       "skip_if": 2,
+       "skip_if": 1,
        "t": 8033
       },
       {
@@ -2322,19 +2275,19 @@
       {
        "at": "2:59:44",
        "title": "Ship and automate",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 10784
       },
       {
        "at": "3:16:33",
        "title": "Showcase",
-       "skip_if": 2,
+       "skip_if": 0,
        "t": 11793
       },
       {
        "at": "3:30:38",
        "title": "To the cloud",
-       "skip_if": 3,
+       "skip_if": 0,
        "t": 12638
       },
       {
@@ -2345,40 +2298,40 @@
       },
       {
        "at": "4:05:59",
-       "title": "Data modeling",
-       "skip_if": 3,
+       "title": "Data modelling",
+       "skip_if": 0,
        "skill": "modeling",
        "t": 14759
       },
       {
        "at": "4:34:26",
        "title": "Jinja part 2",
-       "skip_if": 3,
+       "skip_if": 2,
        "t": 16466
       },
       {
        "at": "5:02:36",
        "title": "Macros part 1",
-       "skip_if": 2,
+       "skip_if": 0,
        "t": 18156
       },
       {
        "at": "5:25:38",
        "title": "Macros part 2",
-       "skip_if": 2,
+       "skip_if": 0,
        "t": 19538
       },
       {
        "at": "5:43:14",
        "title": "The star schema",
-       "skip_if": 3,
+       "skip_if": 0,
        "skill": "modeling",
        "t": 20594
       },
       {
        "at": "6:05:54",
        "title": "Analyses",
-       "skip_if": 2,
+       "skip_if": 0,
        "t": 21954
       },
       {
@@ -2464,7 +2417,7 @@
      "url": "https://www.youtube.com/watch?v=K9AnJ9_ZAXE",
      "type": "video",
      "length": "2:01:13",
-     "note": "External, by coder2j",
+     "note": "External, by coder2j. Recorded on Airflow 2, the same major version as the Mission 3 kit",
      "chapters": [
       {
        "at": "0:00:00",
@@ -2866,7 +2819,7 @@
     },
     {
      "title": "Unity Catalog metric views",
-     "url": "https://docs.databricks.com/aws/en/metric-views/",
+     "url": "https://docs.databricks.com/aws/en/uc-semantics/metric-views/",
      "type": "docs"
     },
     {
@@ -2953,7 +2906,7 @@
      "type": "video"
     },
     {
-     "title": "Databricks Vector Search",
+     "title": "Databricks AI Search (formerly Vector Search)",
      "url": "https://docs.databricks.com/aws/en/vector-search/vector-search",
      "type": "docs"
     },
@@ -3078,11 +3031,11 @@
    "hours": 8,
    "skill": null,
    "name": "SQL, Python and data system design interviews",
-   "why": "Data engineer interviews have a pattern: a live SQL round, a Python round, a data modeling or system design round, and the story of your projects.",
+   "why": "Data engineer interviews have a pattern: a live SQL round, a Python round, a data modelling or system design round, and the story of your projects.",
    "topics": [
     "Live SQL: window functions, CTEs, dedupe, gaps and islands",
     "Python: parse a file, call an API, transform a dict, explain complexity",
-    "Data modeling: design a schema for a business, live",
+    "Data modelling: design a schema for a business, live",
     "System design: batch vs streaming, the lakehouse, failure and backfill",
     "Behavioural: the STAR method",
     "Telling the story of each project: the problem, your choices, what broke, and the numbers"
@@ -3130,7 +3083,7 @@
      "type": "tool"
     }
    ],
-   "prompt": "Act as the hiring manager for this data engineer job description. Interview me for 20 minutes: one SQL problem, one data modeling question, one system design question about my projects. Then grade me and tell me the 3 things to fix.",
+   "prompt": "Act as the hiring manager for this data engineer job description. Interview me for 20 minutes: one SQL problem, one data modelling question, one system design question about my projects. Then grade me and tell me the 3 things to fix.",
    "task": "Solve 20 interview SQL problems out loud. Answer 3 questions per project and record yourself once. Run 2 mock system design interviews with an AI assistant or a study partner."
   },
   {
@@ -3141,7 +3094,7 @@
    "name": "Cold emails, cold messages, cold calls and referrals",
    "why": "Do not wait for replies to job ads. Reach the people who hire, with proof: short, personal, one project link, one polite follow-up. Then ask your network pool for referrals.",
    "topics": [
-    "Pick 30 companies from this week's job list and find the hiring manager",
+    "Pick 30 companies from this week's job posts and find the hiring manager",
     "Find their email: the company site, LinkedIn, or the company's email pattern",
     "Cold email in 4 lines: who you are, why this company, one project that proves it, a small ask",
     "A subject line that is specific, not 'Job application'",
@@ -3171,7 +3124,7 @@
     {
      "title": "The referral method (Codebasics)",
      "url": "https://bit.ly/3tezRFi",
-     "type": "video"
+     "type": "article"
     },
     {
      "title": "Cold email templates for job seekers (Hunter)",
@@ -3300,15 +3253,15 @@
      "what": "30 days of daily CSV exports of {txn}, with real mess: duplicates, late rows, bad dates"
     },
     {
-     "file": "api_mock/",
+     "file": "scripts/mock_api.py",
      "what": "A small local API that serves customers and products, 100 rows a page"
     },
     {
-     "file": "business_questions.md",
+     "file": "data/{slug}/business_questions.md",
      "what": "10 questions the warehouse must answer"
     },
     {
-     "file": "expected_answers.csv",
+     "file": "data/{slug}/expected_answers.csv",
      "what": "The right answers, to check yours against"
     }
    ],
@@ -3378,19 +3331,19 @@
    ],
    "datasets": [
     {
-     "file": "company_a/",
+     "file": "data/{slug}/company_a/",
      "what": "2 years of {txn} as CSV"
     },
     {
-     "file": "company_b/",
-     "what": "The same kind of data as JSON, with different names, codes and currencies"
+     "file": "data/{slug}/company_b/",
+     "what": "The same kind of data as JSON, with different names, codes and price units"
     },
     {
-     "file": "mapping.csv",
+     "file": "data/{slug}/mapping.csv",
      "what": "Product and region codes to match the two companies"
     },
     {
-     "file": "new_month/",
+     "file": "data/{slug}/new_month/",
      "what": "One more month of files, with one new column, for the incremental load"
     }
    ],
@@ -3411,7 +3364,7 @@
     "What changes when this has to handle 100 times the data, or data that arrives every second? Walk through partitioning, incremental processing, compute size and cost."
    ],
    "bullet": "Built a medallion lakehouse on Databricks that merged two companies' {txn} for {co}, with incremental MERGE loads, schema evolution, Unity Catalog access control and a 2x faster gold query.",
-   "insight": "Databricks and Spark are among the most asked-for tools in data engineer posts, and the FMCG merger build is the most watched Codebasics data engineering project for a reason."
+   "insight": "Databricks and Spark are among the most asked-for tools in data engineer posts. A merger is a real reason companies build one."
   },
   {
    "code": "M3",
@@ -3459,7 +3412,7 @@
    ],
    "datasets": [
     {
-     "file": "incoming/",
+     "file": "data/{slug}/incoming/",
      "what": "14 days of {txn} files, 3 of them broken on purpose"
     },
     {
@@ -3506,7 +3459,7 @@
    "scenario": "{co} sits on thousands of {ticket} and PDFs nobody can query. Leadership wants two things: dashboards on what customers complain about, and an internal assistant that answers from the {docs}. Both fail if the data under them is wrong. Build the data layer for both, and prove it is right.",
    "youBuild": "An AI enrichment pipeline, a governed semantic layer with Genie, and a vector index kept in sync with its source",
    "stack": [
-    "Databricks (AI Functions, Vector Search, Genie, Unity Catalog)",
+    "Databricks (AI Functions, AI Search, Genie, Unity Catalog)",
     "PySpark",
     "SQL",
     "Python"
@@ -3535,19 +3488,19 @@
    ],
    "datasets": [
     {
-     "file": "tickets/",
+     "file": "data/{slug}/tickets/",
      "what": "5,000 {ticket} as JSON, with free text"
     },
     {
-     "file": "docs/{slug}/",
+     "file": "data/{slug}/docs/",
      "what": "40 PDFs of {docs}"
     },
     {
-     "file": "labels_sample.csv",
+     "file": "data/{slug}/labels_sample.csv",
      "what": "200 tickets labelled by a human, to check the AI against"
     },
     {
-     "file": "questions.csv",
+     "file": "data/{slug}/questions.csv",
      "what": "30 business questions for Genie, with the expected answers"
     }
    ],
@@ -3571,6 +3524,6 @@
    "insight": "Data engineers are now hired to build the data behind AI. This project shows you can, and that you check what the AI produces."
   }
  ],
- "version": "2026.12.23.1233",
- "updated": "23 Dec 2026"
+ "version": "2026.12.24.0847",
+ "updated": "24 Dec 2026"
 }

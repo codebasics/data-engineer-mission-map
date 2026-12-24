@@ -11,6 +11,30 @@ OK, DONE, Q = "Needs team OK", "Done", "Question"
 I = lambda area, what, why, source, where, status=OK: dict(area=area, what=what, why=why, source=source, where=where, status=status)
 
 CHANGES = [
+  {"date": "23 Dec 2026", "title": "Review before publishing", "items": [
+    I("Cohort box", "Removed 'Cohort 4 starts Saturday 9 Jan 2027'. The box now points to the bootcamp page for the next start date.",
+      "The live bootcamp page says Cohort 1, and dates go stale inside a downloaded file.", "Bootcamp page, checked 23 Dec 2026", "cohort", DONE),
+    I("GitHub links", "Mission kits, AI skills, Sync, job pulse and job list now point to github.com/codebasics/data-engineer-mission-map.",
+      "The repo is public in the codebasics organisation.", "Hem", "All GitHub links", DONE),
+    I("Bootcamp link", "The Join the bootcamp button and the footer link now go to codebasics.io/live-bootcamp/ai-data-engineering-bootcamp.",
+      "They used the old Data Engineering Bootcamp for Analysts address.", "Kiran", "cohort, links", DONE),
+    I("Claims", "'The first mission map that updates automatically every week' is now 'A mission map that stays up to date'. Lines that quoted 1,000 job posts are reworded, and the link to the job list stays hidden until the first job pulse has run.",
+      "No job pulse has run yet, so the page had no data behind those lines. The new wording matches the AI map.", "Page review", "Hero, Learn step, outreach block", DONE),
+    I("Checklists", "Each learning block now shows its topics ('What to cover'). The LinkedIn block shows them as 'Your checklist'.",
+      "The task said 'tick every item on the checklist', but the checklist never appeared on the page.", "Page review", "All blocks", DONE),
+    I("Video chapters", "Chapters after a 'Stop at' point are hidden. New skip_if: 0 marks a chapter that another block already covers. Repeated chapters are removed from the data modelling block. Skip levels are adjusted so every block's videos fit inside its hours.",
+      "SQL asked for 14.8 hours of video in a 12-hour block, dbt 8.5 hours in 6, and the cloud video told learners to watch a 1 h 52 min section it also said to skip.", "Chapter times added up against block hours", "All long videos"),
+    I("Hours", "dbt 6 to 8, data modelling 6 to 8, lakehouse 6 to 7.", "The videos plus the task did not fit.", "Same check", "Phases 2, 3 and 4"),
+    I("DSA", "2 to 3 problems for a 1-hour week, 5 to 6 for a 2-hour week.", "5 to 6 problems do not fit in one hour.", "Page review", "Weekly DSA", DONE),
+    I("Links", "Databricks Free Edition, Linux Journey, Snowflake guides and metric views now point to the current pages. Vector Search is now called AI Search. The referral method link is a LinkedIn post, not a video. The fit test needs a free login, and the page says so.",
+      "Old addresses redirect, and the bit.ly link for Databricks lands on a malformed sign-up address.", "Link check, 23 Dec 2026", "Resources", DONE),
+    I("Tracker", "Connecting a blank tracker no longer resets the start date to the day the file was made. This page no longer shares its saved file link with other Mission Maps.",
+      "A learner starting in March would have been shown as months behind.", "Tracker test", "Tracker", DONE),
+    I("Mission kits", "M1 and M3 read .env, so the chosen industry works outside Docker. M2 uses MERGE WITH SCHEMA EVOLUTION and duplicate exports keep the same customer. M3 now runs day 14, and sla.md has the real table name. M4 uses the AI Search client.",
+      "Found by running the kits end to end.", "Kit tests, 23 Dec 2026", "missions/", DONE),
+    I("Spelling and tidy-up", "British spelling on the page (Customise, modelling). The layoffs Short is removed. Code left over from the AI map is removed.",
+      "House style, and no fear-based motivation.", "Codebasics house style", "Whole map"),
+  ]},
   {"date": "17 Dec 2026", "title": "A new mission map for AI-enabled data engineers, built the same way as the AI engineer map", "items": [
     I("Format", "The week-by-week roadmap becomes a Mission Map: an offline page with Customize, 4 missions with starter kits, a weekly job pulse, an Excel tracker and Sync with GitHub. Same design and code as the AI Engineer Mission Map.",
       "Hem: do a mission map for the AI-enabled data engineer, similar to the AI engineer one.", "Hem", "Whole map", DONE),
@@ -27,13 +51,13 @@ CHANGES = [
     I("Cloud", "Batch ETL on cloud (weeks 9 to 10) becomes 'One cloud, well': storage, Data Factory or Glue, IAM, secrets, cost, and what Fabric is. Placed with Spark in Phase 3.",
       "Mission 2 lands files from S3 or ADLS. Azure first for India, AWS for the US.", "Roadmap weeks 9 to 10; job pulse", "Phase 3"),
     I("Snowflake", "Snowflake moves from core (weeks 16 to 17) to the optional Advanced phase as 'A second platform: Snowflake or Fabric'.",
-      "Databricks is the main platform in our bootcamp and videos. One platform deep beats two shallow ones for freshers. Experienced learners still get it.", "Bootcamp Cohort 4 plan", "Advanced phase"),
+      "Databricks is the main platform in our bootcamp and videos. One platform deep beats two shallow ones for freshers. Experienced learners still get it.", "Bootcamp plan", "Advanced phase"),
     I("Streaming", "Kafka stays core but moves into Phase 4 with Spark Structured Streaming. Flink moves to Go deeper.",
       "Streaming appears in many posts, but freshers rarely build Flink. Mission 3's stretch is a streaming leg.", "Roadmap weeks 18 to 19", "Phase 4, Go deeper"),
     I("Data quality", "Data quality and reliability (weeks 22 to 23) and CI/CD (weeks 24 to 26) merge into one block in Phase 4, before the production mission.",
       "Mission 3 needs them together: contracts, tests, CI on every pull request, runbooks.", "Roadmap weeks 22 to 26", "Phase 4"),
     I("AI layer (new)", "A new Phase 5: AI inside pipelines (ai_query, ai_classify, ai_extract, checking AI output), semantic layer and governance (metric views, Genie, agents and MCP with read-only access), and embeddings, vector search and RAG pipelines.",
-      "This is what makes the map 'AI-enabled'. It mirrors sessions S08, S13 and S18 of the Live AI Data Engineering Bootcamp Cohort 4 plan.", "Session_Plan_AI_DE.xlsx (8 Dec)", "Phase 5"),
+      "This is what makes the map 'AI-enabled'. It mirrors sessions S08, S13 and S18 of the Live AI Data Engineering Bootcamp plan.", "Session_Plan_AI_DE.xlsx (8 Dec)", "Phase 5"),
     I("AI coding tools (new)", "A block on Claude Code and Cursor in Phase 1: plan first, review every diff, never ship code you cannot explain.",
       "Harun's workflow video shows this is now daily work for data engineers.", "AI Era Data Engineer video (30 Nov)", "Phase 1"),
     I("Missions", "OpsPulse (the roadmap's running project) becomes 4 missions with kits: Batch Pipeline (API and files into a Postgres star schema with SCD Type 2), Lakehouse (two merged companies on Databricks), Production Pipeline (dbt, Airflow, contracts, CI, backfills), AI-Ready Data (AI enrichment checked against people, Genie, synced vector index).",
@@ -50,7 +74,7 @@ CHANGES = [
 ]
 
 QUESTIONS = [
-  "Waitlist link for Cohort 4: the cohort box links to the live bootcamp page for now. Do we have a waitlist URL?",
+  "Mission 3 and its video use Airflow 2. Airflow 3 is the current version. Do we move the kit to Airflow 3 now or later?",
   "Is Snowflake optional OK, or should it stay core next to Databricks?",
   "Is the Phase 5 AI layer the right depth for freshers, or should part of it be Advanced?",
   "Who owns this map's content on GitHub: Harun, Kirandeep or the content team?",
@@ -102,7 +126,7 @@ def build(out):
             h.append(f"<div class='it'><div class='ar'>{e(i['area'])}</div><div><div class='wh'>{e(i['what'])}</div><div class='mt'>{meta}</div><span class='st {cls.get(i['status'],'s-q')}'>{e(i['status'])}</span></div></div>")
         h.append("</section>")
     h.append("<p class='ft'>Source of this page: docs/changes.py in the GitHub repo. Content edits go in content/mission-map.yaml on GitHub (codebasics/data-engineer-mission-map).</p></div></body></html>")
-    open(out, "w").write("".join(h))
+    open(out, "w", encoding="utf-8").write("".join(h))
     print(f"{n} changes, {need} need OK, {q} questions ->", out)
 
 if __name__ == "__main__":
