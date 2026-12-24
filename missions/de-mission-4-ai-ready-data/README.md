@@ -3,7 +3,7 @@
 **The data behind the company's AI.** Your company sits on thousands of tickets and PDFs nobody can query. Leadership wants dashboards on what customers complain about, and an internal assistant that answers from the policy documents. Both fail if the data under them is wrong. Build that data, and prove it is right.
 
 > Learn first: the **Phase 5** topics in your Mission Map (AI inside pipelines, semantic layer and governance, vector search).
-> Build time: about 30 hours. Runs on **Databricks Free Edition** (AI Functions, Vector Search, Genie): https://bit.ly/4nK0NTN
+> Build time: about 30 hours. Runs on **Databricks Free Edition** (AI Functions, AI Search, Genie): https://www.databricks.com/learn/free-edition
 > Not on Databricks? Use an LLM API with structured output, Postgres with pgvector, and a semantic model in dbt. Same checklist.
 
 ## The brief
@@ -38,7 +38,7 @@ python scripts/make_data.py --domain retail      # or finance, health, food, mfg
 1. Lakebase project: AI-written reasons and Genie (Codebasics): https://www.youtube.com/watch?v=2BkUARkg85Q
 2. A senior data engineer's AI workflow (Codebasics): https://www.youtube.com/watch?v=4xUdRSf5Vs0
 3. Databricks AI Functions: https://docs.databricks.com/aws/en/large-language-models/ai-functions
-4. Databricks Vector Search: https://docs.databricks.com/aws/en/vector-search/vector-search
+4. Databricks AI Search (formerly Vector Search): https://docs.databricks.com/aws/en/vector-search/vector-search
 5. How to manage AI agents in production (Codebasics): https://www.youtube.com/watch?v=vpuOkeuCjhU
 
 ## Ship, show, prove
