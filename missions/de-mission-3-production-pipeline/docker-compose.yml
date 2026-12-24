@@ -11,7 +11,7 @@ services:
       DOMAIN: ${DOMAIN:-retail}
       DB_URL: postgresql+psycopg2://de:de@db:5432/warehouse
       DB_HOST: db
-      _PIP_ADDITIONAL_REQUIREMENTS: dbt-postgres pandas pyyaml psycopg2-binary
+      _PIP_ADDITIONAL_REQUIREMENTS: dbt-postgres pandas pyyaml psycopg2-binary python-dotenv
       AIRFLOW__CORE__LOAD_EXAMPLES: "false"
     volumes: ["./dags:/opt/airflow/dags", ".:/opt/project"]
     ports: ["8080:8080"]
