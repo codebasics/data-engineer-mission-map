@@ -3,7 +3,7 @@
 **Medallion lakehouse on Databricks.** Your company has just bought a smaller rival. Two companies, two systems, two formats for the same transactions. Leadership wants one view by the end of the quarter.
 
 > Learn first: the **Phase 3** topics in your Mission Map (Spark and Databricks, Delta Lake and medallion, one cloud).
-> Build time: about 30 hours. Runs on **Databricks Free Edition**: https://bit.ly/4nK0NTN
+> Build time: about 30 hours. Runs on **Databricks Free Edition**: https://www.databricks.com/learn/free-edition
 
 ## The brief
 

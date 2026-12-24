@@ -11,11 +11,11 @@
 # COMMAND ----------
 
 CATALOG = "mission2"
-spark.conf.set("spark.databricks.delta.schema.autoMerge.enabled", "true")
 
 # TODO: read new_month, conform with the same logic as 02_silver (move it into a function you can reuse)
-# TODO: MERGE INTO mission2.silver.orders t USING updates s ON t.order_id = s.order_id
+# TODO: MERGE WITH SCHEMA EVOLUTION INTO mission2.silver.orders t USING updates s ON t.order_id = s.order_id
 #       WHEN MATCHED THEN UPDATE SET * WHEN NOT MATCHED THEN INSERT *
+#       (WITH SCHEMA EVOLUTION adds coupon_code for you. It works on the serverless compute in Free Edition.)
 
 # COMMAND ----------
 

@@ -46,10 +46,11 @@ def make(domain):
                 it = r.choice(items); q = r.choices([1, 2, 3, 4], [60, 25, 10, 5])[0]; p = round(it["price"] * r.uniform(.85, 1.05), 2)
                 st = r.choices(list(stat_b), [86, 8, 6])[0]; city = r.choice(CITIES); na += 1
                 oid = f"A{d:%y%m%d}{na:05d}"
-                wa.writerow([oid, f"{d} {r.randint(7,22):02d}:{r.randint(0,59):02d}:00", f"A{r.randint(1, 4000):05d}", city, it["item_id"], q, p, round(q * p, 2), st])
+                when, cust = f"{d} {r.randint(7,22):02d}:{r.randint(0,59):02d}:00", f"A{r.randint(1, 4000):05d}"
+                wa.writerow([oid, when, cust, city, it["item_id"], q, p, round(q * p, 2), st])
                 if st == "completed": tot[("A", d.year)] = round(tot.get(("A", d.year), 0) + q * p, 2)
             if r.random() < 0.03:  # the export job sometimes writes the same order twice
-                wa.writerow([oid, f"{d} 23:59:00", f"A{r.randint(1, 4000):05d}", city, it["item_id"], q, p, round(q * p, 2), st])
+                wa.writerow([oid, f"{d} 23:59:00", cust, city, it["item_id"], q, p, round(q * p, 2), st])
             for _ in range(r.randint(40, 80)):
                 it = r.choice(items); q = r.choices([1, 2, 3, 4], [60, 25, 10, 5])[0]; p = round(it["price"] * r.uniform(.8, 1.1), 2)
                 st = r.choices(list(stat_b), [84, 9, 7])[0]; city = r.choice(CITIES); nb += 1

@@ -1,6 +1,8 @@
 """These pass once you have run scripts/make_data.py. They check the input, not your code."""
 import glob, os
 import pandas as pd
+from dotenv import load_dotenv
+load_dotenv()
 DOMAIN = os.getenv("DOMAIN", "retail")
 
 def test_thirty_daily_files():
