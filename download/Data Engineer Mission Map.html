@@ -319,7 +319,13 @@ footer{margin-top:96px}
 .tut .tv img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
 .tut .tv .pl{position:relative;width:54px;height:54px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 4px 14px rgba(37,99,235,.25)}
 .tut h3{margin:0 0 4px;font-size:22px}.tut p{margin:0;color:var(--muted)}
-.tut .soon{display:inline-block;margin-top:10px;font:800 11px var(--b);letter-spacing:.08em;text-transform:uppercase;color:#B45309;background:#FFF4E5;border-radius:6px;padding:3px 8px}
+.tut.novid{grid-template-columns:1fr}
+.tut ol.stp{columns:1;display:grid;gap:12px;margin-top:16px}
+.tut.novid ol.stp{grid-template-columns:repeat(5,1fr);gap:18px}
+.tut ol.stp li{margin:0;display:flex;gap:10px;color:var(--muted);line-height:1.5}
+.tut.novid ol.stp li{flex-direction:column}
+.tut ol.stp i{flex:none;width:28px;height:28px;border-radius:50%;background:#EAF1FF;color:var(--blue);display:grid;place-items:center;font:800 13px var(--b)}
+.tut ol.stp b{display:block;color:var(--ink);margin-bottom:2px}
 .tut ol{margin:12px 0 0;padding:0;list-style:none;columns:2;column-gap:24px}
 .tut ol li{margin:0 0 6px;break-inside:avoid;font-size:14px}
 .tut ol a{font:700 12px var(--b);color:var(--blue);margin-right:8px;text-decoration:none;background:#EEF4FF;border-radius:6px;padding:2px 6px}
@@ -389,6 +395,7 @@ footer{margin-top:96px}
   .seg button{padding:7px 2px;font-size:11.5px}
   .tut{grid-template-columns:1fr;padding:18px}
   .tut ol{columns:1}
+  .tut.novid ol.stp{grid-template-columns:1fr;gap:14px}.tut.novid ol.stp li{flex-direction:row}
   .tvt{grid-template-columns:1fr 1fr}
 }
 </style>
@@ -443,7 +450,7 @@ footer{margin-top:96px}
   </section>
 
   <section class="sect">
-    <div class="sh"><div><h2>Stuck? Get help</h2><p>Use these AI skills, or watch the tutorial.</p></div></div>
+    <div class="sh"><div><h2>Stuck? Get help</h2><p>A quick guide, free AI skills and the community.</p></div></div>
     <div class="card tut" id="tut"></div>
     <div class="help">
       <a class="card" data-skills="mission-map-tutor" href="#"><span class="ti"><span data-i="wand-sparkles"></span></span><div><b>AI tutor for this map</b><span>A free Claude skill that teaches each block and checks your work.</span></div></a>
@@ -4396,9 +4403,10 @@ function renderDeeper(){const el=$('#deeper');let h='';
 function renderTut(){const T=TUT||{},el=$('#tut');if(!el)return;
   const id=T.video_id,u=id?`https://www.youtube.com/watch?v=${id}`:'',chs=T.chapters||[];
   const toS=x=>String(x).split(':').reduce((a,b)=>a*60+(+b),0);
-  el.innerHTML=`${id?`<a class="tv" href="${u}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" onerror="this.remove()"><span class="pl">${ic('play')}</span></a>`:`<div class="tv"><span class="pl">${ic('play')}</span></div>`}
-  <div><h3>${esc(T.title||'How to use this mission map')}</h3><p>${esc(T.text||'A short video walkthrough: customise your map, use the free resources, run the missions and track your progress.')}</p>
-  ${id?(chs.length?`<ol>${chs.map(c=>`<li><a href="${u}&t=${toS(c.at)}s" target="_blank" rel="noopener">${esc(c.at)}</a>${esc(c.title)}</li>`).join('')}</ol>`:''):`<span class="soon">Video coming soon</span>`}</div>`}
+  const steps=(T.steps||[]).filter(x=>x&&x.title);
+  const list=id&&chs.length?`<ol>${chs.map(c=>`<li><a href="${u}&t=${toS(c.at)}s" target="_blank" rel="noopener">${esc(c.at)}</a>${esc(c.title)}</li>`).join('')}</ol>`:steps.length?`<ol class="stp">${steps.map((x,i)=>`<li><i>${i+1}</i><span><b>${esc(x.title)}</b>${esc(x.text||'')}</span></li>`).join('')}</ol>`:'';
+  el.classList.toggle('novid',!id);
+  el.innerHTML=`${id?`<a class="tv" href="${u}" target="_blank" rel="noopener" aria-label="Watch: ${esc(T.title||'How to use this mission map')}"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" onerror="this.remove()"><span class="pl">${ic('play')}</span></a>`:''}<div><h3>${esc(T.title||'How to use this mission map')}</h3><p>${esc(T.text||'')}</p>${list}</div>`}
 function renderShorts(){const el=$('#shorts'),S2=SHORTS,it=(S2&&S2.items||[]).filter(x=>/^[\w-]{11}$/.test(x.id));
   if(!it.length){el.classList.add('hide');return}el.classList.remove('hide');
   el.innerHTML=`<div class="sh"><div><h2>${esc(S2.title||'Career guidance in 60 seconds')}</h2><p>${esc(S2.text||'')}</p></div><span class="sp"></span>${S2.channel?`<a class="btn sm" href="${esc(S2.channel)}" target="_blank" rel="noopener">${ic('circle-play')}All Shorts</a>`:''}</div>
