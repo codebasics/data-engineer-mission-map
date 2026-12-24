@@ -27,7 +27,7 @@ If something is wrong (a missing link, a bad timestamp, broken indentation), the
 | Show a block as an Approach task (LinkedIn, networking) | add `step: approach` to the block |
 | Give a block only to some learners | `for_stages`: any of student, fresher, tech, data, nontech, break. Everyone else sees it in Go deeper |
 | Change the weekly DSA track | `dsa_track`: the Customize question, `options` (hours per week for each target), `patterns` (one per week), links and prompt |
-| Add the tutorial video when it is live | `tutorial`: set `video_id` (11 characters after watch?v=) and add `chapters` with `at` (like 2:15) and `title` |
+| Add the tutorial video when it is live | `tutorial`: set `video_id` (11 characters after watch?v=) and commit. The video then appears beside the steps, also for learners who already have the page. `chapters` are optional and replace the steps |
 | Link a job skill to where it is taught | `skill_map`: job skill name → block `id`, mission (`M1` to `M4`), or plain text |
 
 ## Keep in sync with the courses

@@ -22,8 +22,9 @@
 #   - for_stages on a block: only these learners get it in their plan (student, fresher, tech, data, nontech, break).
 #       Everyone else sees it under Go deeper.
 #   - dsa_track: the weekly DSA practice added by Customize, by target company. hours is hours per week.
-#   - tutorial: the "How to use this mission map" video. Set video_id (the 11 characters after watch?v=)
-#       and add chapters like {at: "2:15", title: "Customize your map"}. Empty video_id shows "Video coming soon".
+#   - tutorial: the "How to use this mission map" box. It shows the steps below. When a video is ready, set video_id
+#       (the 11 characters after watch?v=) and the video appears beside the steps. Chapters like
+#       {at: "2:15", title: "Customise your map"} are optional and replace the steps.
 #   - shorts: career guidance Shorts. Add or remove items by their YouTube id (the part after /shorts/).
 #   - If something is wrong, the check fails, you get an email, and learners keep the last good version.
 # ============================================================================
@@ -236,7 +237,18 @@ dsa_track:
     Grade my approach like an interviewer.
 tutorial:
   title: How to use this mission map
-  text: 'A short video walkthrough: customise your map, use the free resources, run the missions and track your progress in Excel.'
+  text: Five steps, and you are ready to start.
+  steps:
+    - title: Make it yours
+      text: Tap Customise. Pick your role, what you already know and your hours per week.
+    - title: Follow this week
+      text: Open Resources under each task. Videos show which parts to watch and which to skip.
+    - title: Build the missions
+      text: Open the Mission kit and follow its README. Starter code and data are included.
+    - title: Tick as you go
+      text: Connect the Excel tracker in Chrome or Edge, and every tick saves into it.
+    - title: Stay up to date
+      text: Tap Sync with GitHub now and then to get the latest map.
   video_id: null
   chapters: []
 shorts:
