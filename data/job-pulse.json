@@ -1,0 +1,1336 @@
+{
+  "updated": "25 Dec 2026",
+  "date": "2026-12-25",
+  "method": "required",
+  "methodNote": "A skill counts only when the job requires it. Nice-to-haves (preferred, good to have, bonus) are not counted.",
+  "keywords": [
+    "Data Engineer",
+    "Azure Data Engineer",
+    "AWS Data Engineer",
+    "Big Data Engineer",
+    "Databricks Data Engineer"
+  ],
+  "jobs": 1000,
+  "described": 990,
+  "scraped": 2590,
+  "postedFrom": "2026-11-12",
+  "postedTo": "2026-12-25",
+  "bySource": {
+    "LinkedIn India": 240,
+    "LinkedIn United States": 450,
+    "LinkedIn United Kingdom": 320,
+    "LinkedIn Germany": 200,
+    "LinkedIn Canada": 220,
+    "LinkedIn Singapore": 110,
+    "LinkedIn UAE": 160,
+    "LinkedIn Australia": 130,
+    "Naukri India": 240,
+    "Indeed India": 120,
+    "Indeed United States": 220,
+    "Glassdoor United States": 180
+  },
+  "leftOut": {
+    "not a data engineer title": 573,
+    "duplicate link": 561,
+    "duplicate title and company": 399,
+    "too old": 2
+  },
+  "regions": {
+    "Rest of world": 431,
+    "US": 356,
+    "India": 213
+  },
+  "countries": {
+    "United States": 356,
+    "India": 213,
+    "United Kingdom": 147,
+    "Germany": 79,
+    "Canada": 72,
+    "Singapore": 51,
+    "Australia": 51,
+    "UAE": 31
+  },
+  "source": "LinkedIn, Naukri, Indeed and Glassdoor",
+  "tech": [
+    [
+      "ETL/ELT pipelines",
+      87
+    ],
+    [
+      "Cloud (AWS, Azure, GCP)",
+      79
+    ],
+    [
+      "SQL",
+      76
+    ],
+    [
+      "Python",
+      70
+    ],
+    [
+      "Spark and PySpark",
+      70
+    ],
+    [
+      "Governance, security, privacy",
+      69
+    ],
+    [
+      "Data modelling and warehousing",
+      62
+    ],
+    [
+      "Data quality and observability",
+      61
+    ],
+    [
+      "Git and CI/CD",
+      60
+    ],
+    [
+      "Databricks",
+      52
+    ],
+    [
+      "Lakehouse (Delta, Iceberg)",
+      45
+    ],
+    [
+      "Airflow and orchestration",
+      44
+    ],
+    [
+      "Kafka and streaming",
+      37
+    ],
+    [
+      "Azure data stack (ADF, Synapse, Fabric)",
+      34
+    ],
+    [
+      "AI, LLMs and GenAI",
+      34
+    ],
+    [
+      "AWS data stack (Glue, Redshift, EMR)",
+      28
+    ],
+    [
+      "Snowflake",
+      21
+    ],
+    [
+      "Scala or Java",
+      18
+    ],
+    [
+      "dbt",
+      17
+    ],
+    [
+      "BI tools (Power BI, Tableau)",
+      17
+    ],
+    [
+      "Docker and Kubernetes",
+      13
+    ],
+    [
+      "Hadoop and Hive",
+      10
+    ],
+    [
+      "NoSQL (MongoDB, Cassandra)",
+      9
+    ],
+    [
+      "GCP data stack (BigQuery, Dataflow)",
+      7
+    ],
+    [
+      "Vector search and RAG",
+      7
+    ],
+    [
+      "Linux and shell",
+      5
+    ]
+  ],
+  "core": [
+    [
+      "Collaboration",
+      64
+    ],
+    [
+      "Stakeholder management",
+      49
+    ],
+    [
+      "Ownership",
+      36
+    ],
+    [
+      "Mentoring and leadership",
+      36
+    ],
+    [
+      "Documentation and presenting",
+      30
+    ],
+    [
+      "Problem solving",
+      27
+    ],
+    [
+      "Communication",
+      23
+    ],
+    [
+      "Product thinking",
+      7
+    ],
+    [
+      "Learning agility",
+      6
+    ]
+  ],
+  "mentioned": {
+    "tech": [
+      [
+        "ETL/ELT pipelines",
+        92
+      ],
+      [
+        "Cloud (AWS, Azure, GCP)",
+        86
+      ],
+      [
+        "SQL",
+        83
+      ],
+      [
+        "Python",
+        77
+      ],
+      [
+        "Spark and PySpark",
+        76
+      ],
+      [
+        "Governance, security, privacy",
+        74
+      ],
+      [
+        "Data modelling and warehousing",
+        67
+      ],
+      [
+        "Git and CI/CD",
+        66
+      ],
+      [
+        "Data quality and observability",
+        65
+      ],
+      [
+        "Databricks",
+        56
+      ],
+      [
+        "Lakehouse (Delta, Iceberg)",
+        49
+      ],
+      [
+        "Airflow and orchestration",
+        49
+      ],
+      [
+        "Kafka and streaming",
+        41
+      ],
+      [
+        "AI, LLMs and GenAI",
+        38
+      ],
+      [
+        "Azure data stack (ADF, Synapse, Fabric)",
+        37
+      ],
+      [
+        "AWS data stack (Glue, Redshift, EMR)",
+        31
+      ],
+      [
+        "Snowflake",
+        25
+      ],
+      [
+        "Scala or Java",
+        21
+      ],
+      [
+        "BI tools (Power BI, Tableau)",
+        21
+      ],
+      [
+        "dbt",
+        20
+      ],
+      [
+        "Docker and Kubernetes",
+        14
+      ],
+      [
+        "Hadoop and Hive",
+        12
+      ],
+      [
+        "NoSQL (MongoDB, Cassandra)",
+        11
+      ],
+      [
+        "GCP data stack (BigQuery, Dataflow)",
+        8
+      ],
+      [
+        "Vector search and RAG",
+        7
+      ],
+      [
+        "Linux and shell",
+        5
+      ]
+    ],
+    "core": [
+      [
+        "Collaboration",
+        69
+      ],
+      [
+        "Stakeholder management",
+        53
+      ],
+      [
+        "Ownership",
+        41
+      ],
+      [
+        "Mentoring and leadership",
+        40
+      ],
+      [
+        "Documentation and presenting",
+        33
+      ],
+      [
+        "Problem solving",
+        30
+      ],
+      [
+        "Communication",
+        26
+      ],
+      [
+        "Product thinking",
+        8
+      ],
+      [
+        "Learning agility",
+        8
+      ]
+    ]
+  },
+  "byRegion": {
+    "India": {
+      "jobs": 213,
+      "tech": [
+        [
+          "ETL/ELT pipelines",
+          86
+        ],
+        [
+          "Cloud (AWS, Azure, GCP)",
+          82
+        ],
+        [
+          "Spark and PySpark",
+          74
+        ],
+        [
+          "SQL",
+          71
+        ],
+        [
+          "Data quality and observability",
+          62
+        ],
+        [
+          "Python",
+          59
+        ],
+        [
+          "Data modelling and warehousing",
+          55
+        ],
+        [
+          "Governance, security, privacy",
+          52
+        ],
+        [
+          "Databricks",
+          51
+        ],
+        [
+          "Git and CI/CD",
+          49
+        ],
+        [
+          "Lakehouse (Delta, Iceberg)",
+          43
+        ],
+        [
+          "Airflow and orchestration",
+          37
+        ],
+        [
+          "Azure data stack (ADF, Synapse, Fabric)",
+          35
+        ],
+        [
+          "Kafka and streaming",
+          35
+        ],
+        [
+          "AWS data stack (Glue, Redshift, EMR)",
+          32
+        ],
+        [
+          "AI, LLMs and GenAI",
+          23
+        ],
+        [
+          "Scala or Java",
+          17
+        ],
+        [
+          "Snowflake",
+          16
+        ],
+        [
+          "NoSQL (MongoDB, Cassandra)",
+          12
+        ],
+        [
+          "BI tools (Power BI, Tableau)",
+          11
+        ],
+        [
+          "dbt",
+          10
+        ],
+        [
+          "Docker and Kubernetes",
+          10
+        ],
+        [
+          "Hadoop and Hive",
+          7
+        ],
+        [
+          "GCP data stack (BigQuery, Dataflow)",
+          6
+        ],
+        [
+          "Vector search and RAG",
+          6
+        ],
+        [
+          "Linux and shell",
+          2
+        ]
+      ],
+      "core": [
+        [
+          "Collaboration",
+          60
+        ],
+        [
+          "Stakeholder management",
+          35
+        ],
+        [
+          "Problem solving",
+          29
+        ],
+        [
+          "Ownership",
+          29
+        ],
+        [
+          "Documentation and presenting",
+          27
+        ],
+        [
+          "Communication",
+          19
+        ],
+        [
+          "Mentoring and leadership",
+          18
+        ],
+        [
+          "Learning agility",
+          6
+        ],
+        [
+          "Product thinking",
+          4
+        ]
+      ]
+    },
+    "US": {
+      "jobs": 356,
+      "tech": [
+        [
+          "ETL/ELT pipelines",
+          90
+        ],
+        [
+          "SQL",
+          78
+        ],
+        [
+          "Cloud (AWS, Azure, GCP)",
+          78
+        ],
+        [
+          "Governance, security, privacy",
+          78
+        ],
+        [
+          "Python",
+          74
+        ],
+        [
+          "Spark and PySpark",
+          69
+        ],
+        [
+          "Data quality and observability",
+          68
+        ],
+        [
+          "Data modelling and warehousing",
+          65
+        ],
+        [
+          "Git and CI/CD",
+          58
+        ],
+        [
+          "Databricks",
+          51
+        ],
+        [
+          "Lakehouse (Delta, Iceberg)",
+          47
+        ],
+        [
+          "Airflow and orchestration",
+          47
+        ],
+        [
+          "AI, LLMs and GenAI",
+          40
+        ],
+        [
+          "Kafka and streaming",
+          39
+        ],
+        [
+          "AWS data stack (Glue, Redshift, EMR)",
+          33
+        ],
+        [
+          "Azure data stack (ADF, Synapse, Fabric)",
+          31
+        ],
+        [
+          "Snowflake",
+          28
+        ],
+        [
+          "Scala or Java",
+          20
+        ],
+        [
+          "BI tools (Power BI, Tableau)",
+          19
+        ],
+        [
+          "dbt",
+          16
+        ],
+        [
+          "Docker and Kubernetes",
+          13
+        ],
+        [
+          "NoSQL (MongoDB, Cassandra)",
+          12
+        ],
+        [
+          "Hadoop and Hive",
+          12
+        ],
+        [
+          "Linux and shell",
+          7
+        ],
+        [
+          "GCP data stack (BigQuery, Dataflow)",
+          6
+        ],
+        [
+          "Vector search and RAG",
+          6
+        ]
+      ],
+      "core": [
+        [
+          "Collaboration",
+          72
+        ],
+        [
+          "Stakeholder management",
+          54
+        ],
+        [
+          "Mentoring and leadership",
+          44
+        ],
+        [
+          "Ownership",
+          38
+        ],
+        [
+          "Documentation and presenting",
+          38
+        ],
+        [
+          "Communication",
+          29
+        ],
+        [
+          "Problem solving",
+          25
+        ],
+        [
+          "Product thinking",
+          7
+        ],
+        [
+          "Learning agility",
+          5
+        ]
+      ]
+    },
+    "Rest of world": {
+      "jobs": 431,
+      "tech": [
+        [
+          "ETL/ELT pipelines",
+          85
+        ],
+        [
+          "Cloud (AWS, Azure, GCP)",
+          79
+        ],
+        [
+          "SQL",
+          76
+        ],
+        [
+          "Python",
+          71
+        ],
+        [
+          "Spark and PySpark",
+          70
+        ],
+        [
+          "Governance, security, privacy",
+          70
+        ],
+        [
+          "Git and CI/CD",
+          67
+        ],
+        [
+          "Data modelling and warehousing",
+          62
+        ],
+        [
+          "Data quality and observability",
+          54
+        ],
+        [
+          "Databricks",
+          53
+        ],
+        [
+          "Lakehouse (Delta, Iceberg)",
+          45
+        ],
+        [
+          "Airflow and orchestration",
+          44
+        ],
+        [
+          "Kafka and streaming",
+          37
+        ],
+        [
+          "Azure data stack (ADF, Synapse, Fabric)",
+          35
+        ],
+        [
+          "AI, LLMs and GenAI",
+          34
+        ],
+        [
+          "AWS data stack (Glue, Redshift, EMR)",
+          21
+        ],
+        [
+          "dbt",
+          21
+        ],
+        [
+          "BI tools (Power BI, Tableau)",
+          19
+        ],
+        [
+          "Snowflake",
+          18
+        ],
+        [
+          "Scala or Java",
+          17
+        ],
+        [
+          "Docker and Kubernetes",
+          14
+        ],
+        [
+          "GCP data stack (BigQuery, Dataflow)",
+          9
+        ],
+        [
+          "Hadoop and Hive",
+          9
+        ],
+        [
+          "Vector search and RAG",
+          8
+        ],
+        [
+          "NoSQL (MongoDB, Cassandra)",
+          5
+        ],
+        [
+          "Linux and shell",
+          4
+        ]
+      ],
+      "core": [
+        [
+          "Collaboration",
+          58
+        ],
+        [
+          "Stakeholder management",
+          51
+        ],
+        [
+          "Mentoring and leadership",
+          39
+        ],
+        [
+          "Ownership",
+          38
+        ],
+        [
+          "Problem solving",
+          27
+        ],
+        [
+          "Documentation and presenting",
+          24
+        ],
+        [
+          "Communication",
+          21
+        ],
+        [
+          "Product thinking",
+          7
+        ],
+        [
+          "Learning agility",
+          6
+        ]
+      ]
+    }
+  },
+  "byExperience": {
+    "0-2 years": {
+      "jobs": 139,
+      "tech": [
+        [
+          "ETL/ELT pipelines",
+          96
+        ],
+        [
+          "SQL",
+          83
+        ],
+        [
+          "Python",
+          79
+        ],
+        [
+          "Cloud (AWS, Azure, GCP)",
+          78
+        ],
+        [
+          "Data quality and observability",
+          76
+        ],
+        [
+          "Data modelling and warehousing",
+          75
+        ],
+        [
+          "Governance, security, privacy",
+          73
+        ],
+        [
+          "Spark and PySpark",
+          72
+        ],
+        [
+          "Git and CI/CD",
+          58
+        ],
+        [
+          "Databricks",
+          50
+        ],
+        [
+          "Lakehouse (Delta, Iceberg)",
+          46
+        ],
+        [
+          "Airflow and orchestration",
+          46
+        ],
+        [
+          "Kafka and streaming",
+          40
+        ],
+        [
+          "AI, LLMs and GenAI",
+          40
+        ],
+        [
+          "AWS data stack (Glue, Redshift, EMR)",
+          34
+        ],
+        [
+          "Azure data stack (ADF, Synapse, Fabric)",
+          29
+        ],
+        [
+          "BI tools (Power BI, Tableau)",
+          22
+        ],
+        [
+          "Snowflake",
+          21
+        ],
+        [
+          "Scala or Java",
+          20
+        ],
+        [
+          "dbt",
+          15
+        ],
+        [
+          "Docker and Kubernetes",
+          12
+        ],
+        [
+          "NoSQL (MongoDB, Cassandra)",
+          11
+        ],
+        [
+          "Hadoop and Hive",
+          10
+        ],
+        [
+          "GCP data stack (BigQuery, Dataflow)",
+          6
+        ],
+        [
+          "Vector search and RAG",
+          5
+        ],
+        [
+          "Linux and shell",
+          3
+        ]
+      ],
+      "core": [
+        [
+          "Collaboration",
+          78
+        ],
+        [
+          "Ownership",
+          54
+        ],
+        [
+          "Stakeholder management",
+          50
+        ],
+        [
+          "Documentation and presenting",
+          44
+        ],
+        [
+          "Mentoring and leadership",
+          34
+        ],
+        [
+          "Problem solving",
+          29
+        ],
+        [
+          "Communication",
+          24
+        ],
+        [
+          "Product thinking",
+          12
+        ],
+        [
+          "Learning agility",
+          6
+        ]
+      ]
+    },
+    "3-5 years": {
+      "jobs": 348,
+      "tech": [
+        [
+          "ETL/ELT pipelines",
+          90
+        ],
+        [
+          "SQL",
+          81
+        ],
+        [
+          "Cloud (AWS, Azure, GCP)",
+          80
+        ],
+        [
+          "Governance, security, privacy",
+          76
+        ],
+        [
+          "Python",
+          74
+        ],
+        [
+          "Spark and PySpark",
+          74
+        ],
+        [
+          "Data quality and observability",
+          69
+        ],
+        [
+          "Data modelling and warehousing",
+          65
+        ],
+        [
+          "Git and CI/CD",
+          65
+        ],
+        [
+          "Databricks",
+          57
+        ],
+        [
+          "Kafka and streaming",
+          49
+        ],
+        [
+          "Lakehouse (Delta, Iceberg)",
+          47
+        ],
+        [
+          "Airflow and orchestration",
+          47
+        ],
+        [
+          "AI, LLMs and GenAI",
+          39
+        ],
+        [
+          "Azure data stack (ADF, Synapse, Fabric)",
+          35
+        ],
+        [
+          "AWS data stack (Glue, Redshift, EMR)",
+          35
+        ],
+        [
+          "Snowflake",
+          25
+        ],
+        [
+          "Scala or Java",
+          22
+        ],
+        [
+          "BI tools (Power BI, Tableau)",
+          18
+        ],
+        [
+          "dbt",
+          17
+        ],
+        [
+          "Docker and Kubernetes",
+          14
+        ],
+        [
+          "Hadoop and Hive",
+          12
+        ],
+        [
+          "NoSQL (MongoDB, Cassandra)",
+          10
+        ],
+        [
+          "GCP data stack (BigQuery, Dataflow)",
+          8
+        ],
+        [
+          "Vector search and RAG",
+          6
+        ],
+        [
+          "Linux and shell",
+          5
+        ]
+      ],
+      "core": [
+        [
+          "Collaboration",
+          70
+        ],
+        [
+          "Stakeholder management",
+          50
+        ],
+        [
+          "Ownership",
+          40
+        ],
+        [
+          "Mentoring and leadership",
+          39
+        ],
+        [
+          "Documentation and presenting",
+          35
+        ],
+        [
+          "Problem solving",
+          33
+        ],
+        [
+          "Communication",
+          28
+        ],
+        [
+          "Learning agility",
+          9
+        ],
+        [
+          "Product thinking",
+          8
+        ]
+      ]
+    },
+    "6+ years": {
+      "jobs": 169,
+      "tech": [
+        [
+          "Cloud (AWS, Azure, GCP)",
+          83
+        ],
+        [
+          "ETL/ELT pipelines",
+          82
+        ],
+        [
+          "SQL",
+          78
+        ],
+        [
+          "Spark and PySpark",
+          68
+        ],
+        [
+          "Governance, security, privacy",
+          65
+        ],
+        [
+          "Python",
+          64
+        ],
+        [
+          "Git and CI/CD",
+          64
+        ],
+        [
+          "Data modelling and warehousing",
+          63
+        ],
+        [
+          "Data quality and observability",
+          63
+        ],
+        [
+          "Databricks",
+          54
+        ],
+        [
+          "Airflow and orchestration",
+          53
+        ],
+        [
+          "Lakehouse (Delta, Iceberg)",
+          52
+        ],
+        [
+          "Azure data stack (ADF, Synapse, Fabric)",
+          35
+        ],
+        [
+          "Kafka and streaming",
+          35
+        ],
+        [
+          "AI, LLMs and GenAI",
+          34
+        ],
+        [
+          "AWS data stack (Glue, Redshift, EMR)",
+          26
+        ],
+        [
+          "dbt",
+          25
+        ],
+        [
+          "Snowflake",
+          24
+        ],
+        [
+          "Docker and Kubernetes",
+          14
+        ],
+        [
+          "Scala or Java",
+          14
+        ],
+        [
+          "Vector search and RAG",
+          14
+        ],
+        [
+          "BI tools (Power BI, Tableau)",
+          13
+        ],
+        [
+          "Hadoop and Hive",
+          10
+        ],
+        [
+          "GCP data stack (BigQuery, Dataflow)",
+          8
+        ],
+        [
+          "NoSQL (MongoDB, Cassandra)",
+          7
+        ],
+        [
+          "Linux and shell",
+          3
+        ]
+      ],
+      "core": [
+        [
+          "Collaboration",
+          65
+        ],
+        [
+          "Stakeholder management",
+          53
+        ],
+        [
+          "Mentoring and leadership",
+          44
+        ],
+        [
+          "Ownership",
+          34
+        ],
+        [
+          "Problem solving",
+          29
+        ],
+        [
+          "Communication",
+          28
+        ],
+        [
+          "Documentation and presenting",
+          28
+        ],
+        [
+          "Product thinking",
+          4
+        ],
+        [
+          "Learning agility",
+          4
+        ]
+      ]
+    }
+  },
+  "skills": [
+    [
+      "ETL/ELT pipelines",
+      87
+    ],
+    [
+      "Cloud (AWS, Azure, GCP)",
+      79
+    ],
+    [
+      "SQL",
+      76
+    ],
+    [
+      "Python",
+      70
+    ],
+    [
+      "Spark and PySpark",
+      70
+    ],
+    [
+      "Governance, security, privacy",
+      69
+    ],
+    [
+      "Data modelling and warehousing",
+      62
+    ],
+    [
+      "Data quality and observability",
+      61
+    ],
+    [
+      "Git and CI/CD",
+      60
+    ],
+    [
+      "Databricks",
+      52
+    ],
+    [
+      "Lakehouse (Delta, Iceberg)",
+      45
+    ],
+    [
+      "Airflow and orchestration",
+      44
+    ],
+    [
+      "Kafka and streaming",
+      37
+    ],
+    [
+      "Azure data stack (ADF, Synapse, Fabric)",
+      34
+    ],
+    [
+      "AI, LLMs and GenAI",
+      34
+    ],
+    [
+      "AWS data stack (Glue, Redshift, EMR)",
+      28
+    ],
+    [
+      "Snowflake",
+      21
+    ],
+    [
+      "Scala or Java",
+      18
+    ],
+    [
+      "dbt",
+      17
+    ],
+    [
+      "BI tools (Power BI, Tableau)",
+      17
+    ],
+    [
+      "Docker and Kubernetes",
+      13
+    ],
+    [
+      "Hadoop and Hive",
+      10
+    ],
+    [
+      "NoSQL (MongoDB, Cassandra)",
+      9
+    ],
+    [
+      "GCP data stack (BigQuery, Dataflow)",
+      7
+    ],
+    [
+      "Vector search and RAG",
+      7
+    ],
+    [
+      "Linux and shell",
+      5
+    ]
+  ]
+}
