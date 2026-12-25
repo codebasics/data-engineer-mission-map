@@ -42,7 +42,7 @@ Every kit has a brief, starter code, a data generator for 6 industries (retail, 
 
 - **Edit content:** `content/mission-map.yaml` on GitHub, then commit. A GitHub job checks it and publishes the JSON within a minute. Guide: [`content/HOW-TO-EDIT.md`](content/HOW-TO-EDIT.md). Review copy: [`content/CONTENT-PACK.md`](content/CONTENT-PACK.md).
 - **Weekly job pulse:** `.github/workflows/jobs-pulse.yml` runs every Monday. Search terms: Data Engineer, Azure Data Engineer, AWS Data Engineer, Big Data Engineer, Databricks Data Engineer, in 8 countries. Keeps the latest 1,000 data engineer posts and counts only **required** skills.
-  - One-time setup: add the repo secret `APIFY_TOKEN` (Settings → Secrets and variables → Actions). Each run is capped at $1.
+  - One-time setup: add the repo secret `APIFY_TOKEN` (Settings → Secrets and variables → Actions). A scan makes 60 small Apify calls (12 sources x 5 search terms). Each call is capped at $1; a full scan costs about $1 in total (the AI map scan of 21 Dec 2026 cost $0.89). Set a monthly spending limit in Apify as the overall guard.
   - Job descriptions are only read to count skills. They are never stored here.
 - **Public access:** the Sync button reads this repo through `raw.githubusercontent.com`, which works only for a **public** repo.
 - **Change log for Dhaval:** `docs/Mission Map changes.html`. **Prompt to continue with Claude:** `docs/PROMPT-FOR-CLAUDE.md`.

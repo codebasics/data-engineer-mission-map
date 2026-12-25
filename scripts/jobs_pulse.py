@@ -15,7 +15,7 @@ Final list: the latest 1,000 posts, split across 8 countries by a fixed share.
 
 Full job descriptions are only read to find skills. They are never stored in this repo.
 
-Needs the APIFY_TOKEN environment variable (a GitHub Actions secret). Cost is under $1 per run.
+Needs the APIFY_TOKEN environment variable (a GitHub Actions secret). A scan makes 60 Apify calls; each is capped at $1 and a full scan costs about $1 in total.
 Usage:
   python scripts/jobs_pulse.py                 # scrape fresh and write data/
   python scripts/jobs_pulse.py --no-scrape     # rebuild from data/seed only (for testing)
@@ -157,7 +157,7 @@ def call(url, data=None, timeout=600):
         return json.loads(r.read())
 
 def scrape(actor, inp):
-    # Runs the actor, waits for it, returns its items. maxTotalChargeUsd caps the spend per run.
+    # Runs the actor, waits for it, returns its items. maxTotalChargeUsd caps the spend of this one call at $1.
     q = urllib.parse.urlencode({"maxTotalChargeUsd": "1", "timeout": "540", "format": "json", "clean": "1"})
     return call(f"{API}/acts/{actor}/run-sync-get-dataset-items?{q}", inp)
 
